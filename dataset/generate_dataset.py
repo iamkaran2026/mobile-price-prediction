@@ -20,6 +20,20 @@ brands = {
     'Micromax': {'premium': 0.0, 'mid': 0.1, 'budget': 0.9}
 }
 
+# Approximate market share weights for brand selection
+brand_weights = {
+    'Samsung': 0.20,
+    'Xiaomi': 0.18,
+    'Realme': 0.14,
+    'Vivo': 0.12,
+    'Oppo': 0.10,
+    'Apple': 0.06,
+    'OnePlus': 0.06,
+    'Motorola': 0.06,
+    'Lava': 0.05,
+    'Micromax': 0.03
+}
+
 # Processor categories with performance scores
 processors = {
     'Snapdragon 8 Gen 3': {'score': 100, 'category': 'premium'},
@@ -45,12 +59,25 @@ processors = {
     'A14 Bionic': {'score': 90, 'category': 'premium'}
 }
 
+brand_processor_pool = {
+    'Apple': ['A16 Bionic', 'A15 Bionic', 'A14 Bionic'],
+    'Samsung': ['Snapdragon 8 Gen 3', 'Snapdragon 8 Gen 2', 'Snapdragon 870', 'Snapdragon 778G', 'Snapdragon 695'],
+    'Xiaomi': ['Snapdragon 8+ Gen 1', 'Snapdragon 870', 'Snapdragon 778G', 'Snapdragon 732G', 'Snapdragon 680', 'Helio G99'],
+    'Realme': ['Snapdragon 8+ Gen 1', 'Snapdragon 778G', 'Snapdragon 720G', 'Helio G99', 'Helio G96', 'Helio G85'],
+    'Vivo': ['Snapdragon 870', 'Snapdragon 778G', 'Snapdragon 720G', 'Helio G96', 'Helio G88'],
+    'Oppo': ['Snapdragon 870', 'Snapdragon 778G', 'Snapdragon 732G', 'Helio G99', 'Helio G88'],
+    'OnePlus': ['Snapdragon 8 Gen 3', 'Snapdragon 8 Gen 2', 'Snapdragon 888', 'Snapdragon 870'],
+    'Motorola': ['Snapdragon 8+ Gen 1', 'Snapdragon 778G', 'Snapdragon 720G', 'Snapdragon 695', 'Helio G85'],
+    'Lava': ['Snapdragon 695', 'Snapdragon 680', 'Helio G88', 'Helio G85'],
+    'Micromax': ['Snapdragon 680', 'Snapdragon 662', 'Helio G85']
+}
+
 def generate_mobile_data(num_samples=2500):
     data = []
 
     for _ in range(num_samples):
         # Select brand based on market distribution
-        brand = random.choice(list(brands.keys()))
+        brand = random.choices(list(brand_weights.keys()), weights=list(brand_weights.values()))[0]
 
         # Determine price category based on brand preferences
         category_weights = brands[brand]
@@ -75,55 +102,65 @@ def generate_mobile_data(num_samples=2500):
 
         base_model = random.choice(model_suffix[brand])
         model_number = random.randint(1, 99)
-        model = f"{base_model}{model_number}"
+        variant = random.choice(['', '', '', ' Pro', ' Plus', ' Ultra', ' SE'])
+        model = f"{base_model}{model_number}{variant}"
 
         # Generate age (0-5 years)
         old = random.uniform(0, 5)
 
         # Generate specs based on category
         if category == 'premium':
-            battery = random.randint(4000, 6000)
+            battery = random.randint(4200, 5500)
             ram = random.choice([8, 12, 16])
             storage = random.choice([128, 256, 512])
-            camera = random.randint(48, 200)
+            camera = random.choice([48, 50, 108, 200])
             charging_watt = random.randint(45, 120)
-            base_price = random.randint(40000, 150000)  # INR
+            base_price = random.randint(45000, 150000)  # INR
 
         elif category == 'mid':
-            battery = random.randint(4000, 5500)
+            battery = random.randint(4500, 6000)
             ram = random.choice([6, 8, 12])
             storage = random.choice([64, 128, 256])
-            camera = random.randint(32, 108)
+            camera = random.choice([32, 48, 50, 64, 108])
             charging_watt = random.randint(33, 80)
             base_price = random.randint(15000, 45000)  # INR
 
         else:  # budget
-            battery = random.randint(3000, 5000)
+            battery = random.randint(3500, 5200)
             ram = random.choice([3, 4, 6, 8])
             storage = random.choice([32, 64, 128])
-            camera = random.randint(8, 64)
-            charging_watt = random.randint(10, 50)
-            base_price = random.randint(3000, 18000)  # INR
+            camera = random.choice([8, 13, 16, 32, 48, 50, 64])
+            charging_watt = random.randint(10, 45)
+            base_price = random.randint(4000, 18000)  # INR
 
-        # Select processor based on category
-        category_processors = [p for p, info in processors.items() if info['category'] == category]
-        if category_processors:
-            processor = random.choice(category_processors)
-        else:
-            processor = random.choice(list(processors.keys()))
+        # Select processor based on category and brand availability
+        candidate_pool = brand_processor_pool.get(brand, list(processors.keys()))
+        category_processors = [p for p in candidate_pool if processors[p]['category'] == category]
+        processor = random.choice(category_processors or candidate_pool)
 
         # Calculate depreciation (Indian market patterns)
-        # New mobiles depreciate 10-20% in first year, then 15-25% per year
-        depreciation_rate = 0.15 + (old * 0.05)  # Base 15%, increases with age
-        depreciation_factor = (1 - depreciation_rate) ** old
+        # ~15% in first year, then ~20% per year thereafter
+        if old <= 1:
+            depreciation_factor = 1 - (0.15 * old)
+        else:
+            depreciation_factor = 0.85 * (0.8 ** (old - 1))
         price = int(base_price * depreciation_factor)
 
         # Add some noise and ensure minimum price
         price_noise = random.uniform(0.9, 1.1)
-        price = max(int(price * price_noise), 1000)  # Minimum 1000 INR
+        price = max(int(price * price_noise), 1500)  # Minimum 1500 INR
 
         # Adjust price based on specs (higher specs = higher price)
-        spec_multiplier = 1 + (ram / 16) * 0.1 + (storage / 512) * 0.1 + (camera / 200) * 0.05
+        processor_score = processors[processor]['score']
+        spec_multiplier = (
+            1
+            + (processor_score / 100) * 0.15
+            + (ram / 16) * 0.12
+            + (storage / 512) * 0.10
+            + (camera / 200) * 0.06
+            + (battery / 6000) * 0.03
+            + (charging_watt / 120) * 0.03
+        )
         price = int(price * spec_multiplier)
 
         data.append({
