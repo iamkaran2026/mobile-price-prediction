@@ -1,0 +1,9 @@
+old
+battery
+ram
+storage
+processor_score
+camera_score
+charging_watt
+company_encoded
+launch_price_inr

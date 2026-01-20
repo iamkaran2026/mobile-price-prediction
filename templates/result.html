@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result - Mobile Price</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #06b6d4;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --dark-color: #1f2937;
+            --light-color: #f8fafc;
+            --gray-color: #6b7280;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .result-card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            margin: 50px auto;
+            max-width: 600px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--accent-color));
+        }
+
+        .price-display {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin: 2rem 0;
+            text-shadow: 0 2px 4px rgba(99, 102, 241, 0.1);
+        }
+
+        .price-label {
+            font-size: 1.1rem;
+            color: var(--gray-color);
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .device-info {
+            background: var(--light-color);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .device-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .device-detail {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .device-detail:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            font-weight: 500;
+            color: var(--gray-color);
+        }
+
+        .detail-value {
+            font-weight: 600;
+            color: var(--dark-color);
+        }
+
+        .btn-group-custom {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .btn-custom {
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .btn-primary-custom {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+        }
+
+        .btn-primary-custom:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+            color: white;
+        }
+
+        .btn-outline-custom {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline-custom:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .accuracy-note {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: var(--success-color);
+        }
+
+        .accuracy-note i {
+            margin-right: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .result-card {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+
+            .price-display {
+                font-size: 2.5rem;
+            }
+
+            .btn-group-custom {
+                flex-direction: column;
+            }
+
+            .btn-custom {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">
+                <i class="fas fa-mobile-alt text-primary me-2"></i>
+                MobilePrice AI
+            </a>
+        </div>
+    </nav>
+
+    <!-- Result Section -->
+    <div class="container">
+        <div class="result-card">
+            <div style="margin-bottom: 2rem;">
+                <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--success-color);"></i>
+            </div>
+
+            <h2 class="mb-3">Prediction Complete!</h2>
+
+            <div class="price-label">Estimated Resale Value</div>
+            <div class="price-display">{{ predicted_price }}</div>
+
+            <div class="device-info">
+                <div class="device-title">
+                    <i class="fas fa-mobile text-primary me-2"></i>
+                    {{ company }} {{ model }}
+                </div>
+
+                <div class="device-detail">
+                    <span class="detail-label">Company:</span>
+                    <span class="detail-value">{{ company }}</span>
+                </div>
+
+                <div class="device-detail">
+                    <span class="detail-label">Model:</span>
+                    <span class="detail-value">{{ model }}</span>
+                </div>
+            </div>
+
+            <div class="accuracy-note">
+                <i class="fas fa-info-circle"></i>
+                <strong>Note:</strong> This prediction is based on current market trends and may vary based on device condition, location, and other factors. The model has an accuracy of approximately 67%.
+            </div>
+
+            <div class="btn-group-custom">
+                <a href="/" class="btn btn-custom btn-primary-custom">
+                    <i class="fas fa-plus me-2"></i>
+                    New Prediction
+                </a>
+                <a href="javascript:window.print()" class="btn btn-custom btn-outline-custom">
+                    <i class="fas fa-print me-2"></i>
+                    Print Result
+                </a>
+            </div>
+        </div>
+
+        <!-- Additional Info -->
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="result-card" style="margin: 20px 0; padding: 20px;">
+                    <h5 class="text-primary mb-3">
+                        <i class="fas fa-lightbulb me-2"></i>
+                        Tips for Better Resale Value
+                    </h5>
+                    <ul class="text-start" style="list-style: none; padding: 0;">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Keep the original box and accessories</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Maintain device in good condition</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Reset to factory settings before selling</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Remove personal data and accounts</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="result-card" style="margin: 20px 0; padding: 20px;">
+                    <h5 class="text-primary mb-3">
+                        <i class="fas fa-chart-line me-2"></i>
+                        Market Insights
+                    </h5>
+                    <div class="text-start">
+                        <p class="mb-2"><strong>Top Brands:</strong> Apple, Samsung, OnePlus</p>
+                        <p class="mb-2"><strong>Best Resale:</strong> Premium segment mobiles</p>
+                        <p class="mb-2"><strong>Depreciation:</strong> 15-25% per year</p>
+                        <p class="mb-0"><strong>Peak Value:</strong> First 6-12 months</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add some animation to the price display
+        document.addEventListener('DOMContentLoaded', function() {
+            const priceDisplay = document.querySelector('.price-display');
+            priceDisplay.style.opacity = '0';
+            priceDisplay.style.transform = 'translateY(20px)';
+
+            setTimeout(() => {
+                priceDisplay.style.transition = 'all 0.8s ease';
+                priceDisplay.style.opacity = '1';
+                priceDisplay.style.transform = 'translateY(0)';
+            }, 300);
+        });
+
+        // Print functionality
+        function printResult() {
+            window.print();
+        }
+    </script>
+</body>
+</html>

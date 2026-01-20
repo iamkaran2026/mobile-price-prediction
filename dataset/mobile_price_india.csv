@@ -1,0 +1,2501 @@
+company,model,old,battery,ram,storage,processor,camera,charging_watt,price
+Xiaomi,Redmi 32,1.1,5508,8,512,A16 Bionic,187,56,98462
+Xiaomi,Poco 78,0.1,4407,12,256,Helio G88,101,59,25435
+Samsung,Galaxy A90,2.1,4569,6,64,Helio G96,75,39,9496
+Apple,iPhone 94,2.3,4255,12,128,Dimensity 9000,189,82,85448
+Xiaomi,Mi 99,1.4,4163,8,128,Dimensity 9000,145,80,71606
+Apple,iPhone 90,4.7,5327,8,512,Snapdragon 888,91,113,15313
+OnePlus,OnePlus 88,1.6,5573,8,128,Dimensity 9200,56,85,60131
+Micromax,Micromax 28,3.3,3810,8,32,Snapdragon 662,24,18,2282
+OnePlus,OnePlus 47,1.1,4283,12,128,Snapdragon 778G,43,36,34740
+Realme,Narzo 77,0.3,3781,8,128,Snapdragon 695,24,45,18081
+Xiaomi,Poco 97,1.3,5312,8,64,Helio G88,69,60,14167
+Oppo,Oppo 65,4.6,4782,6,128,Snapdragon 680,40,48,1072
+Realme,Realme 77,1.6,3039,3,64,Snapdragon 695,64,29,4489
+Micromax,Micromax 94,2.4,3141,4,32,Snapdragon 680,50,40,5529
+Micromax,Micromax 70,3.8,4412,4,128,Snapdragon 662,27,35,3062
+Lava,Lava 29,0.3,3043,4,128,Snapdragon 695,22,10,3920
+Samsung,Galaxy S66,1.2,5370,8,64,Helio G88,101,41,30188
+Motorola,Moto 13,0.5,3882,6,64,Snapdragon 695,34,39,17121
+Xiaomi,Poco 44,4.0,4223,8,128,Snapdragon 8+ Gen 1,96,113,19036
+Oppo,Oppo 57,4.0,5127,6,64,Snapdragon 732G,101,33,3138
+Motorola,Edge 8,0.8,4004,8,128,Helio G88,90,51,24761
+Oppo,Oppo 75,3.7,4124,12,128,Helio G88,39,36,8501
+Lava,Lava 24,0.3,4139,12,64,Snapdragon 732G,83,40,46704
+Samsung,Galaxy F85,2.9,5070,8,128,Helio G99,58,75,14264
+OnePlus,OnePlus 59,1.6,5539,8,128,Snapdragon 8 Gen 2,165,117,39585
+Lava,Lava 9,4.4,3756,6,32,Snapdragon 662,36,44,2051
+Lava,Lava 85,0.5,4275,8,64,Snapdragon 750G,45,80,30713
+Micromax,Micromax 27,3.4,4746,6,128,Snapdragon 695,39,26,4619
+OnePlus,OnePlus 1,1.7,4267,12,128,Helio G96,52,80,21317
+Xiaomi,Poco 20,2.7,5709,12,512,Snapdragon 8+ Gen 1,189,63,42600
+Apple,iPhone 46,1.1,4511,16,128,Snapdragon 8+ Gen 1,138,116,92521
+Vivo,Vivo 53,0.1,4508,6,64,Snapdragon 680,59,25,8125
+Xiaomi,Mi 61,1.1,4942,8,128,Snapdragon 732G,61,47,13043
+Oppo,A45,3.2,3818,6,32,Snapdragon 662,15,26,1709
+Micromax,Micromax 56,3.0,4047,3,64,Snapdragon 695,44,22,2622
+Samsung,Galaxy A47,2.2,5360,8,256,Snapdragon 778G,72,75,26251
+Oppo,Reno53,1.6,5427,8,256,Helio G96,48,45,21563
+Realme,Narzo 52,2.7,3000,6,64,Snapdragon 662,21,37,6583
+Motorola,Edge 95,0.8,3173,6,128,Snapdragon 662,50,50,10828
+Vivo,Vivo 26,0.7,3094,4,64,Helio G85,47,14,10151
+Micromax,Micromax 64,2.0,3302,3,32,Snapdragon 680,57,37,4085
+Lava,Lava 16,2.3,4641,8,128,Snapdragon 662,41,45,7492
+Motorola,Edge 71,2.2,3325,8,64,Snapdragon 662,24,25,9594
+Lava,Lava 36,2.2,4461,6,32,Snapdragon 695,25,31,4137
+Vivo,Vivo 91,1.1,4849,8,128,Snapdragon 870,101,62,23241
+OnePlus,OnePlus 98,2.9,4976,8,256,A16 Bionic,124,94,62581
+Lava,Lava 63,1.1,3892,8,32,Helio G85,32,31,12068
+Motorola,Moto 51,3.0,4357,3,32,Helio G85,49,37,1779
+Oppo,Oppo 59,1.6,4776,8,128,Snapdragon 870,64,38,22639
+Samsung,Galaxy M29,3.3,4599,3,32,Snapdragon 695,23,22,5228
+Vivo,V15,2.8,4446,8,256,Snapdragon 778G,64,56,9154
+Realme,Realme 75,0.1,3638,8,64,Snapdragon 680,53,22,4111
+Oppo,Reno16,4.0,4159,3,64,Snapdragon 662,42,37,2383
+Apple,iPhone 63,0.5,5967,12,512,Snapdragon 8+ Gen 1,165,64,111564
+Oppo,Reno62,2.3,4691,6,64,Snapdragon 695,62,25,8237
+Motorola,Edge 73,3.1,4776,8,64,Helio G88,95,53,7143
+Oppo,Reno90,4.4,5138,6,256,Helio G96,56,38,3294
+Vivo,V92,2.5,4623,3,32,Snapdragon 680,26,24,4367
+Micromax,Micromax 55,5.0,4127,6,64,Snapdragon 662,52,39,1063
+Xiaomi,Redmi 16,3.7,4947,4,32,Snapdragon 662,21,40,1870
+Vivo,Y23,1.5,5450,12,64,Snapdragon 720G,67,35,13091
+Realme,Narzo 14,4.4,4175,6,64,Snapdragon 680,38,38,1339
+Oppo,A15,4.1,3820,8,32,Snapdragon 695,44,50,2323
+Micromax,Micromax 32,0.6,4565,8,128,Helio G85,46,49,6407
+Motorola,Edge 40,2.8,4123,12,256,Snapdragon 732G,44,46,14386
+Xiaomi,Mi 71,0.4,4005,8,128,Snapdragon 870,108,63,23878
+Oppo,A10,3.4,4892,6,128,Snapdragon 695,45,22,2840
+Realme,Realme 10,0.3,4623,6,128,Helio G85,55,46,7288
+Oppo,A65,2.7,3896,3,128,Snapdragon 662,10,37,6489
+Samsung,Galaxy S98,3.4,4551,16,128,A15 Bionic,92,105,37093
+Realme,Narzo 82,4.1,4984,3,64,Snapdragon 662,30,36,1537
+Realme,Narzo 37,3.3,4820,12,64,Snapdragon 720G,90,38,7712
+OnePlus,OnePlus 85,4.3,4946,8,64,Helio G88,56,66,4049
+Samsung,Galaxy A37,2.2,5430,12,128,Snapdragon 8+ Gen 1,55,75,73811
+Samsung,Galaxy S29,5.0,4232,8,64,Snapdragon 720G,51,64,3339
+Oppo,A61,1.2,5128,6,128,Snapdragon 750G,56,71,27388
+Oppo,A44,4.7,4039,6,32,Helio G85,26,29,1965
+Motorola,Edge 43,2.8,5112,8,128,Snapdragon 732G,73,45,16441
+Vivo,Y6,1.6,3968,8,64,Snapdragon 695,50,19,7300
+Micromax,Micromax 57,0.5,4864,8,32,Snapdragon 680,54,19,8640
+Oppo,Reno51,3.2,4672,12,256,Helio G88,80,53,12941
+Samsung,Galaxy A81,3.4,4588,6,256,Snapdragon 778G,43,60,5257
+Oppo,Oppo 42,4.0,3600,6,64,Helio G85,35,19,1358
+Realme,Realme 79,4.4,5269,12,64,Snapdragon 732G,95,70,2949
+Oppo,Reno2,4.5,4952,8,256,Helio G88,101,43,2584
+Micromax,Micromax 89,1.3,4731,6,32,Snapdragon 680,32,40,3613
+Apple,iPhone 3,4.9,5348,12,256,Snapdragon 8 Gen 3,50,117,13753
+Motorola,Edge 30,3.0,3721,4,128,Snapdragon 680,20,49,2583
+Samsung,Galaxy F5,2.9,5499,8,128,A16 Bionic,123,86,51829
+Realme,Narzo 68,2.5,3558,4,64,Snapdragon 662,60,40,7977
+Apple,iPhone 10,0.7,5979,8,512,Snapdragon 8 Gen 2,149,116,95648
+Samsung,Galaxy S59,1.8,5533,16,256,Dimensity 9000,197,93,97999
+Vivo,V72,1.6,5249,6,256,Helio G88,40,73,32342
+Oppo,Oppo 18,0.2,3076,6,64,Snapdragon 680,15,16,6776
+Apple,iPhone 76,3.7,4316,12,512,A16 Bionic,73,107,34357
+Oppo,A28,2.2,5946,8,256,Dimensity 9000,73,92,58118
+Oppo,Oppo 59,0.5,4434,12,256,Helio G99,108,34,16685
+Realme,Realme 9,4.1,4135,4,128,Snapdragon 680,21,24,1492
+Micromax,Micromax 17,2.7,4357,6,256,Helio G99,35,41,7254
+Vivo,Vivo 23,1.3,4259,12,128,Snapdragon 778G,99,40,31941
+Apple,iPhone 58,2.5,5936,16,128,Snapdragon 8 Gen 3,181,83,47337
+Motorola,Edge 88,0.5,4458,8,32,Snapdragon 680,13,30,11291
+Oppo,Reno71,3.6,3780,6,64,Snapdragon 695,40,48,2735
+Xiaomi,Poco 99,2.8,4772,4,64,Snapdragon 662,36,24,4277
+OnePlus,OnePlus 41,2.1,5362,12,256,Snapdragon 8 Gen 2,87,105,31685
+Xiaomi,Poco 95,1.9,4266,12,64,Helio G99,107,68,22900
+OnePlus,OnePlus 93,0.3,4589,16,256,A14 Bionic,138,58,123449
+Motorola,Moto 45,4.2,4752,6,128,Helio G96,105,47,7248
+Micromax,Micromax 78,4.6,4698,6,32,Snapdragon 662,19,27,1759
+Apple,iPhone 73,3.3,4142,8,512,A14 Bionic,55,56,43746
+OnePlus,OnePlus 48,1.6,4664,16,512,Snapdragon 8+ Gen 1,69,51,51626
+Samsung,Galaxy M57,3.3,4994,12,128,Snapdragon 778G,85,50,6836
+Xiaomi,Poco 76,2.4,5366,8,64,Snapdragon 870,60,58,15558
+Oppo,Oppo 98,1.3,3671,3,32,Snapdragon 680,39,37,4364
+Vivo,V46,0.4,4086,8,64,Helio G99,90,37,44579
+Micromax,Micromax 38,0.6,3042,6,32,Snapdragon 662,59,49,9136
+Xiaomi,Poco 52,2.6,4810,8,256,Snapdragon 750G,75,47,11179
+Xiaomi,Mi 45,1.8,5321,6,64,Snapdragon 732G,45,42,14402
+Realme,Realme 23,4.8,4286,8,64,Helio G85,56,46,1668
+Micromax,Micromax 81,1.6,3900,3,64,Snapdragon 662,36,50,5589
+Apple,iPhone 60,2.3,4116,12,256,A14 Bionic,67,56,67508
+Micromax,Micromax 58,4.5,4170,4,64,Snapdragon 680,46,40,1490
+Motorola,Edge 92,0.4,5323,8,128,A14 Bionic,111,101,99888
+Realme,Narzo 50,2.0,4692,12,256,Helio G99,38,73,20711
+Xiaomi,Redmi 37,1.3,5344,12,64,Snapdragon 750G,74,38,30208
+Oppo,Reno85,2.0,4218,3,64,Snapdragon 662,43,34,8576
+Lava,Lava 66,1.8,4742,8,64,Helio G88,59,54,24648
+Realme,Narzo 13,2.5,5105,12,256,Snapdragon 750G,36,75,13214
+Realme,Realme 93,2.2,4841,8,256,Snapdragon 720G,62,61,21259
+Motorola,Moto 40,4.8,4960,6,128,Snapdragon 720G,105,61,3147
+Lava,Lava 26,4.0,3283,6,32,Snapdragon 662,49,40,3284
+Xiaomi,Poco 16,1.4,4562,4,64,Helio G85,36,42,3641
+Vivo,Y4,2.1,3811,6,32,Snapdragon 680,32,15,4743
+Xiaomi,Poco 43,4.0,3281,3,64,Snapdragon 680,61,40,2919
+Motorola,Moto 11,0.1,4441,6,256,Snapdragon 720G,99,60,19335
+Xiaomi,Redmi 82,4.0,4936,8,128,A14 Bionic,175,113,8737
+Realme,Realme 79,1.8,5168,8,64,Snapdragon 778G,42,66,19418
+Lava,Lava 50,4.4,3089,8,64,Snapdragon 695,24,11,1231
+Xiaomi,Poco 97,1.7,3090,6,128,Helio G85,29,21,12523
+Motorola,Moto 9,3.6,4932,8,32,Snapdragon 680,26,22,1062
+Apple,iPhone 70,2.4,4074,12,64,Snapdragon 870,68,55,24467
+Apple,iPhone 56,4.4,5522,12,256,A15 Bionic,134,68,14921
+Lava,Lava 94,2.1,3881,4,128,Snapdragon 695,26,30,2547
+Oppo,Reno92,2.1,5412,8,128,Helio G99,89,35,23167
+OnePlus,OnePlus 10,3.4,4831,12,512,A15 Bionic,88,48,17661
+Xiaomi,Poco 47,1.8,5161,6,256,Helio G99,51,76,19374
+Xiaomi,Poco 47,2.0,5330,8,64,Snapdragon 750G,46,34,23717
+OnePlus,OnePlus 34,3.9,5441,8,64,Snapdragon 732G,68,77,6066
+Xiaomi,Poco 57,5.0,5396,8,256,Snapdragon 720G,76,78,1625
+Realme,Realme 47,2.5,3248,4,32,Snapdragon 662,23,41,1574
+Apple,iPhone 79,4.4,4134,12,256,A16 Bionic,170,112,15012
+Xiaomi,Redmi 83,0.4,4954,12,256,Snapdragon 750G,76,41,49260
+Realme,Realme 16,2.6,4622,6,64,Helio G99,73,78,11142
+Lava,Lava 33,1.0,4958,6,32,Snapdragon 695,48,29,11098
+Realme,Realme 22,3.3,4475,6,128,Snapdragon 695,10,11,1446
+Micromax,Micromax 99,2.9,4265,3,64,Snapdragon 662,64,50,4766
+Oppo,Reno52,1.5,4149,12,64,Helio G88,52,61,21430
+Apple,iPhone 92,1.6,5762,12,256,A14 Bionic,81,92,74747
+Vivo,Y58,1.2,4198,6,128,Snapdragon 732G,81,72,25269
+Realme,Narzo 25,3.8,4020,8,64,Snapdragon 695,64,29,2249
+OnePlus,OnePlus 28,2.9,4099,8,256,A14 Bionic,174,105,28707
+Xiaomi,Redmi 94,1.8,4825,8,64,Snapdragon 732G,83,36,21407
+Oppo,Reno58,3.8,4572,16,512,A16 Bionic,78,61,12708
+Apple,iPhone 97,0.7,5233,16,256,Snapdragon 8 Gen 3,176,50,43847
+Apple,iPhone 20,3.0,5055,8,256,Dimensity 9200,129,65,35557
+Lava,Lava 91,2.8,3972,3,64,Snapdragon 662,29,17,4108
+Samsung,Galaxy M84,3.9,5184,12,64,Snapdragon 750G,38,70,6438
+Micromax,Micromax 19,4.1,3496,3,128,Snapdragon 695,52,17,1056
+OnePlus,OnePlus 53,2.5,5252,12,512,Snapdragon 888,63,62,57984
+Motorola,Edge 23,2.3,5091,8,256,Snapdragon 720G,77,76,22720
+Vivo,Y72,1.5,4928,6,64,Helio G85,53,23,10024
+Apple,iPhone 37,0.6,5385,16,256,Snapdragon 8+ Gen 1,149,89,142396
+Oppo,Oppo 45,4.6,4343,6,128,Snapdragon 662,38,23,1072
+Oppo,Reno95,2.9,4496,6,256,Snapdragon 732G,99,47,12943
+OnePlus,OnePlus 13,3.4,4281,8,512,A15 Bionic,88,97,39331
+Vivo,Y42,1.4,3121,3,128,Snapdragon 695,44,24,9400
+Realme,Realme 5,5.0,4813,8,64,Snapdragon 720G,69,35,1318
+Xiaomi,Redmi 37,2.3,4313,8,32,Snapdragon 662,62,42,5353
+Xiaomi,Poco 59,3.2,5471,6,64,Snapdragon 732G,75,51,9988
+OnePlus,OnePlus 12,2.0,4195,6,64,Snapdragon 870,93,53,13269
+Vivo,Y43,1.5,5480,12,64,Snapdragon 732G,65,74,18337
+Xiaomi,Mi 52,3.4,5440,8,256,Helio G99,47,73,7413
+Vivo,Y20,2.3,4240,6,64,Helio G85,52,45,9999
+Vivo,V97,3.0,4612,3,128,Snapdragon 662,36,43,4860
+Micromax,Micromax 74,2.7,3336,6,128,Snapdragon 680,36,17,6447
+Motorola,Edge 8,2.3,5051,12,256,A15 Bionic,192,52,68722
+Oppo,A33,4.1,4527,4,128,Snapdragon 662,12,12,1825
+Lava,Lava 61,0.2,3837,4,32,Helio G85,57,36,9197
+OnePlus,OnePlus 84,4.3,4242,8,512,Snapdragon 888,148,112,10173
+Samsung,Galaxy F87,3.6,3868,8,32,Snapdragon 680,23,39,2085
+Xiaomi,Poco 54,3.1,5917,8,128,Snapdragon 8 Gen 3,100,53,19027
+Samsung,Galaxy S52,2.2,5105,8,128,Snapdragon 888,83,109,46906
+Micromax,Micromax 31,1.5,3293,4,64,Snapdragon 680,27,27,2910
+OnePlus,OnePlus 45,4.7,5374,12,512,Snapdragon 8+ Gen 1,129,98,10954
+Realme,Narzo 31,4.2,3615,4,64,Helio G85,11,45,1518
+Realme,Narzo 27,1.7,4161,8,128,Snapdragon 732G,43,67,24732
+OnePlus,OnePlus 10,0.9,5559,16,512,Snapdragon 888,191,72,112087
+Apple,iPhone 28,4.7,5970,16,128,Snapdragon 888,170,76,15455
+Vivo,Y49,2.3,5328,8,128,Helio G88,65,56,16732
+Motorola,Edge 27,1.9,3847,3,128,Snapdragon 680,63,24,8656
+Lava,Lava 38,0.8,3675,4,64,Snapdragon 662,44,25,9515
+Motorola,Edge 59,0.8,4628,6,32,Snapdragon 680,16,44,10434
+Lava,Lava 68,0.2,4734,3,128,Snapdragon 680,11,10,10594
+Vivo,Vivo 2,1.1,4933,12,128,Snapdragon 8 Gen 3,171,107,37655
+OnePlus,OnePlus 69,4.9,4035,16,512,Snapdragon 8 Gen 2,158,67,5799
+Vivo,V33,4.1,4547,8,64,Snapdragon 732G,79,58,6019
+Vivo,Vivo 84,5.0,5330,6,64,Helio G88,83,57,2155
+Samsung,Galaxy S64,4.2,5320,8,256,Snapdragon 732G,44,66,2578
+Micromax,Micromax 10,3.4,3574,3,32,Snapdragon 680,62,30,1040
+OnePlus,OnePlus 21,2.8,5160,8,256,Snapdragon 750G,101,54,12449
+Xiaomi,Redmi 7,0.5,4475,6,128,Helio G99,108,58,36262
+Oppo,A63,1.1,4132,8,64,Helio G85,19,47,10383
+Micromax,Micromax 92,0.4,3548,4,64,Helio G85,53,50,5226
+Xiaomi,Redmi 57,1.8,4552,8,128,A15 Bionic,70,68,65066
+Lava,Lava 12,1.8,3190,6,64,Helio G85,8,28,6706
+Lava,Lava 74,2.6,4403,8,32,Snapdragon 662,16,27,3564
+Xiaomi,Redmi 54,1.5,4157,8,128,Helio G88,63,79,26909
+Vivo,Vivo 39,0.0,4810,8,256,Helio G99,80,54,32316
+Micromax,Micromax 78,4.7,3411,8,64,Snapdragon 662,19,35,1067
+Motorola,Moto 42,1.9,4672,8,64,Snapdragon 680,15,46,4095
+Lava,Lava 91,1.0,4596,12,64,Snapdragon 750G,84,76,28155
+Vivo,Vivo 92,2.1,4772,6,128,Helio G96,108,63,20008
+OnePlus,OnePlus 90,4.5,5099,16,512,Snapdragon 888,69,58,21724
+Apple,iPhone 73,4.9,5387,16,256,Snapdragon 8 Gen 3,132,100,4915
+Vivo,V72,2.9,5178,6,128,Snapdragon 750G,79,58,11465
+Samsung,Galaxy M54,4.6,4175,6,256,Helio G99,50,55,3041
+Vivo,Y61,0.5,5478,12,128,Snapdragon 870,72,37,26857
+Xiaomi,Redmi 83,0.5,5638,8,512,A14 Bionic,110,111,62005
+Lava,Lava 30,4.0,4289,4,32,Snapdragon 695,48,37,1863
+Vivo,Y50,0.0,4439,6,128,Snapdragon 750G,40,69,19064
+Vivo,Y86,4.3,5080,12,128,Helio G96,108,57,5638
+Apple,iPhone 80,0.9,5379,16,256,Snapdragon 8+ Gen 1,199,55,122935
+Vivo,Vivo 48,3.5,5046,8,128,Helio G96,108,41,9474
+Motorola,Moto 72,0.8,3591,4,32,Snapdragon 695,28,38,12263
+Samsung,Galaxy A50,4.8,5035,12,128,Helio G96,84,76,3329
+Motorola,Moto 73,0.2,4451,8,64,Snapdragon 720G,67,47,32005
+Motorola,Edge 71,2.6,5172,6,128,Snapdragon 870,101,56,16332
+Motorola,Edge 14,3.7,5338,6,128,Helio G99,36,61,6078
+Xiaomi,Mi 31,1.0,5204,12,128,Snapdragon 750G,86,43,32898
+Vivo,V45,2.7,4222,4,64,Snapdragon 662,53,28,3656
+Lava,Lava 18,4.8,4609,8,32,Snapdragon 680,25,18,1346
+Apple,iPhone 63,0.7,5295,12,512,Snapdragon 8 Gen 2,154,93,106863
+Xiaomi,Poco 36,3.5,4755,8,128,Snapdragon 778G,73,70,4433
+Motorola,Edge 9,4.0,3814,4,64,Snapdragon 662,60,23,2043
+Oppo,Reno17,2.8,4993,8,256,Helio G88,38,35,6898
+Realme,Realme 55,1.0,5410,6,256,Snapdragon 720G,70,43,35332
+Apple,iPhone 86,4.5,4338,8,256,Snapdragon 8 Gen 2,126,74,13458
+Samsung,Galaxy S17,3.0,5063,16,256,Dimensity 9000,50,46,56627
+OnePlus,OnePlus 10,1.1,4182,16,128,Dimensity 9200,74,85,71681
+Realme,Realme 9,2.7,3017,4,64,Snapdragon 680,30,23,6236
+Micromax,Micromax 12,4.5,3286,3,128,Helio G85,54,34,1090
+Realme,Realme 32,2.8,5228,12,256,Snapdragon 720G,68,77,6656
+Micromax,Micromax 38,3.2,4605,4,64,Helio G85,32,17,2234
+Xiaomi,Mi 47,4.7,4270,8,256,Snapdragon 750G,85,56,4056
+Xiaomi,Mi 2,1.3,4081,8,256,A14 Bionic,177,81,107311
+OnePlus,OnePlus 82,2.7,5261,6,128,Snapdragon 732G,42,52,8427
+Realme,Narzo 76,3.2,4709,3,64,Snapdragon 680,52,37,4417
+Xiaomi,Mi 59,3.1,3112,6,128,Snapdragon 695,55,21,1838
+Samsung,Galaxy M67,2.6,5684,16,256,Dimensity 9200,90,92,29792
+Xiaomi,Mi 43,4.0,3557,3,64,Snapdragon 695,53,46,2409
+Lava,Lava 73,0.8,3322,6,32,Snapdragon 695,44,17,5409
+Samsung,Galaxy F47,1.9,4307,8,128,Dimensity 9000,189,98,43115
+Apple,iPhone 74,1.9,5028,16,128,A14 Bionic,93,73,108895
+OnePlus,OnePlus 37,3.9,4636,12,128,Dimensity 9000,189,103,8699
+Micromax,Micromax 60,1.8,4990,8,32,Snapdragon 680,54,44,9231
+OnePlus,OnePlus 82,4.2,5796,8,256,Dimensity 9200,48,93,21519
+Lava,Lava 63,4.8,4991,4,128,Snapdragon 680,25,15,1056
+Lava,Lava 59,4.9,3173,3,128,Helio G85,16,50,1374
+Micromax,Micromax 31,1.5,4645,8,256,Snapdragon 720G,73,53,21864
+Vivo,V14,0.8,4336,8,128,Helio G99,72,59,19244
+Vivo,Y34,4.3,4185,6,256,Snapdragon 870,70,78,5760
+Apple,iPhone 46,2.0,4100,16,256,A16 Bionic,114,67,31535
+Lava,Lava 13,2.3,4646,4,32,Snapdragon 680,8,13,7787
+OnePlus,OnePlus 75,2.9,5878,8,128,A15 Bionic,64,70,51521
+Xiaomi,Redmi 16,0.2,3944,3,32,Helio G85,44,37,16414
+OnePlus,OnePlus 46,1.1,4383,12,256,Snapdragon 888,162,64,41848
+Motorola,Edge 8,0.4,4784,6,128,Snapdragon 732G,57,74,44741
+Lava,Lava 92,1.8,4115,8,64,Helio G85,44,42,5175
+Samsung,Galaxy A4,4.5,5594,12,128,Snapdragon 888,168,112,13329
+Xiaomi,Mi 35,2.7,4114,6,256,Snapdragon 750G,81,55,18091
+Micromax,Micromax 76,0.1,4434,6,128,Snapdragon 680,44,19,13672
+Motorola,Moto 63,0.2,4115,6,256,Helio G88,60,34,30964
+Micromax,Micromax 44,3.6,4881,6,32,Snapdragon 680,9,19,3324
+Lava,Lava 48,3.5,4356,8,128,Snapdragon 662,14,31,1976
+Realme,Narzo 82,4.8,4329,6,32,Snapdragon 662,53,45,1332
+Micromax,Micromax 40,3.7,3603,4,32,Helio G85,54,10,3656
+Micromax,Micromax 79,1.1,5158,6,128,Snapdragon 778G,50,54,31159
+Apple,iPhone 91,3.4,5493,12,256,Snapdragon 888,50,78,22172
+Apple,iPhone 93,0.0,4790,12,512,A15 Bionic,155,66,123022
+Apple,iPhone 62,3.9,5183,16,512,Snapdragon 8 Gen 2,105,65,23970
+Samsung,Galaxy M34,4.8,4151,12,128,Snapdragon 8 Gen 2,144,65,15078
+Xiaomi,Poco 62,3.5,4883,12,64,Snapdragon 778G,87,43,4470
+Vivo,V93,4.6,5106,8,256,Snapdragon 778G,68,52,2506
+Micromax,Micromax 20,0.3,3007,8,32,Helio G85,26,50,12208
+Samsung,Galaxy M11,2.4,4236,12,256,Dimensity 9200,168,107,64747
+Lava,Lava 49,1.8,3912,3,64,Snapdragon 680,36,39,4864
+Micromax,Micromax 11,3.3,5108,8,256,Helio G96,61,68,5639
+OnePlus,OnePlus 74,4.4,4975,8,64,Snapdragon 750G,82,78,2098
+Motorola,Moto 28,4.0,4258,8,256,Snapdragon 8+ Gen 1,68,100,13700
+Oppo,Reno9,0.4,5139,8,256,Helio G88,73,50,35748
+Samsung,Galaxy F15,2.1,4303,12,256,Snapdragon 778G,106,39,12256
+Lava,Lava 34,1.9,3994,8,32,Snapdragon 680,19,27,6075
+OnePlus,OnePlus 89,1.2,5527,12,256,Dimensity 9200,143,47,71207
+Motorola,Moto 30,0.7,4995,8,64,Snapdragon 695,25,36,11287
+Vivo,Y95,2.4,4057,6,32,Snapdragon 662,40,20,2079
+OnePlus,OnePlus 23,1.0,5705,8,128,Snapdragon 8 Gen 3,111,49,96412
+Vivo,Y65,2.0,4253,12,64,Helio G88,62,56,18116
+Motorola,Edge 45,0.8,4529,12,256,Helio G96,43,51,13817
+Micromax,Micromax 29,3.2,4387,4,64,Snapdragon 695,49,36,3831
+Samsung,Galaxy A83,0.9,4017,6,128,Snapdragon 720G,71,78,33777
+OnePlus,OnePlus 33,1.1,4618,12,256,Snapdragon 870,82,70,16413
+Apple,iPhone 39,3.4,4986,8,256,Dimensity 9200,118,86,23609
+Oppo,Reno98,1.2,4116,12,128,Snapdragon 870,72,76,17004
+Oppo,A52,1.9,4072,12,256,Snapdragon 732G,105,45,18063
+Motorola,Edge 65,1.5,3348,4,64,Snapdragon 662,14,40,3779
+Lava,Lava 88,4.5,4340,3,32,Snapdragon 662,30,24,1863
+Apple,iPhone 60,4.3,4963,8,512,Snapdragon 8 Gen 2,197,119,21255
+Vivo,V49,2.6,4846,6,64,Helio G96,49,45,12689
+Motorola,Moto 11,2.4,5292,8,256,Dimensity 9200,62,45,48109
+Realme,Realme 63,3.9,4596,3,32,Helio G85,47,37,2562
+Motorola,Moto 69,1.0,4764,6,128,Snapdragon 870,99,45,13912
+Vivo,Y40,0.6,4785,12,256,Snapdragon 870,71,43,16508
+Oppo,Reno77,2.6,4888,12,64,Snapdragon 732G,75,64,11637
+OnePlus,OnePlus 94,4.9,4432,16,128,Snapdragon 8 Gen 2,198,109,5920
+Samsung,Galaxy M99,2.7,4099,16,128,Snapdragon 8 Gen 2,75,47,21350
+OnePlus,OnePlus 61,3.5,4420,16,512,Snapdragon 8 Gen 2,50,83,29918
+Oppo,Reno18,2.1,4840,3,128,Snapdragon 662,54,49,2596
+Xiaomi,Poco 26,3.9,5071,6,128,Snapdragon 870,84,51,4284
+Vivo,Y43,1.2,3026,3,32,Helio G85,61,46,10263
+Xiaomi,Mi 93,3.6,4852,6,128,Snapdragon 662,22,39,1943
+Xiaomi,Mi 38,1.8,4386,6,64,Snapdragon 695,55,17,2664
+Realme,Realme 43,1.8,3896,6,128,Snapdragon 662,13,33,10007
+OnePlus,OnePlus 35,4.2,5412,12,256,Snapdragon 8 Gen 3,90,59,11259
+Realme,Narzo 73,3.4,4371,12,128,Snapdragon 750G,77,72,4816
+Motorola,Edge 57,0.2,4535,16,256,Snapdragon 888,51,112,172002
+Apple,iPhone 56,3.3,4509,12,256,A14 Bionic,146,64,53614
+Micromax,Micromax 65,4.2,5015,6,64,Helio G99,94,53,3984
+Samsung,Galaxy F52,4.1,4161,8,128,Helio G88,105,61,3263
+Xiaomi,Poco 84,0.1,3826,8,32,Snapdragon 695,43,45,3338
+Micromax,Micromax 84,3.4,4946,6,64,Snapdragon 680,60,13,5160
+Apple,iPhone 92,3.3,5466,12,128,Dimensity 9000,72,73,12659
+Oppo,A90,0.5,4336,8,64,Snapdragon 732G,84,39,21374
+OnePlus,OnePlus 92,1.7,5550,12,128,A15 Bionic,198,60,102461
+Micromax,Micromax 64,0.0,4507,3,128,Snapdragon 680,35,47,11882
+Realme,Realme 14,1.9,4229,6,128,Snapdragon 680,64,34,5861
+Apple,iPhone 18,0.7,5233,12,256,Helio G99,97,52,44348
+Lava,Lava 27,3.1,3595,6,128,Snapdragon 662,16,21,3998
+Apple,iPhone 87,3.7,5723,16,256,Snapdragon 8 Gen 2,156,46,25117
+Realme,Realme 26,1.3,4329,8,256,Snapdragon 870,64,42,35539
+Oppo,Reno5,1.8,4926,6,256,Helio G96,103,47,25377
+Oppo,Oppo 49,1.9,4959,6,128,Snapdragon 662,11,10,8781
+Motorola,Edge 97,2.9,4512,4,128,Snapdragon 680,20,28,4244
+Xiaomi,Mi 95,2.6,4772,6,128,Snapdragon 750G,67,68,10289
+Oppo,A91,4.7,4081,8,256,Dimensity 9200,200,51,16701
+Micromax,Micromax 91,1.6,3450,4,128,Helio G85,12,42,3936
+OnePlus,OnePlus 28,3.3,4678,12,256,A14 Bionic,103,112,35571
+Samsung,Galaxy M58,1.2,5315,16,512,Dimensity 9000,110,50,116856
+Xiaomi,Poco 93,1.4,5058,8,256,Snapdragon 870,97,61,23459
+Vivo,Vivo 13,0.8,5101,12,64,Snapdragon 732G,40,46,36420
+OnePlus,OnePlus 69,4.1,4891,12,64,Helio G99,51,34,4806
+Xiaomi,Redmi 72,0.4,5682,8,256,A16 Bionic,152,94,104332
+Samsung,Galaxy S69,0.0,5475,16,128,Snapdragon 8 Gen 2,197,50,149708
+Lava,Lava 78,0.4,4896,8,128,Snapdragon 732G,35,63,18639
+OnePlus,OnePlus 82,0.7,5387,12,256,Snapdragon 750G,79,33,30240
+Samsung,Galaxy F69,2.7,4174,8,64,Snapdragon 750G,76,46,11393
+Vivo,Y25,0.6,4374,3,128,Snapdragon 662,37,45,4083
+Oppo,Reno75,2.4,4677,12,128,Snapdragon 8 Gen 2,108,57,43489
+Apple,iPhone 79,3.3,5420,16,128,Dimensity 9000,192,117,32309
+Realme,Realme 29,3.6,5312,12,256,Dimensity 9000,140,62,39089
+Motorola,Edge 63,2.8,4359,12,256,Snapdragon 750G,42,50,20700
+Vivo,V10,3.6,4038,12,256,Helio G96,35,70,9361
+Vivo,V34,2.7,4105,8,128,Helio G85,57,19,3705
+Micromax,Micromax 18,2.3,4045,3,64,Snapdragon 680,31,42,1716
+Micromax,Micromax 58,0.8,4159,4,128,Snapdragon 695,54,40,7534
+Motorola,Edge 48,1.2,5369,6,256,Helio G88,78,57,27539
+Samsung,Galaxy M14,3.5,4067,6,128,Snapdragon 680,24,47,3098
+OnePlus,OnePlus 67,1.3,5992,8,512,Dimensity 9000,151,90,128958
+Motorola,Moto 65,4.4,3900,4,32,Snapdragon 662,12,42,1712
+Realme,Realme 85,1.2,4676,12,64,Helio G88,93,76,24564
+Realme,Narzo 3,1.2,3261,4,32,Snapdragon 680,48,42,2592
+Oppo,Reno52,3.0,4154,3,128,Snapdragon 680,54,28,1582
+Motorola,Moto 29,4.2,4230,4,128,Snapdragon 662,60,21,2090
+Apple,iPhone 30,1.9,4270,6,64,Helio G96,57,66,28795
+Micromax,Micromax 79,3.0,5088,12,64,Snapdragon 750G,43,63,14904
+Lava,Lava 67,2.1,4791,3,128,Helio G85,41,37,4054
+OnePlus,OnePlus 55,0.7,4977,8,128,Dimensity 9200,120,114,84652
+Samsung,Galaxy S67,0.0,5340,6,256,Snapdragon 778G,72,59,27489
+Micromax,Micromax 73,1.8,3564,8,32,Helio G85,34,45,9522
+Lava,Lava 40,2.9,4585,8,128,Snapdragon 680,16,17,5945
+Realme,Narzo 44,4.0,5257,12,256,Snapdragon 870,38,43,5941
+Realme,Narzo 12,0.3,3454,6,32,Helio G85,46,12,16078
+OnePlus,OnePlus 92,4.8,4117,8,512,Snapdragon 888,174,101,4852
+Lava,Lava 77,2.6,4430,4,128,Snapdragon 680,18,12,4213
+Realme,Narzo 52,1.8,4809,8,256,Snapdragon 778G,57,66,11577
+Lava,Lava 45,4.8,3566,4,128,Snapdragon 695,20,39,1054
+OnePlus,OnePlus 65,1.5,5939,8,512,Dimensity 9200,113,113,123644
+OnePlus,OnePlus 97,1.7,5588,12,512,A15 Bionic,165,120,31056
+Xiaomi,Mi 87,3.5,4646,8,128,Snapdragon 720G,98,67,4024
+Xiaomi,Poco 44,0.4,4365,8,128,Snapdragon 720G,77,46,42317
+Vivo,Vivo 31,3.7,4543,6,64,Helio G99,57,48,9434
+Xiaomi,Mi 87,4.8,5008,12,64,Helio G88,101,35,4405
+Apple,iPhone 63,0.9,5565,16,256,Snapdragon 8+ Gen 1,149,73,122570
+OnePlus,OnePlus 65,1.7,5762,16,128,A14 Bionic,165,60,95166
+Samsung,Galaxy A49,2.9,4666,12,512,Dimensity 9200,114,68,46168
+Motorola,Edge 47,0.9,3868,4,64,Helio G85,52,33,7378
+Realme,Realme 13,3.6,4646,4,128,Snapdragon 680,35,34,1643
+Realme,Realme 23,2.1,3275,6,64,Snapdragon 695,27,26,6788
+Realme,Narzo 61,4.2,4197,8,256,Helio G99,74,49,4677
+Oppo,A16,1.8,5391,12,64,Snapdragon 750G,105,69,27502
+Oppo,Reno66,2.4,4915,6,128,Snapdragon 750G,68,62,19092
+Apple,iPhone 10,0.4,4703,8,256,Dimensity 9200,129,82,142977
+OnePlus,OnePlus 47,3.7,5066,12,256,Snapdragon 8+ Gen 1,90,68,11102
+Oppo,Reno96,0.4,3341,8,32,Helio G85,14,14,17274
+Samsung,Galaxy S14,1.3,4318,6,256,Snapdragon 732G,81,52,18994
+Motorola,Moto 68,4.2,3058,3,128,Helio G85,30,30,2764
+Lava,Lava 18,4.8,4428,4,128,Helio G85,46,39,1269
+Lava,Lava 62,2.7,4648,3,64,Snapdragon 662,27,33,3812
+Samsung,Galaxy A45,1.4,5095,8,512,Snapdragon 8 Gen 3,173,106,69544
+Oppo,Oppo 71,1.9,4843,12,128,Helio G96,82,48,14429
+Vivo,Y81,1.2,5255,12,256,Snapdragon 720G,66,51,30658
+Xiaomi,Redmi 15,3.2,5265,8,128,Snapdragon 870,94,45,8024
+Lava,Lava 37,1.3,5464,8,256,Snapdragon 750G,33,47,12918
+Vivo,Y64,5.0,4949,12,64,Snapdragon 750G,74,38,3372
+OnePlus,OnePlus 24,1.0,5723,12,256,Snapdragon 888,51,60,126488
+Motorola,Moto 26,2.3,4192,12,256,Snapdragon 720G,58,63,16901
+Realme,Realme 96,4.7,4066,3,64,Snapdragon 680,38,50,1040
+Samsung,Galaxy A15,1.2,4889,8,64,Snapdragon 778G,53,50,27285
+Vivo,Vivo 75,3.9,4973,16,512,Snapdragon 8 Gen 2,87,92,31030
+Motorola,Edge 98,3.1,4122,12,512,Snapdragon 8 Gen 2,87,113,50743
+Vivo,V83,3.8,4898,12,64,Helio G99,34,77,6538
+Oppo,A91,2.2,3603,8,32,Snapdragon 662,44,21,6355
+Motorola,Moto 9,2.7,4920,8,128,Snapdragon 870,101,56,14348
+Lava,Lava 3,3.1,3745,4,64,Helio G85,54,14,4401
+Motorola,Moto 79,1.4,3839,6,32,Snapdragon 695,14,43,9221
+Realme,Realme 26,0.5,4392,6,64,Helio G96,105,74,42421
+Lava,Lava 7,1.8,4240,3,32,Snapdragon 695,21,41,10841
+Samsung,Galaxy F48,4.0,4119,16,256,Snapdragon 8 Gen 2,183,50,31688
+Xiaomi,Poco 13,0.5,3473,8,32,Snapdragon 680,20,43,13431
+Realme,Narzo 96,0.5,4307,6,128,Snapdragon 695,37,37,15768
+Realme,Narzo 85,0.8,4228,8,64,Snapdragon 662,28,45,7402
+OnePlus,OnePlus 78,1.2,5117,6,128,Helio G99,102,80,20866
+Motorola,Moto 93,0.2,3582,3,128,Snapdragon 662,16,29,3464
+Vivo,Vivo 99,4.1,4412,6,128,Snapdragon 680,40,45,2000
+Motorola,Moto 34,1.8,5192,6,64,Helio G96,64,52,11711
+Vivo,V42,4.0,3354,8,128,Snapdragon 695,52,46,3335
+Oppo,Reno49,0.4,4114,12,256,Snapdragon 888,159,98,63412
+Micromax,Micromax 7,1.5,3084,6,128,Snapdragon 680,44,19,5645
+OnePlus,OnePlus 29,2.2,4807,6,64,Snapdragon 870,75,38,17327
+Oppo,Reno56,3.9,4267,8,256,A16 Bionic,191,70,24133
+Vivo,V68,1.2,4146,8,128,Snapdragon 778G,73,76,25494
+OnePlus,OnePlus 25,1.6,5216,16,128,A15 Bionic,126,66,66863
+Motorola,Moto 26,3.4,4319,16,128,Snapdragon 8+ Gen 1,76,51,23381
+Oppo,Reno15,1.5,4964,8,256,Snapdragon 888,101,113,52037
+Oppo,Reno94,5.0,5423,12,256,Snapdragon 870,34,57,2960
+Samsung,Galaxy M7,2.3,5935,8,128,Dimensity 9000,147,79,73694
+Samsung,Galaxy F30,4.9,5041,16,128,A14 Bionic,128,107,10710
+Vivo,Y72,4.6,4044,6,64,Helio G88,99,52,2943
+Realme,Narzo 46,3.1,4483,16,256,Snapdragon 8 Gen 3,63,77,36715
+Oppo,A51,3.3,4179,12,128,Snapdragon 732G,98,76,11232
+Micromax,Micromax 78,1.6,4110,4,32,Snapdragon 680,49,18,9064
+Oppo,Reno18,2.2,4861,4,128,Snapdragon 695,44,20,4638
+Xiaomi,Mi 94,0.1,4652,8,128,Snapdragon 720G,70,61,39080
+Vivo,Vivo 4,3.8,5253,12,128,Snapdragon 732G,104,72,4912
+Samsung,Galaxy F18,2.5,5238,12,512,A15 Bionic,143,68,48655
+Realme,Realme 53,3.8,4030,8,128,Snapdragon 732G,60,80,8604
+Xiaomi,Redmi 79,2.4,4665,8,64,Snapdragon 870,86,58,20539
+OnePlus,OnePlus 79,4.7,5171,12,256,Snapdragon 870,99,74,5153
+Motorola,Moto 32,2.6,4810,12,64,Snapdragon 870,103,57,14229
+Motorola,Edge 37,2.3,4865,8,256,Snapdragon 750G,38,77,17272
+Motorola,Moto 24,3.9,5920,16,512,Dimensity 9000,82,95,21960
+Realme,Realme 59,0.5,3663,4,128,Snapdragon 695,54,17,4568
+Apple,iPhone 94,4.0,5047,16,128,Snapdragon 8 Gen 3,144,115,20281
+Apple,iPhone 21,4.3,4366,16,128,A15 Bionic,155,84,12299
+Realme,Realme 26,0.0,4518,6,128,Snapdragon 870,95,64,36302
+Motorola,Edge 59,2.1,4162,12,256,Snapdragon 720G,32,48,28039
+Lava,Lava 7,0.9,3112,6,32,Snapdragon 662,17,12,11524
+Xiaomi,Redmi 23,0.8,4582,16,512,A14 Bionic,200,118,141220
+Motorola,Edge 5,0.5,3612,6,64,Helio G85,32,14,15960
+Xiaomi,Mi 16,3.5,4562,8,256,Snapdragon 732G,84,66,6446
+Xiaomi,Poco 68,4.9,4990,12,256,Helio G99,68,60,3132
+Micromax,Micromax 17,3.1,4016,8,64,Snapdragon 680,59,21,6453
+Vivo,Vivo 60,3.1,4241,16,128,Dimensity 9000,154,97,16520
+Vivo,Vivo 89,1.4,5618,8,256,Dimensity 9000,124,109,94047
+Xiaomi,Redmi 51,3.6,5261,6,64,Helio G99,56,54,11379
+Motorola,Moto 83,0.7,3318,8,128,Helio G85,29,39,16214
+Samsung,Galaxy M73,3.6,4646,12,256,Helio G99,34,46,9478
+Apple,iPhone 36,4.2,4694,12,512,A16 Bionic,184,66,20112
+Xiaomi,Redmi 91,4.3,4453,3,64,Snapdragon 680,34,15,1614
+Oppo,A23,0.6,4076,6,64,Helio G88,88,65,16417
+Realme,Narzo 94,4.4,4635,8,64,Snapdragon 750G,44,66,5039
+Samsung,Galaxy S1,1.6,4090,12,256,Snapdragon 870,43,54,21194
+Oppo,A82,4.5,4657,8,128,Dimensity 9000,121,80,15942
+Xiaomi,Mi 36,0.6,5275,12,256,Helio G99,45,46,33604
+Oppo,Reno37,2.9,4350,6,128,Snapdragon 870,75,67,10907
+Motorola,Moto 14,1.9,3176,8,64,Helio G85,19,48,11186
+Oppo,Oppo 92,3.8,5092,6,128,Helio G88,104,41,3743
+Oppo,Reno99,2.3,3474,4,32,Snapdragon 662,63,49,3600
+Apple,iPhone 59,2.4,4133,12,128,Snapdragon 8+ Gen 1,137,106,50286
+Apple,iPhone 66,0.5,5674,16,128,Snapdragon 8 Gen 2,131,116,138816
+Lava,Lava 31,3.1,4122,4,64,Snapdragon 680,32,14,3076
+Micromax,Micromax 73,3.9,4115,4,32,Helio G85,50,14,2722
+Micromax,Micromax 57,0.9,4957,8,32,Helio G85,46,16,12130
+Samsung,Galaxy A75,4.5,5302,8,128,Dimensity 9200,86,102,13990
+Micromax,Micromax 88,4.4,3613,6,64,Snapdragon 695,53,32,1063
+Lava,Lava 38,0.3,4845,3,32,Snapdragon 662,53,45,14877
+Oppo,Oppo 56,3.5,3807,6,128,Helio G85,32,35,2504
+Realme,Realme 72,1.9,4893,6,64,Snapdragon 680,17,28,9816
+Xiaomi,Mi 93,4.4,5347,8,64,Helio G96,42,41,5322
+Micromax,Micromax 59,2.5,4130,8,64,Helio G85,30,24,2885
+Micromax,Micromax 92,2.5,3841,6,32,Snapdragon 662,10,46,4695
+Motorola,Moto 19,3.7,4078,6,64,Snapdragon 695,41,15,2661
+Xiaomi,Poco 75,1.6,4108,8,256,Helio G88,33,63,22418
+Apple,iPhone 38,0.8,5423,16,512,Snapdragon 8 Gen 3,125,117,78335
+Micromax,Micromax 85,5.0,4656,3,64,Snapdragon 695,39,15,1041
+Oppo,Reno36,1.4,4526,6,256,Snapdragon 750G,46,71,16726
+Apple,iPhone 90,1.2,4370,16,128,Snapdragon 8+ Gen 1,135,55,55338
+OnePlus,OnePlus 85,2.2,5305,6,64,Helio G99,105,79,21514
+Oppo,Oppo 7,0.8,3816,8,64,Helio G85,38,44,6346
+OnePlus,OnePlus 68,4.4,4024,12,256,Snapdragon 8 Gen 3,145,85,15921
+Lava,Lava 79,4.6,4757,6,64,Snapdragon 695,25,27,1812
+Micromax,Micromax 94,3.4,4577,4,128,Snapdragon 695,29,21,2458
+Xiaomi,Mi 68,0.5,4913,12,128,Snapdragon 8 Gen 3,120,77,60379
+Xiaomi,Poco 85,4.5,4444,16,512,Snapdragon 8+ Gen 1,79,60,7549
+Micromax,Micromax 15,3.5,3518,6,64,Helio G85,50,14,3974
+Oppo,Reno86,3.8,3662,6,32,Snapdragon 695,57,14,1549
+Apple,iPhone 34,0.9,4142,8,64,Helio G88,82,44,29768
+Lava,Lava 79,3.2,4869,8,128,Snapdragon 695,24,16,1081
+Oppo,Oppo 64,0.7,4311,3,32,Snapdragon 680,50,34,6810
+OnePlus,OnePlus 62,2.2,5728,16,128,A16 Bionic,186,73,26876
+Motorola,Edge 43,3.4,4820,8,512,Dimensity 9000,71,91,31546
+Motorola,Edge 83,1.0,4135,3,64,Helio G85,50,22,7082
+Apple,iPhone 95,0.9,4073,8,128,A16 Bionic,199,75,86781
+Lava,Lava 69,4.8,4662,8,32,Snapdragon 662,10,31,1058
+Samsung,Galaxy A84,3.3,4938,12,256,Snapdragon 732G,51,80,11764
+Samsung,Galaxy F84,0.1,5266,6,64,Snapdragon 870,48,33,23320
+Xiaomi,Mi 76,0.3,4217,6,128,Snapdragon 778G,108,72,24241
+OnePlus,OnePlus 42,0.6,5401,16,512,Snapdragon 888,83,86,170565
+Micromax,Micromax 16,1.4,4551,8,32,Snapdragon 680,52,33,9091
+Micromax,Micromax 81,3.1,4323,6,128,Snapdragon 750G,42,33,5870
+Micromax,Micromax 89,4.0,4582,8,128,Snapdragon 662,16,23,1079
+OnePlus,OnePlus 79,3.5,5221,8,512,Dimensity 9200,175,56,36717
+Samsung,Galaxy A16,4.9,4195,12,128,Helio G88,101,65,2175
+Vivo,Vivo 15,4.0,5403,8,128,Snapdragon 870,54,43,6622
+Apple,iPhone 33,1.7,5648,12,128,Snapdragon 8+ Gen 1,74,51,73766
+Samsung,Galaxy S10,4.5,5477,8,256,Snapdragon 732G,106,53,4180
+Apple,iPhone 42,1.1,4485,16,256,Snapdragon 8 Gen 2,99,93,61812
+Motorola,Edge 19,1.1,5248,12,128,A15 Bionic,147,92,53670
+Apple,iPhone 43,0.6,5417,12,64,Helio G88,67,41,17966
+Realme,Realme 38,3.0,4616,4,128,Helio G85,43,24,1703
+Motorola,Moto 76,2.4,3947,6,32,Snapdragon 680,54,37,7214
+OnePlus,OnePlus 74,4.5,4855,8,128,A16 Bionic,168,109,6063
+Motorola,Moto 58,2.5,3170,3,128,Snapdragon 680,54,36,3055
+Vivo,Vivo 3,2.4,3624,4,128,Snapdragon 695,37,46,8311
+Motorola,Edge 24,3.9,3758,8,128,Snapdragon 695,48,10,3363
+Apple,iPhone 55,3.8,5429,16,512,Snapdragon 8 Gen 2,195,71,38722
+Apple,iPhone 66,4.7,5381,12,128,A15 Bionic,76,94,10017
+Apple,iPhone 72,3.5,4419,8,256,A15 Bionic,109,114,15879
+Micromax,Micromax 97,3.7,3461,6,64,Helio G85,25,42,3100
+Xiaomi,Redmi 63,2.5,4251,8,256,Snapdragon 720G,100,76,20890
+Apple,iPhone 25,4.5,4937,8,128,Snapdragon 8 Gen 2,148,67,9945
+Oppo,Oppo 64,0.8,4418,12,256,Snapdragon 750G,34,51,27627
+OnePlus,OnePlus 38,0.9,4045,8,512,Dimensity 9000,133,97,114839
+Apple,iPhone 59,1.5,4270,12,128,Dimensity 9000,114,74,86537
+Samsung,Galaxy M59,4.8,5266,8,512,Snapdragon 8+ Gen 1,185,81,7737
+Realme,Realme 6,5.0,5176,6,128,Snapdragon 732G,65,56,1839
+Samsung,Galaxy M19,1.9,5105,6,256,Helio G96,70,40,11288
+Realme,Narzo 20,0.0,4512,6,128,Snapdragon 662,53,28,12621
+Micromax,Micromax 44,3.4,4498,8,32,Snapdragon 662,16,45,1233
+Micromax,Micromax 46,0.5,3112,4,128,Snapdragon 662,41,24,14407
+Xiaomi,Redmi 87,3.4,4178,12,128,Snapdragon 870,56,64,8474
+Apple,iPhone 48,1.9,4024,12,256,A14 Bionic,137,84,60597
+Motorola,Edge 57,1.4,4650,8,128,Snapdragon 695,34,18,11685
+Oppo,Reno43,0.3,5209,8,64,Snapdragon 720G,32,59,35597
+Lava,Lava 26,0.9,3781,6,128,Snapdragon 662,39,12,15380
+Oppo,Reno60,1.1,4005,6,128,Helio G88,70,73,32632
+Oppo,A89,3.2,4058,6,128,Helio G99,95,37,11488
+Micromax,Micromax 81,3.4,4995,3,64,Snapdragon 662,40,46,1041
+Samsung,Galaxy F89,0.7,4334,8,256,Dimensity 9000,140,98,111025
+Oppo,Oppo 66,1.0,5286,6,64,Helio G99,108,43,30647
+Oppo,Reno89,1.8,5094,12,128,Snapdragon 720G,50,33,12827
+Motorola,Moto 14,1.1,5030,6,64,Snapdragon 778G,103,72,31003
+Xiaomi,Mi 3,2.4,4638,12,128,Helio G99,49,61,21586
+Oppo,Oppo 29,0.6,5421,8,512,Snapdragon 888,106,84,54014
+Xiaomi,Mi 10,0.1,4991,8,64,Snapdragon 870,57,39,16929
+Oppo,A86,0.1,4197,8,512,Snapdragon 8+ Gen 1,100,120,79777
+Samsung,Galaxy M75,1.7,4328,16,512,Snapdragon 8 Gen 2,109,109,80924
+Micromax,Micromax 92,1.0,3577,4,128,Helio G85,8,16,5392
+Micromax,Micromax 24,4.2,3777,8,32,Snapdragon 695,40,24,1699
+Apple,iPhone 67,0.7,5561,12,512,Snapdragon 8 Gen 3,121,116,129535
+Motorola,Edge 59,3.0,4638,16,256,Dimensity 9200,105,115,41282
+OnePlus,OnePlus 61,4.7,4752,8,128,A15 Bionic,173,58,10555
+Xiaomi,Redmi 52,3.5,4208,12,64,Helio G99,40,56,5700
+OnePlus,OnePlus 93,2.5,5566,16,512,A16 Bionic,199,79,75744
+Micromax,Micromax 66,1.4,4572,8,32,Helio G85,15,26,7816
+Realme,Realme 9,2.5,4054,8,256,Snapdragon 8 Gen 2,131,64,42693
+Lava,Lava 26,1.5,4019,8,128,Snapdragon 695,24,44,7016
+Samsung,Galaxy S50,2.3,4746,8,64,Snapdragon 680,37,12,1931
+Oppo,Oppo 63,2.2,3639,8,64,Helio G85,56,17,7203
+Lava,Lava 72,4.3,4037,3,64,Helio G85,24,41,1953
+Apple,iPhone 42,0.3,5209,8,128,Snapdragon 8 Gen 3,141,89,161595
+Apple,iPhone 45,5.0,4843,12,128,Dimensity 9200,110,76,6556
+Xiaomi,Mi 44,0.8,4102,6,32,Helio G85,37,37,10301
+Motorola,Edge 49,2.9,4660,12,64,Snapdragon 732G,94,39,15069
+Lava,Lava 22,3.1,3744,8,32,Snapdragon 695,39,50,6316
+Lava,Lava 7,1.5,4174,8,32,Snapdragon 695,47,15,11001
+Oppo,Reno61,2.1,4711,8,512,Dimensity 9200,125,109,89907
+Lava,Lava 52,1.3,4055,8,128,Snapdragon 695,56,45,4925
+Lava,Lava 28,3.3,4687,8,64,Helio G85,48,44,5431
+Samsung,Galaxy M60,0.7,4308,12,256,Helio G99,70,60,29896
+Xiaomi,Redmi 35,4.1,5323,6,128,Snapdragon 732G,108,48,4645
+Vivo,Y60,2.4,4893,12,512,Dimensity 9200,57,70,31141
+Oppo,A85,2.8,4319,3,128,Snapdragon 695,39,11,1554
+Oppo,A47,3.4,4813,3,64,Snapdragon 695,61,18,2014
+Lava,Lava 64,4.4,3487,3,64,Helio G85,29,47,2135
+Vivo,Vivo 19,0.5,3438,6,64,Snapdragon 695,34,26,16317
+Apple,iPhone 41,2.7,4972,16,128,A15 Bionic,119,63,42002
+Oppo,Reno5,4.2,5356,8,512,A16 Bionic,109,77,19425
+Apple,iPhone 69,4.3,4906,8,64,Snapdragon 778G,82,49,4038
+Vivo,Vivo 57,3.2,5319,8,64,Helio G88,67,38,14097
+OnePlus,OnePlus 92,2.1,4205,6,256,Helio G99,65,65,10001
+Lava,Lava 89,0.1,3106,4,128,Helio G85,36,18,2965
+Oppo,Oppo 15,0.8,5057,12,256,Helio G96,48,71,38207
+Apple,iPhone 34,0.9,5214,12,256,Dimensity 9000,98,55,84265
+OnePlus,OnePlus 3,4.7,5143,12,256,Snapdragon 732G,61,38,3215
+Realme,Narzo 77,1.3,4182,12,128,A14 Bionic,193,60,34615
+Motorola,Edge 16,1.1,3416,4,64,Snapdragon 680,26,41,7356
+Vivo,Y94,3.4,3856,4,64,Snapdragon 662,58,19,1085
+Vivo,Vivo 48,2.9,4325,8,32,Snapdragon 662,8,40,2159
+OnePlus,OnePlus 91,2.1,5223,12,128,Snapdragon 8 Gen 3,72,116,27578
+Vivo,Y78,4.7,5225,12,256,Helio G96,37,33,2591
+OnePlus,OnePlus 72,0.2,4367,12,128,A15 Bionic,176,108,86346
+Apple,iPhone 19,1.3,4641,8,128,Dimensity 9000,175,80,122246
+Oppo,A79,4.1,4897,6,128,Snapdragon 680,28,37,2899
+Motorola,Moto 72,4.3,4346,8,32,Snapdragon 680,20,19,1061
+Motorola,Edge 56,0.6,5013,6,128,Helio G88,77,78,31930
+Xiaomi,Mi 16,1.7,3417,6,32,Snapdragon 662,61,20,10205
+Micromax,Micromax 68,3.8,3369,8,32,Snapdragon 695,23,41,3243
+Samsung,Galaxy S51,1.9,5902,8,256,A15 Bionic,87,48,35959
+Motorola,Edge 77,3.3,4674,6,256,Snapdragon 750G,89,53,11764
+Samsung,Galaxy M42,4.0,4144,12,256,Snapdragon 720G,80,38,5403
+OnePlus,OnePlus 21,1.9,4824,12,512,A15 Bionic,87,60,57844
+Oppo,Reno17,1.8,3196,6,128,Helio G85,20,41,6687
+Micromax,Micromax 97,2.1,3754,4,64,Snapdragon 695,48,37,2549
+Motorola,Moto 64,2.6,4325,3,64,Helio G85,37,37,1792
+Realme,Narzo 32,2.6,3605,3,128,Snapdragon 695,12,12,5054
+OnePlus,OnePlus 46,1.3,4167,16,128,Snapdragon 8+ Gen 1,77,104,57182
+Samsung,Galaxy M41,2.9,4931,16,256,Snapdragon 8+ Gen 1,115,88,57733
+Xiaomi,Poco 34,4.4,3217,8,128,Snapdragon 695,9,10,1246
+Motorola,Edge 85,4.8,5232,12,128,Helio G99,70,72,4388
+OnePlus,OnePlus 17,0.7,4390,6,64,Helio G88,56,34,20875
+Vivo,V69,1.0,4616,8,64,Snapdragon 778G,92,60,12897
+Realme,Narzo 63,2.4,4760,8,128,Helio G85,23,22,3691
+Samsung,Galaxy F54,4.2,5509,16,512,A15 Bionic,189,82,8133
+Lava,Lava 30,3.6,4081,3,64,Snapdragon 695,44,30,2889
+OnePlus,OnePlus 64,3.1,5323,8,128,Snapdragon 720G,87,34,7466
+Motorola,Moto 65,1.1,5402,8,256,Snapdragon 720G,91,41,40056
+OnePlus,OnePlus 61,4.0,4331,12,64,Snapdragon 778G,68,77,8065
+Realme,Realme 78,2.5,4851,8,128,Snapdragon 870,62,46,18190
+Apple,iPhone 87,0.8,5695,16,128,Snapdragon 8 Gen 2,64,88,95327
+Xiaomi,Redmi 34,5.0,4727,6,256,Snapdragon 778G,66,42,3954
+Motorola,Moto 14,3.9,4248,3,128,Snapdragon 680,10,42,1046
+Vivo,Vivo 94,1.5,3904,8,128,Snapdragon 662,63,16,4031
+Realme,Realme 57,4.8,4013,6,128,Snapdragon 750G,75,51,2792
+Apple,iPhone 47,3.1,4502,8,512,A16 Bionic,155,74,21360
+OnePlus,OnePlus 4,2.2,4020,12,256,Helio G99,40,38,14876
+Realme,Narzo 98,0.2,5313,6,256,Snapdragon 720G,39,73,40114
+Lava,Lava 45,0.0,3572,4,128,Snapdragon 680,33,38,15348
+Micromax,Micromax 90,1.7,4662,8,32,Snapdragon 695,64,29,2970
+OnePlus,OnePlus 67,5.0,4581,6,64,Helio G99,97,68,2298
+Realme,Narzo 31,4.2,4622,16,256,Snapdragon 8 Gen 3,177,59,27422
+Oppo,A16,0.2,4333,3,64,Snapdragon 695,27,46,14856
+Vivo,V73,3.6,4920,4,64,Snapdragon 680,27,28,3650
+Lava,Lava 42,2.6,3394,6,64,Helio G85,14,19,7067
+Xiaomi,Redmi 17,2.4,4913,8,256,A14 Bionic,182,96,63834
+OnePlus,OnePlus 82,2.1,4901,12,128,Snapdragon 750G,85,43,11795
+Motorola,Moto 89,1.1,4969,8,512,Snapdragon 8 Gen 2,88,116,83040
+OnePlus,OnePlus 74,1.4,5070,8,128,Dimensity 9200,143,84,65908
+Samsung,Galaxy A76,2.1,4624,8,64,Snapdragon 870,55,80,16566
+Apple,iPhone 54,2.4,4634,16,256,Snapdragon 8+ Gen 1,134,93,59691
+Lava,Lava 86,2.2,4774,6,32,Helio G85,59,49,7256
+OnePlus,OnePlus 86,4.5,5507,12,512,Snapdragon 8 Gen 3,70,66,20174
+Oppo,Oppo 83,2.8,4394,12,256,Snapdragon 732G,105,36,15635
+Lava,Lava 85,4.7,3368,3,64,Helio G85,58,23,1045
+Lava,Lava 76,0.2,4765,3,64,Snapdragon 695,35,21,10498
+Apple,iPhone 15,4.9,5109,8,256,Snapdragon 8 Gen 2,84,68,6542
+OnePlus,OnePlus 79,4.8,4371,8,512,Snapdragon 8 Gen 2,62,83,9495
+OnePlus,OnePlus 49,4.7,4247,6,64,Snapdragon 732G,62,71,3678
+Lava,Lava 35,0.3,3951,8,32,Snapdragon 680,38,11,10569
+Samsung,Galaxy S32,3.8,5334,8,256,Snapdragon 8 Gen 2,193,97,24663
+Lava,Lava 48,2.7,3344,4,128,Snapdragon 695,35,45,4001
+Motorola,Edge 84,4.9,3001,3,64,Helio G85,25,48,1037
+Vivo,V37,0.2,5093,12,64,Snapdragon 778G,70,38,31637
+Lava,Lava 27,3.1,4960,6,128,Helio G85,29,50,2474
+Apple,iPhone 77,1.6,5871,16,128,Snapdragon 8 Gen 3,48,105,30917
+OnePlus,OnePlus 98,2.0,4166,16,512,A15 Bionic,67,113,31664
+Apple,iPhone 77,1.8,4362,12,64,Snapdragon 732G,47,62,18072
+Vivo,Y88,4.6,3732,4,32,Snapdragon 662,60,49,1621
+Vivo,Y47,0.2,5009,12,256,Helio G96,58,33,21806
+Oppo,A22,2.8,5351,12,256,Snapdragon 750G,104,44,8109
+Realme,Realme 67,3.6,4561,6,256,Snapdragon 720G,34,77,9697
+Motorola,Edge 83,3.4,5331,8,256,Snapdragon 8 Gen 2,158,97,24684
+Motorola,Moto 93,1.1,4569,8,256,Helio G96,89,53,12333
+Xiaomi,Mi 95,1.1,4412,8,32,Snapdragon 662,23,22,4481
+Xiaomi,Redmi 4,3.0,5282,12,256,Snapdragon 888,111,58,45005
+Samsung,Galaxy A10,3.9,5268,8,64,Snapdragon 778G,89,70,4420
+Samsung,Galaxy S17,0.3,5643,12,128,Snapdragon 8 Gen 2,125,100,53849
+Lava,Lava 52,0.5,4841,6,256,Helio G88,33,62,29202
+Micromax,Micromax 84,4.7,4603,3,64,Snapdragon 680,41,31,1246
+Samsung,Galaxy S76,3.9,4396,12,64,Helio G96,97,49,5475
+Micromax,Micromax 18,4.0,3123,4,64,Snapdragon 662,45,37,2076
+Lava,Lava 61,1.5,3702,6,64,Snapdragon 680,8,43,8121
+Lava,Lava 55,1.7,4999,4,128,Snapdragon 680,20,14,5899
+Motorola,Edge 75,2.8,4687,12,128,Snapdragon 778G,85,54,8508
+Samsung,Galaxy S82,1.1,4471,8,256,Helio G99,59,48,28144
+OnePlus,OnePlus 1,1.8,4151,12,128,Dimensity 9200,190,59,40361
+Micromax,Micromax 6,4.9,3407,4,64,Snapdragon 662,19,24,1657
+Apple,iPhone 23,1.0,4360,12,128,Snapdragon 8 Gen 2,53,62,77717
+Vivo,Vivo 48,4.0,5353,6,256,Snapdragon 778G,87,78,3042
+Realme,Realme 69,1.9,3766,6,128,Snapdragon 695,35,50,4647
+Micromax,Micromax 20,1.6,3109,6,32,Helio G85,62,42,8137
+Xiaomi,Poco 79,0.3,4041,8,128,Helio G85,56,42,9408
+Realme,Narzo 68,3.5,5465,8,128,Snapdragon 870,66,70,7436
+Vivo,Vivo 51,1.1,4870,8,256,Snapdragon 778G,52,56,18746
+Xiaomi,Poco 46,1.2,4084,8,256,Helio G88,75,60,25148
+Apple,iPhone 35,1.9,4367,12,128,Snapdragon 8 Gen 2,115,54,54981
+Lava,Lava 36,4.6,3201,3,32,Snapdragon 680,31,12,1285
+Apple,iPhone 25,3.5,4282,16,512,Dimensity 9200,187,78,12160
+Apple,iPhone 52,4.1,5551,16,128,Snapdragon 8+ Gen 1,168,110,28788
+Vivo,V27,2.4,5056,12,256,Helio G88,91,79,22054
+Xiaomi,Mi 55,3.9,5429,8,64,Snapdragon 870,88,61,9031
+Micromax,Micromax 95,0.0,4659,6,64,Helio G85,22,36,10991
+Lava,Lava 73,3.9,4888,4,32,Helio G85,29,46,2853
+Vivo,Vivo 69,1.9,3972,3,64,Snapdragon 662,44,38,7461
+Xiaomi,Mi 5,4.1,5235,8,64,Helio G96,55,45,2874
+Vivo,V9,2.3,4754,12,64,Helio G96,53,53,23179
+Xiaomi,Redmi 62,3.7,4796,6,64,Helio G88,58,52,6323
+Micromax,Micromax 65,3.6,3939,6,32,Snapdragon 695,8,19,2741
+Micromax,Micromax 73,4.4,3942,8,128,Helio G85,10,15,1077
+Oppo,Oppo 54,1.2,5265,12,128,Snapdragon 750G,90,57,38878
+Xiaomi,Mi 31,4.4,4323,8,256,Snapdragon 778G,100,51,5515
+Vivo,Y98,2.8,3755,3,32,Helio G85,40,30,3665
+Vivo,Y4,0.4,5422,12,256,Helio G96,91,57,30177
+OnePlus,OnePlus 15,3.5,4279,12,512,Snapdragon 8 Gen 2,166,107,27469
+Vivo,Y18,2.4,3571,4,32,Snapdragon 695,61,11,6084
+Xiaomi,Redmi 22,0.4,4022,12,128,Snapdragon 750G,51,61,26110
+Samsung,Galaxy A57,3.5,5300,12,256,Snapdragon 720G,45,57,10793
+Micromax,Micromax 99,1.0,4511,8,64,Helio G96,57,38,12080
+Samsung,Galaxy A88,3.3,4451,8,512,A16 Bionic,90,66,15010
+Apple,iPhone 80,1.0,5109,12,256,Snapdragon 8 Gen 2,78,74,59875
+Realme,Narzo 2,1.9,4939,8,128,Snapdragon 8 Gen 2,119,92,31325
+OnePlus,OnePlus 14,3.6,5620,16,128,Dimensity 9000,112,57,36356
+OnePlus,OnePlus 43,0.9,5559,16,256,Snapdragon 8 Gen 3,171,53,84667
+Micromax,Micromax 65,2.9,3027,4,32,Snapdragon 680,47,17,3129
+Vivo,Vivo 18,1.9,3607,4,32,Snapdragon 695,32,23,7892
+Micromax,Micromax 95,4.4,3274,6,64,Helio G85,49,12,1668
+Oppo,Oppo 94,1.7,3496,4,128,Snapdragon 680,11,25,11182
+OnePlus,OnePlus 57,3.1,4132,12,128,Snapdragon 8+ Gen 1,97,51,47355
+Realme,Realme 31,2.5,4872,12,128,Snapdragon 732G,71,43,18010
+Realme,Narzo 37,2.9,4981,4,64,Snapdragon 662,63,40,1628
+Realme,Narzo 65,3.0,3887,4,64,Snapdragon 695,9,34,3650
+Oppo,Oppo 71,3.6,4526,8,128,Helio G96,71,62,6211
+Motorola,Moto 92,2.3,4316,8,128,Dimensity 9000,51,109,71042
+OnePlus,OnePlus 50,2.4,5312,12,64,Helio G96,84,35,10548
+Realme,Narzo 33,3.9,5479,8,256,Helio G99,94,73,8688
+OnePlus,OnePlus 32,2.4,4740,12,256,Snapdragon 750G,35,77,18774
+Motorola,Moto 33,1.2,4184,4,32,Helio G85,15,15,10237
+Micromax,Micromax 67,4.5,4794,8,32,Snapdragon 662,61,37,1071
+Lava,Lava 76,1.5,3842,3,32,Snapdragon 662,48,46,11656
+Oppo,Reno51,3.5,3013,4,64,Helio G85,8,16,1096
+Oppo,Oppo 23,1.9,4441,4,32,Snapdragon 695,39,21,6861
+Vivo,Vivo 96,0.9,4392,8,128,Snapdragon 778G,88,73,43357
+Realme,Realme 49,0.6,4131,8,64,Helio G88,106,48,30494
+Xiaomi,Redmi 97,4.8,5362,16,128,Snapdragon 8 Gen 3,72,72,11512
+Lava,Lava 63,2.4,3690,8,64,Snapdragon 680,31,31,4538
+OnePlus,OnePlus 46,4.4,5651,8,128,Snapdragon 8+ Gen 1,164,96,18369
+Xiaomi,Redmi 90,3.8,3509,6,64,Helio G85,47,40,2660
+Samsung,Galaxy M3,3.2,4788,3,128,Helio G85,28,38,2183
+Micromax,Micromax 55,4.7,4928,8,128,Helio G85,62,16,1605
+Vivo,V74,3.9,4467,3,32,Helio G85,39,15,1445
+Motorola,Edge 85,2.7,3498,4,32,Helio G85,56,15,2189
+Samsung,Galaxy M50,3.8,4451,16,256,Snapdragon 8+ Gen 1,169,60,33170
+Motorola,Edge 29,4.7,5569,16,128,A16 Bionic,135,93,16885
+Lava,Lava 30,1.1,3236,6,32,Snapdragon 680,15,15,7280
+Xiaomi,Mi 41,4.8,5181,12,64,Snapdragon 732G,71,36,3883
+OnePlus,OnePlus 87,4.7,4258,16,512,A16 Bionic,199,73,6356
+Motorola,Edge 29,2.5,4933,6,256,Snapdragon 870,68,42,19908
+Oppo,Reno16,1.4,5446,12,128,Helio G96,59,64,17815
+Apple,iPhone 94,4.7,4460,16,512,A16 Bionic,61,67,12634
+Realme,Narzo 44,2.1,3969,6,64,Snapdragon 662,33,14,6319
+Vivo,V51,0.5,3662,3,128,Snapdragon 680,27,39,13336
+Motorola,Edge 19,1.0,4647,4,128,Snapdragon 695,49,10,7752
+Realme,Narzo 87,4.2,4115,6,128,Snapdragon 778G,92,44,3031
+Apple,iPhone 81,3.6,4501,8,128,Dimensity 9200,109,95,27904
+Realme,Narzo 89,5.0,4373,3,64,Helio G85,63,34,1047
+Xiaomi,Mi 63,3.2,5043,6,64,Helio G88,107,69,10540
+Xiaomi,Mi 50,2.4,4320,8,64,Snapdragon 662,44,18,2109
+Lava,Lava 51,2.8,5098,12,128,Snapdragon 778G,40,66,19168
+Vivo,Vivo 24,4.3,4423,4,32,Snapdragon 662,43,38,2185
+Realme,Realme 12,2.8,4743,3,32,Snapdragon 662,15,42,3378
+Realme,Realme 32,1.5,5063,8,256,Helio G88,100,61,15599
+Lava,Lava 78,2.7,3429,3,128,Snapdragon 695,60,12,2773
+Oppo,Oppo 18,3.0,3442,6,64,Snapdragon 695,16,49,3596
+Oppo,Oppo 52,2.3,4520,12,128,Snapdragon 778G,50,67,12296
+Oppo,Reno83,1.0,3762,4,64,Helio G85,60,19,6792
+Micromax,Micromax 16,2.7,4400,8,32,Snapdragon 662,29,50,2118
+Oppo,Oppo 36,0.0,4772,6,128,Snapdragon 720G,45,40,22499
+Motorola,Edge 90,2.9,4577,16,256,Dimensity 9000,73,51,29435
+OnePlus,OnePlus 62,3.0,4530,8,512,Snapdragon 8+ Gen 1,179,64,49075
+Micromax,Micromax 93,3.2,3758,4,128,Helio G85,46,36,4430
+Apple,iPhone 36,4.8,5066,16,128,A16 Bionic,126,56,9401
+Xiaomi,Mi 94,1.2,4191,6,256,Snapdragon 720G,39,38,32896
+Motorola,Moto 55,3.4,4909,4,64,Snapdragon 695,39,42,3974
+Micromax,Micromax 92,2.1,4094,6,32,Snapdragon 695,55,43,8179
+Realme,Realme 23,0.4,4719,4,128,Helio G85,30,13,9554
+Apple,iPhone 87,1.2,5104,6,128,Snapdragon 720G,70,63,18597
+Micromax,Micromax 83,2.6,4829,3,64,Snapdragon 662,47,41,1594
+Motorola,Edge 14,0.0,5479,6,128,Helio G96,77,33,19700
+Xiaomi,Mi 53,0.6,4998,6,64,Helio G96,64,47,27938
+Apple,iPhone 69,4.1,4222,12,512,Dimensity 9000,160,65,12717
+Samsung,Galaxy A15,0.9,4082,8,256,Snapdragon 8+ Gen 1,155,87,42165
+Motorola,Edge 16,2.1,4126,8,128,Helio G85,53,18,4869
+OnePlus,OnePlus 3,0.6,4704,16,128,Dimensity 9000,108,51,129035
+Micromax,Micromax 62,1.4,3995,3,64,Snapdragon 680,23,49,3762
+Xiaomi,Poco 32,3.3,3878,4,64,Snapdragon 680,53,16,4014
+Micromax,Micromax 30,0.6,3821,3,64,Snapdragon 695,20,19,9392
+Xiaomi,Redmi 53,2.6,4433,4,32,Snapdragon 695,29,37,4743
+Samsung,Galaxy M47,1.4,4718,16,256,Snapdragon 8+ Gen 1,111,85,34888
+Samsung,Galaxy M28,1.4,4573,12,64,Helio G88,87,44,17567
+Oppo,Reno2,3.4,4266,8,128,Helio G99,78,80,11217
+Oppo,A12,4.4,4267,12,256,Snapdragon 732G,47,35,4641
+Motorola,Moto 70,3.1,3617,8,32,Snapdragon 680,42,19,1206
+Lava,Lava 47,2.2,4469,3,64,Snapdragon 695,12,40,4815
+Oppo,Oppo 38,0.2,4159,3,128,Snapdragon 695,20,35,10444
+Lava,Lava 52,3.0,3423,4,32,Snapdragon 695,18,46,2457
+Lava,Lava 39,4.3,3606,6,128,Snapdragon 695,15,20,1066
+Oppo,Oppo 36,4.6,4553,8,512,Snapdragon 8 Gen 2,111,71,12550
+Apple,iPhone 42,0.4,5444,16,256,Dimensity 9200,82,97,125522
+Samsung,Galaxy S46,1.1,4572,6,128,Snapdragon 778G,34,67,31791
+OnePlus,OnePlus 81,3.2,5128,6,128,Snapdragon 732G,60,53,8087
+OnePlus,OnePlus 94,3.6,4754,8,256,A15 Bionic,71,108,15470
+Realme,Narzo 94,0.9,4577,6,128,Helio G96,52,44,38335
+Vivo,Vivo 55,1.2,5861,16,256,Snapdragon 8 Gen 3,73,112,51685
+OnePlus,OnePlus 2,3.8,5319,8,128,Snapdragon 8+ Gen 1,111,55,18344
+Micromax,Micromax 14,2.7,4693,12,64,Helio G88,57,41,14463
+Oppo,Oppo 32,0.3,5417,8,256,Snapdragon 870,101,40,15463
+Oppo,A19,0.0,4459,6,64,Helio G99,86,57,21884
+Vivo,V50,3.4,4464,3,64,Snapdragon 695,18,17,1989
+Oppo,Reno43,0.6,4173,6,256,Helio G99,51,44,28989
+OnePlus,OnePlus 80,4.1,4713,8,256,Snapdragon 8 Gen 2,175,92,15124
+Realme,Realme 41,0.7,3914,8,32,Snapdragon 662,15,46,8451
+Apple,iPhone 99,1.9,4653,8,128,Helio G99,93,77,16885
+Vivo,V64,2.7,5008,12,256,Helio G96,61,57,8246
+Vivo,Vivo 47,0.0,4742,3,64,Snapdragon 695,43,40,4917
+Apple,iPhone 38,2.3,5710,16,256,Snapdragon 888,110,71,78408
+Realme,Realme 49,3.7,5425,8,128,Snapdragon 778G,38,77,4511
+Micromax,Micromax 19,1.8,3161,4,32,Helio G85,8,46,9641
+Realme,Realme 96,2.6,4943,6,64,Snapdragon 695,34,31,4347
+Realme,Realme 78,3.8,5030,6,64,Helio G88,82,60,8577
+Oppo,Reno40,3.5,3867,4,64,Snapdragon 680,13,43,2455
+OnePlus,OnePlus 51,0.9,5527,16,512,Dimensity 9000,67,104,105274
+OnePlus,OnePlus 7,4.0,5324,8,64,Snapdragon 778G,66,39,3406
+Apple,iPhone 21,2.7,4133,8,512,A14 Bionic,50,84,28430
+Samsung,Galaxy S73,2.8,5154,12,128,Dimensity 9200,60,85,19860
+Apple,iPhone 65,1.0,5539,12,512,Snapdragon 8 Gen 2,139,61,124430
+Lava,Lava 4,2.9,4782,8,256,Snapdragon 750G,36,51,8290
+Xiaomi,Mi 92,1.2,3441,4,128,Snapdragon 662,18,42,9127
+Realme,Narzo 80,4.3,4882,6,256,Snapdragon 778G,81,48,3806
+Micromax,Micromax 13,4.0,3292,6,128,Snapdragon 695,63,15,2093
+Realme,Realme 9,1.4,3744,6,32,Helio G85,12,21,10296
+Motorola,Edge 84,4.6,4924,3,128,Snapdragon 662,39,12,1053
+Micromax,Micromax 57,1.8,4730,6,64,Helio G85,13,36,6818
+Samsung,Galaxy S95,4.0,5433,12,64,Helio G96,51,39,4644
+OnePlus,OnePlus 50,4.4,5370,6,128,Helio G88,91,62,4834
+Realme,Narzo 99,2.2,3822,6,32,Helio G85,28,31,6688
+Motorola,Edge 5,2.7,5942,12,128,Snapdragon 8 Gen 3,102,85,56402
+OnePlus,OnePlus 56,4.9,4437,8,128,Dimensity 9200,53,99,7225
+Xiaomi,Redmi 52,0.4,5458,8,128,Snapdragon 720G,99,46,35261
+Samsung,Galaxy F44,4.8,4608,8,128,A15 Bionic,137,98,10581
+Realme,Narzo 46,4.6,4168,8,32,Snapdragon 695,43,48,1067
+Micromax,Micromax 86,4.9,4923,6,32,Helio G85,17,39,1048
+Xiaomi,Poco 53,1.3,4479,3,64,Helio G85,61,18,10466
+Micromax,Micromax 96,4.9,4860,12,256,Snapdragon 732G,53,71,2584
+Vivo,V2,1.9,3745,3,64,Snapdragon 695,27,42,10595
+Motorola,Edge 46,4.1,4872,12,128,Helio G96,46,44,5222
+Lava,Lava 49,1.4,4350,8,128,Snapdragon 695,26,49,14847
+Xiaomi,Mi 79,4.7,4212,12,512,A15 Bionic,187,57,15815
+Samsung,Galaxy F28,1.1,4931,12,128,Helio G88,46,45,40361
+Apple,iPhone 53,4.5,5320,12,256,Snapdragon 732G,82,33,3649
+Oppo,A40,4.2,4628,8,128,Helio G85,23,10,2682
+Samsung,Galaxy M67,4.1,5228,12,256,Snapdragon 888,91,118,18521
+OnePlus,OnePlus 7,4.0,5183,12,128,Dimensity 9000,147,67,18808
+OnePlus,OnePlus 65,0.6,5181,12,512,Dimensity 9000,114,115,61272
+Xiaomi,Mi 81,3.9,4313,8,512,A16 Bionic,187,55,24775
+Realme,Narzo 24,1.2,4838,4,64,Snapdragon 680,20,44,13776
+OnePlus,OnePlus 36,0.4,4294,12,64,Helio G88,106,39,20848
+Xiaomi,Redmi 34,4.5,4190,6,128,Snapdragon 778G,78,46,3702
+Samsung,Galaxy F81,0.4,5407,8,128,Helio G88,72,73,48399
+Realme,Realme 85,2.8,5242,6,64,Snapdragon 870,75,55,11543
+Oppo,Oppo 78,0.1,3047,4,32,Snapdragon 680,63,33,4512
+Realme,Realme 35,1.4,4408,6,128,Helio G88,102,74,20075
+Motorola,Edge 25,1.3,4405,12,256,Snapdragon 720G,67,58,14516
+Vivo,Y56,4.4,3867,6,64,Helio G85,47,16,1754
+Micromax,Micromax 58,0.8,3069,6,128,Snapdragon 662,34,28,11320
+Xiaomi,Redmi 55,4.0,4732,6,64,Helio G99,59,75,4960
+Apple,iPhone 89,0.1,4673,8,256,A14 Bionic,193,86,73256
+Oppo,Reno28,0.5,3569,3,128,Helio G85,49,36,13058
+Apple,iPhone 64,2.5,4562,12,128,Dimensity 9000,79,102,31963
+Vivo,Y3,3.2,5179,6,128,Helio G96,68,41,12579
+Lava,Lava 44,3.2,3142,8,32,Snapdragon 662,61,36,4566
+Apple,iPhone 64,3.1,4805,12,512,Snapdragon 8 Gen 2,164,108,53353
+Micromax,Micromax 7,4.1,3284,3,64,Snapdragon 680,63,37,1047
+Apple,iPhone 89,4.3,4531,8,128,Dimensity 9200,60,83,7209
+Micromax,Micromax 35,3.5,4894,4,128,Snapdragon 662,37,17,1460
+Micromax,Micromax 82,2.2,3250,4,128,Snapdragon 662,38,41,4307
+Motorola,Edge 99,1.5,4169,8,256,Snapdragon 732G,63,75,28823
+Xiaomi,Mi 28,0.1,3442,8,64,Snapdragon 662,20,41,4684
+Micromax,Micromax 98,4.7,4451,8,128,Snapdragon 680,17,42,1079
+Apple,iPhone 80,2.6,5597,12,128,Snapdragon 8+ Gen 1,65,80,47827
+Micromax,Micromax 60,4.4,4525,3,32,Snapdragon 662,9,39,1027
+Lava,Lava 16,4.6,3172,6,64,Helio G85,21,19,1080
+Samsung,Galaxy M13,0.2,4783,12,128,Helio G96,56,51,21154
+Oppo,A67,2.2,5395,6,256,Snapdragon 778G,63,40,11662
+Samsung,Galaxy A9,2.7,4564,6,256,Snapdragon 778G,83,58,12030
+Oppo,Oppo 27,1.7,4589,12,256,Snapdragon 778G,68,79,10098
+Micromax,Micromax 89,1.2,3645,3,32,Helio G85,19,31,12810
+Samsung,Galaxy F43,0.1,4540,6,64,Helio G88,33,71,28053
+Motorola,Edge 15,0.2,3035,6,32,Snapdragon 680,41,42,6134
+Xiaomi,Poco 43,2.3,4718,12,128,Helio G88,94,49,13687
+Apple,iPhone 67,3.9,5755,16,256,A14 Bionic,76,79,31089
+Samsung,Galaxy F29,3.3,4290,12,256,A16 Bionic,55,76,36813
+Xiaomi,Redmi 82,0.5,4560,12,256,Snapdragon 750G,101,61,43133
+Apple,iPhone 76,2.1,4565,12,128,Dimensity 9000,58,119,69717
+Xiaomi,Redmi 73,4.8,4710,8,64,Snapdragon 750G,33,64,3581
+Realme,Narzo 80,2.8,3333,6,64,Snapdragon 662,26,14,5918
+Samsung,Galaxy S7,2.4,4010,12,256,Snapdragon 8+ Gen 1,48,51,37051
+Oppo,Reno86,4.8,4148,4,32,Snapdragon 680,53,27,1044
+Xiaomi,Mi 61,4.7,4509,12,256,Snapdragon 778G,81,60,3638
+Oppo,Oppo 73,2.2,4660,12,64,Helio G96,57,49,11269
+Oppo,A73,4.6,4944,12,64,Snapdragon 750G,80,60,2172
+Apple,iPhone 60,1.8,4955,12,256,Snapdragon 8 Gen 3,166,48,88993
+OnePlus,OnePlus 79,4.5,5611,8,512,A14 Bionic,179,92,8573
+Oppo,A17,2.0,4012,12,512,Snapdragon 8 Gen 3,165,51,33142
+Xiaomi,Mi 38,2.8,5414,8,64,Snapdragon 870,47,80,14415
+Lava,Lava 18,1.1,5383,12,64,Snapdragon 870,70,73,22822
+Micromax,Micromax 9,0.0,4236,3,128,Snapdragon 695,14,25,6610
+Lava,Lava 16,1.5,3990,4,32,Helio G85,61,44,5559
+Micromax,Micromax 82,0.1,3290,4,32,Helio G85,40,44,6396
+Oppo,Reno64,1.8,3563,8,64,Helio G85,52,16,7285
+Realme,Narzo 16,2.8,4022,16,256,Dimensity 9000,56,101,21967
+Motorola,Edge 36,0.0,3324,6,128,Snapdragon 662,62,42,7458
+Lava,Lava 23,3.3,3720,6,64,Snapdragon 662,53,18,2531
+Xiaomi,Poco 62,1.9,3966,4,128,Snapdragon 662,53,42,9125
+Apple,iPhone 75,3.1,4826,8,128,Snapdragon 8 Gen 2,55,65,25809
+Motorola,Edge 42,3.8,4580,4,32,Helio G85,64,21,3388
+OnePlus,OnePlus 79,1.3,4076,12,64,Snapdragon 870,88,56,31110
+Apple,iPhone 49,0.7,5305,16,512,A15 Bionic,99,70,77248
+Oppo,Reno21,2.2,5082,6,64,Snapdragon 778G,106,34,18843
+Realme,Narzo 53,2.8,4770,3,64,Snapdragon 680,19,43,4607
+Micromax,Micromax 46,3.1,4144,4,32,Helio G85,36,37,4815
+Micromax,Micromax 13,0.6,4472,6,256,Snapdragon 732G,101,54,16585
+Oppo,A50,3.5,3139,4,64,Snapdragon 680,12,44,3459
+Micromax,Micromax 80,0.3,4428,3,128,Snapdragon 695,38,26,12432
+OnePlus,OnePlus 98,0.3,4418,16,512,A15 Bionic,132,52,75766
+Micromax,Micromax 45,4.9,4945,8,128,Helio G85,55,49,1088
+Oppo,Oppo 5,2.5,3461,6,64,Snapdragon 680,38,29,6832
+Samsung,Galaxy A69,3.0,4776,16,512,Snapdragon 8 Gen 3,52,115,40996
+OnePlus,OnePlus 90,2.1,4282,8,256,Snapdragon 888,78,92,49573
+Samsung,Galaxy S76,0.1,4845,16,512,Snapdragon 8 Gen 3,193,50,193014
+Vivo,Vivo 8,0.6,3369,6,32,Snapdragon 680,28,32,13093
+Realme,Narzo 85,0.6,3157,3,64,Snapdragon 662,42,23,11057
+Vivo,Y47,3.9,4599,12,64,Snapdragon 778G,99,50,4945
+OnePlus,OnePlus 36,0.4,4280,12,64,Snapdragon 732G,71,80,31462
+Realme,Realme 90,2.2,5565,12,128,Snapdragon 8 Gen 3,53,108,81881
+Micromax,Micromax 8,1.4,4248,8,64,Helio G85,9,34,6366
+Vivo,V56,2.7,5352,8,64,Helio G99,101,55,7707
+Oppo,Reno28,3.8,3698,8,64,Snapdragon 695,58,13,3676
+Oppo,Reno60,2.1,4472,6,32,Snapdragon 680,32,39,7921
+Samsung,Galaxy M11,5.0,5579,16,256,Snapdragon 8 Gen 3,134,118,8682
+Apple,iPhone 84,4.1,5245,8,128,Dimensity 9000,126,117,25688
+Realme,Realme 57,0.0,4075,8,128,Snapdragon 870,103,46,31513
+Xiaomi,Poco 71,1.6,4131,8,64,Helio G88,65,50,15612
+Realme,Realme 30,0.6,4078,6,256,Helio G99,96,61,30672
+Vivo,V34,4.9,4033,16,256,Snapdragon 888,186,50,11994
+Xiaomi,Mi 66,0.4,4417,8,256,Snapdragon 778G,79,76,30681
+Oppo,A78,3.9,4686,8,256,Snapdragon 870,79,63,4792
+Samsung,Galaxy A76,0.1,5247,8,256,Dimensity 9000,178,110,173860
+OnePlus,OnePlus 85,3.6,4780,12,64,Helio G96,41,47,8588
+Xiaomi,Poco 7,3.0,4350,8,64,Snapdragon 662,25,22,6489
+Apple,iPhone 30,2.3,5532,8,512,A16 Bionic,109,101,77454
+Apple,iPhone 47,3.3,5239,8,256,Snapdragon 8+ Gen 1,155,74,41484
+Vivo,Y87,2.9,3282,6,64,Snapdragon 695,29,30,1832
+Lava,Lava 81,4.4,3405,4,64,Helio G85,8,20,1039
+Lava,Lava 96,0.5,4780,3,64,Snapdragon 680,9,20,3944
+Lava,Lava 46,0.6,4427,4,128,Snapdragon 662,26,17,8063
+Micromax,Micromax 10,3.7,3726,8,64,Helio G85,48,38,3456
+Motorola,Moto 93,3.8,4876,3,32,Snapdragon 662,8,47,2727
+Motorola,Edge 23,2.5,5204,8,64,Helio G99,61,52,13381
+Lava,Lava 37,1.6,3652,4,32,Snapdragon 662,10,23,6906
+Micromax,Micromax 37,0.8,3589,6,64,Snapdragon 680,36,24,14888
+Oppo,Oppo 30,3.3,3288,3,32,Snapdragon 680,43,42,4051
+Samsung,Galaxy A1,2.4,4684,3,64,Helio G85,21,28,6171
+Lava,Lava 38,4.6,5466,12,64,Snapdragon 720G,88,60,3547
+Realme,Realme 46,4.0,4524,4,128,Snapdragon 662,12,30,1052
+Lava,Lava 91,3.4,4827,3,64,Snapdragon 680,14,43,2380
+Samsung,Galaxy S32,0.7,3770,4,128,Snapdragon 680,20,26,9790
+Realme,Narzo 17,1.0,4793,3,128,Helio G85,62,23,2366
+Lava,Lava 5,2.1,3538,8,128,Snapdragon 662,45,25,7878
+Realme,Realme 38,3.3,4003,8,128,Snapdragon 662,30,44,3029
+Xiaomi,Redmi 54,4.8,3666,4,128,Helio G85,35,17,1058
+Xiaomi,Redmi 91,0.6,4990,8,256,Snapdragon 870,84,76,21433
+Lava,Lava 8,2.8,3661,6,128,Helio G85,28,36,3776
+Oppo,A63,3.6,3695,3,64,Snapdragon 680,36,36,1595
+Xiaomi,Poco 79,1.6,4238,3,128,Snapdragon 662,9,34,3277
+Lava,Lava 67,1.1,5096,6,64,Snapdragon 732G,100,58,35034
+Realme,Narzo 53,1.1,4501,4,32,Snapdragon 695,10,11,12428
+Motorola,Edge 39,0.1,5293,16,128,Snapdragon 8 Gen 2,56,79,163965
+OnePlus,OnePlus 95,4.4,5765,8,128,A16 Bionic,66,109,17636
+Lava,Lava 13,3.7,4623,8,32,Snapdragon 662,61,48,4335
+OnePlus,OnePlus 39,1.4,4415,8,256,Dimensity 9200,195,105,72188
+Vivo,V36,2.4,4858,4,64,Helio G85,9,41,7882
+Lava,Lava 29,2.9,3050,8,32,Snapdragon 695,36,33,4322
+Apple,iPhone 13,2.8,4425,12,512,A16 Bionic,111,55,27540
+Motorola,Moto 8,3.8,4516,8,128,Helio G99,75,42,3691
+Micromax,Micromax 35,3.5,4546,8,128,Snapdragon 680,39,30,3729
+Motorola,Moto 14,2.1,4158,8,64,Snapdragon 778G,33,43,17037
+Motorola,Moto 5,4.4,4014,4,128,Snapdragon 680,59,43,1571
+Lava,Lava 38,0.6,3602,6,128,Snapdragon 662,28,49,16945
+Realme,Realme 79,4.8,4760,12,256,Snapdragon 732G,64,63,3613
+Realme,Narzo 2,1.6,4367,6,128,Snapdragon 732G,40,33,16801
+Xiaomi,Redmi 13,0.3,4959,12,64,Snapdragon 732G,40,55,36078
+Samsung,Galaxy M37,4.1,4777,8,128,Helio G85,54,29,1761
+Lava,Lava 10,3.0,3210,4,64,Snapdragon 695,19,26,4132
+Lava,Lava 43,2.9,4747,6,128,Helio G85,63,49,5202
+Samsung,Galaxy A12,4.6,5259,6,64,Snapdragon 870,53,63,4767
+Samsung,Galaxy F55,3.3,4669,12,512,A16 Bionic,78,75,37352
+OnePlus,OnePlus 40,4.2,4649,12,64,Snapdragon 720G,59,43,6337
+OnePlus,OnePlus 89,3.9,5403,8,512,Snapdragon 8 Gen 3,159,89,15031
+Motorola,Edge 94,2.1,4263,4,64,Snapdragon 695,31,21,7995
+Apple,iPhone 76,1.6,4192,12,256,Dimensity 9200,176,46,84857
+Oppo,A6,5.0,4442,6,64,Snapdragon 695,48,13,1117
+Motorola,Edge 63,0.9,4535,3,32,Snapdragon 680,31,11,11631
+Realme,Realme 11,2.1,4732,3,32,Snapdragon 695,36,50,7862
+Lava,Lava 84,3.1,3034,6,128,Snapdragon 680,62,30,6797
+Micromax,Micromax 67,0.1,4360,8,64,Snapdragon 680,61,13,4609
+Lava,Lava 11,0.9,4091,8,256,Helio G96,57,77,27311
+Samsung,Galaxy M16,1.7,5163,16,128,Snapdragon 8 Gen 2,192,104,41443
+Realme,Realme 41,3.0,4977,3,32,Snapdragon 662,58,10,2379
+Vivo,V83,4.7,4391,12,256,Helio G96,48,52,1994
+Realme,Narzo 53,1.1,4385,8,64,Helio G88,54,51,18551
+Motorola,Edge 45,3.9,5071,8,256,Helio G96,53,35,8662
+Micromax,Micromax 45,3.2,4396,6,32,Snapdragon 662,29,42,3477
+Vivo,Y34,0.2,4236,12,256,Helio G88,55,63,22079
+Apple,iPhone 42,3.5,5289,12,128,Dimensity 9000,88,98,27942
+Xiaomi,Redmi 40,0.8,5119,6,64,Helio G96,88,72,28281
+Motorola,Edge 93,1.9,3691,8,128,Snapdragon 680,33,29,2477
+Lava,Lava 35,4.8,4820,12,64,Snapdragon 720G,52,65,2320
+Lava,Lava 17,3.3,4110,6,128,Helio G96,50,55,8551
+Samsung,Galaxy A23,1.5,4164,6,64,Snapdragon 732G,58,60,12108
+Lava,Lava 1,2.4,3705,3,64,Snapdragon 680,43,35,7705
+OnePlus,OnePlus 98,4.6,4793,6,128,Helio G99,49,58,5257
+OnePlus,OnePlus 45,2.4,5516,16,128,Snapdragon 888,104,67,72600
+Apple,iPhone 79,3.0,4815,8,512,Snapdragon 888,106,62,38793
+Oppo,A50,3.3,4871,6,128,Helio G88,71,57,10629
+OnePlus,OnePlus 88,2.6,4217,12,128,A16 Bionic,136,57,64930
+Samsung,Galaxy A74,2.5,5405,12,128,Snapdragon 8 Gen 3,172,96,46059
+Oppo,Oppo 78,4.0,4860,8,128,Snapdragon 662,31,40,2949
+Apple,iPhone 55,2.7,4785,16,128,Dimensity 9200,86,45,37456
+Micromax,Micromax 56,0.2,3576,3,32,Snapdragon 662,63,41,9562
+Micromax,Micromax 55,1.7,3606,3,128,Snapdragon 662,25,21,5134
+Motorola,Moto 77,0.6,5498,6,256,Snapdragon 778G,82,48,20743
+Realme,Narzo 56,4.5,3707,8,128,Helio G85,47,25,2026
+Apple,iPhone 78,4.9,5306,8,256,Dimensity 9200,179,55,8211
+Samsung,Galaxy M93,3.3,5808,8,256,Dimensity 9200,77,69,41423
+Micromax,Micromax 89,4.0,3766,8,32,Snapdragon 680,56,37,1374
+Samsung,Galaxy A87,1.4,4010,8,64,Snapdragon 750G,34,59,26167
+Motorola,Edge 13,1.1,4037,12,128,Snapdragon 720G,60,37,31670
+Micromax,Micromax 82,3.0,4108,8,64,Snapdragon 662,43,10,3098
+Motorola,Edge 27,2.7,4348,16,256,Snapdragon 8 Gen 2,113,96,22059
+Lava,Lava 27,3.7,4084,6,64,Helio G85,26,30,2138
+Micromax,Micromax 73,2.2,4566,3,64,Helio G85,43,41,4061
+Realme,Realme 13,2.0,4432,6,256,Snapdragon 750G,69,44,28622
+OnePlus,OnePlus 97,1.1,5844,16,256,Snapdragon 8 Gen 2,129,91,116715
+Apple,iPhone 29,4.3,5013,12,256,A16 Bionic,163,65,10060
+Lava,Lava 84,0.9,4858,3,64,Helio G85,45,36,8005
+Samsung,Galaxy A79,3.1,4164,12,256,Snapdragon 732G,84,34,8881
+Motorola,Edge 3,3.7,4809,8,128,Snapdragon 680,40,22,3984
+Vivo,V26,1.6,4600,6,64,Helio G88,58,69,19922
+Micromax,Micromax 23,4.9,4024,3,128,Snapdragon 680,61,31,1529
+Xiaomi,Mi 88,3.4,5775,16,256,A16 Bionic,146,54,50274
+Lava,Lava 57,2.4,5486,6,128,Snapdragon 870,82,79,19852
+Lava,Lava 55,3.9,3212,4,64,Snapdragon 695,56,47,3149
+Apple,iPhone 19,4.6,5629,12,128,Snapdragon 8 Gen 2,115,57,10647
+Motorola,Edge 44,1.5,3910,6,64,Snapdragon 662,52,26,9169
+Realme,Narzo 4,1.1,4759,12,128,Snapdragon 750G,69,52,33781
+Oppo,A87,1.5,5423,6,64,Snapdragon 732G,69,57,15588
+Vivo,Vivo 75,0.1,4745,12,256,Snapdragon 750G,98,58,38148
+Realme,Narzo 67,1.9,4772,8,128,Snapdragon 680,18,43,6951
+OnePlus,OnePlus 44,1.1,4422,8,128,Snapdragon 888,119,60,103624
+Motorola,Moto 96,4.2,5073,6,256,Snapdragon 870,57,56,5953
+Xiaomi,Poco 9,1.4,4969,3,32,Snapdragon 680,36,46,8129
+Realme,Realme 30,3.4,3934,4,32,Snapdragon 662,46,27,3011
+Vivo,Vivo 17,2.6,3124,4,32,Helio G85,23,47,6738
+Lava,Lava 41,4.0,3149,4,64,Helio G85,15,38,1041
+Lava,Lava 39,2.8,4191,8,32,Snapdragon 680,54,38,6401
+Micromax,Micromax 33,3.8,4231,6,64,Helio G85,48,21,1875
+Oppo,Reno32,1.7,5388,12,256,Snapdragon 778G,71,73,23304
+Realme,Narzo 66,2.4,3334,4,32,Snapdragon 662,56,37,6473
+Motorola,Moto 25,3.9,4474,6,128,Helio G88,96,52,4915
+Oppo,Oppo 74,3.4,3663,4,32,Snapdragon 680,57,35,4910
+Micromax,Micromax 67,4.9,4338,8,128,Helio G85,25,24,1081
+Oppo,A43,3.6,4645,8,128,Helio G96,86,69,6372
+OnePlus,OnePlus 46,3.2,4286,12,256,Dimensity 9200,52,70,22024
+Apple,iPhone 49,1.6,5146,16,128,Dimensity 9200,103,109,67466
+Vivo,V62,4.7,5214,8,64,Helio G88,81,77,4656
+Micromax,Micromax 13,0.3,3701,6,128,Snapdragon 695,31,38,7747
+Xiaomi,Poco 53,4.1,4308,12,128,Snapdragon 778G,105,45,6054
+Apple,iPhone 72,2.7,4596,16,128,Dimensity 9000,83,53,73997
+Apple,iPhone 96,4.4,4377,8,128,Helio G99,61,62,3537
+Oppo,Reno3,0.7,5315,8,128,Snapdragon 870,82,64,41643
+Samsung,Galaxy M3,2.8,3065,6,128,Snapdragon 662,39,28,5158
+Xiaomi,Poco 15,2.7,5051,6,256,Snapdragon 732G,91,72,17484
+OnePlus,OnePlus 58,4.4,4311,12,128,Helio G99,41,44,5022
+OnePlus,OnePlus 74,1.5,5277,8,64,Helio G96,33,47,17557
+Vivo,Y69,2.3,5362,6,256,Snapdragon 750G,77,78,22310
+Realme,Realme 13,0.1,5232,6,64,Helio G99,101,55,19502
+Vivo,Vivo 39,0.8,3555,4,32,Snapdragon 680,57,32,3258
+Motorola,Edge 4,2.2,5523,16,128,A15 Bionic,145,51,57310
+Vivo,V16,0.5,3358,3,32,Helio G85,56,23,4953
+Apple,iPhone 54,1.0,4185,16,256,Snapdragon 8 Gen 2,170,77,112250
+Samsung,Galaxy F52,4.8,4204,12,256,Dimensity 9200,127,53,9816
+Xiaomi,Redmi 61,0.1,4562,12,256,Snapdragon 732G,73,35,20696
+Samsung,Galaxy A18,3.5,5561,8,128,Dimensity 9200,200,71,38548
+OnePlus,OnePlus 23,0.9,5062,6,256,Snapdragon 778G,55,56,42264
+Samsung,Galaxy M52,3.1,4543,12,128,Snapdragon 870,35,34,9847
+Samsung,Galaxy A53,0.2,4772,12,256,Snapdragon 778G,99,43,20110
+Vivo,Vivo 15,4.8,4951,12,512,Snapdragon 8 Gen 3,160,62,12482
+Motorola,Edge 17,1.6,4105,6,128,Helio G85,50,16,7999
+Micromax,Micromax 66,0.6,4929,4,32,Snapdragon 695,50,15,14501
+Oppo,Oppo 32,1.1,3378,6,64,Snapdragon 662,53,39,12009
+Realme,Narzo 85,0.7,4070,12,128,Snapdragon 870,38,45,18598
+Samsung,Galaxy A21,2.0,4023,12,128,Helio G96,93,55,13326
+Vivo,Y70,2.2,4572,12,256,Snapdragon 750G,75,54,24822
+Motorola,Edge 85,0.5,4753,6,128,Snapdragon 662,24,14,15176
+Samsung,Galaxy A13,1.1,3936,3,32,Snapdragon 662,43,28,3878
+OnePlus,OnePlus 65,0.9,5679,16,128,Snapdragon 8 Gen 3,84,73,125089
+Apple,iPhone 73,4.3,5075,8,512,A14 Bionic,140,114,11018
+Realme,Realme 82,3.2,5266,6,256,Helio G96,51,67,12794
+Oppo,A38,1.9,5068,12,256,Dimensity 9200,167,86,34903
+Oppo,Reno40,1.0,4502,3,32,Snapdragon 680,56,36,4331
+Realme,Realme 51,3.9,4323,8,64,Snapdragon 662,45,22,1302
+Oppo,A16,3.6,5199,12,64,Snapdragon 720G,58,61,5284
+Samsung,Galaxy M68,0.5,5287,12,128,Snapdragon 720G,61,75,31564
+Lava,Lava 20,0.4,4544,6,64,Snapdragon 662,10,34,15226
+Motorola,Moto 91,3.5,4997,8,64,Helio G99,98,39,4792
+Motorola,Edge 54,0.3,3215,6,128,Snapdragon 662,54,27,18738
+Apple,iPhone 46,0.4,4207,16,256,Snapdragon 888,110,119,116328
+Oppo,Reno63,2.8,5158,8,256,Snapdragon 870,98,75,12087
+Micromax,Micromax 74,0.5,4979,4,64,Helio G85,45,48,9907
+Samsung,Galaxy F59,2.9,5070,8,256,Snapdragon 8+ Gen 1,158,48,26033
+Apple,iPhone 4,3.6,5739,12,256,Dimensity 9200,136,90,19094
+Samsung,Galaxy M99,4.0,4428,16,512,Dimensity 9000,130,96,33000
+Realme,Realme 43,1.8,4102,4,64,Snapdragon 695,61,29,3124
+Apple,iPhone 97,1.9,4542,16,256,A15 Bionic,137,88,108514
+Realme,Narzo 3,0.6,4191,6,128,Snapdragon 680,52,45,7416
+Xiaomi,Mi 92,3.0,5358,8,128,Helio G99,50,78,9605
+OnePlus,OnePlus 79,2.9,4168,12,128,A14 Bionic,161,50,28592
+Oppo,Oppo 89,4.9,4502,8,256,Dimensity 9200,103,63,3731
+Samsung,Galaxy F57,2.1,5128,12,64,Helio G96,84,44,26520
+OnePlus,OnePlus 34,2.2,4746,6,128,Snapdragon 750G,101,55,9662
+Vivo,V17,0.5,4878,8,128,Snapdragon 680,28,16,16710
+Lava,Lava 60,1.3,4713,3,64,Helio G85,47,38,7631
+Realme,Narzo 72,3.3,5834,12,256,Dimensity 9000,85,53,40036
+Oppo,Reno4,3.6,5005,8,256,Helio G88,49,58,5699
+Oppo,Reno66,4.7,4295,12,256,Snapdragon 870,107,53,5399
+Samsung,Galaxy M76,0.6,4145,12,64,Snapdragon 750G,99,59,40244
+Vivo,Vivo 24,0.1,4902,8,128,Snapdragon 695,15,31,5106
+Micromax,Micromax 53,1.9,3971,4,64,Snapdragon 662,19,16,4616
+OnePlus,OnePlus 12,0.9,4822,6,64,Snapdragon 778G,76,74,30233
+Xiaomi,Mi 78,0.3,5140,6,256,Snapdragon 870,79,39,23498
+Lava,Lava 50,1.5,5163,12,128,Helio G88,40,44,14849
+Vivo,Vivo 88,4.6,4228,6,128,Snapdragon 680,19,38,1781
+Motorola,Moto 69,4.4,5625,8,256,Snapdragon 8+ Gen 1,122,58,12495
+Realme,Narzo 25,3.0,4255,6,64,Helio G85,50,45,6338
+Xiaomi,Mi 44,1.2,4289,6,128,Helio G99,56,58,11983
+Motorola,Moto 67,0.5,4341,6,128,Helio G85,44,46,15016
+Vivo,Vivo 58,3.8,4599,12,128,Snapdragon 778G,83,60,6230
+Motorola,Edge 79,1.9,5019,12,512,Snapdragon 8 Gen 3,62,112,95731
+Xiaomi,Poco 96,4.5,5111,6,256,Snapdragon 870,72,80,2006
+Oppo,A69,0.3,5401,8,256,Snapdragon 750G,97,66,46031
+Samsung,Galaxy S59,4.7,4827,4,128,Snapdragon 680,28,14,1511
+Micromax,Micromax 6,4.6,3421,3,64,Snapdragon 662,8,25,1718
+OnePlus,OnePlus 52,0.2,4290,12,64,Snapdragon 720G,65,60,37239
+Oppo,Oppo 54,4.1,4772,8,64,Snapdragon 870,94,49,6307
+OnePlus,OnePlus 17,3.3,4456,8,512,A15 Bionic,77,59,18467
+Lava,Lava 88,3.6,4423,8,64,Snapdragon 662,42,28,1821
+Xiaomi,Mi 12,2.8,5019,6,64,Helio G88,98,35,11691
+Vivo,Y24,0.4,5420,8,128,Snapdragon 8+ Gen 1,159,92,99252
+Samsung,Galaxy A99,1.1,4651,6,256,Snapdragon 720G,33,42,24516
+Apple,iPhone 51,1.9,5939,12,512,Snapdragon 888,64,73,43292
+Motorola,Edge 9,4.2,5232,16,256,A14 Bionic,190,65,11649
+Samsung,Galaxy S53,2.6,4035,16,512,Snapdragon 8 Gen 3,91,86,43011
+Xiaomi,Mi 49,0.0,4119,8,256,Snapdragon 870,47,47,44880
+Xiaomi,Redmi 74,3.2,4578,16,512,Snapdragon 888,147,102,53202
+Micromax,Micromax 62,4.6,3313,8,128,Snapdragon 680,64,33,1091
+Realme,Narzo 33,4.4,3753,3,64,Snapdragon 695,59,29,1046
+Lava,Lava 17,4.2,3722,4,64,Helio G85,34,36,1671
+OnePlus,OnePlus 42,3.3,4272,16,512,Snapdragon 888,100,76,23979
+Micromax,Micromax 71,4.3,4622,8,64,Helio G85,49,29,1074
+Xiaomi,Redmi 39,4.5,5277,8,64,Snapdragon 750G,57,46,3425
+Lava,Lava 4,3.5,3790,4,64,Snapdragon 680,55,46,4344
+Micromax,Micromax 20,2.1,3959,4,128,Snapdragon 695,16,41,4901
+Xiaomi,Mi 7,1.7,4184,12,256,Dimensity 9200,99,64,53749
+Apple,iPhone 75,4.5,4914,12,256,Snapdragon 8 Gen 2,92,82,11491
+Realme,Realme 21,2.1,4090,8,32,Helio G85,43,45,8035
+Oppo,Oppo 15,3.3,3300,8,32,Helio G85,56,12,1574
+Motorola,Moto 76,3.4,5675,12,256,A15 Bionic,197,118,21231
+Motorola,Edge 44,4.9,4815,6,32,Snapdragon 662,19,18,1179
+Realme,Realme 82,1.6,5456,6,128,Helio G96,95,34,27746
+Apple,iPhone 66,1.4,5065,8,256,Snapdragon 888,129,66,38918
+Oppo,A44,0.2,5344,8,256,Snapdragon 870,42,54,32825
+Micromax,Micromax 39,1.9,4962,8,128,Snapdragon 720G,36,77,24416
+Apple,iPhone 53,3.5,4271,12,512,A15 Bionic,114,115,18536
+Xiaomi,Poco 11,4.0,4870,6,128,Snapdragon 680,15,11,3222
+Xiaomi,Mi 48,0.3,5171,6,64,Snapdragon 870,41,33,40501
+Apple,iPhone 20,2.9,5977,12,512,Snapdragon 8 Gen 2,132,58,47679
+Realme,Realme 24,0.5,4187,6,128,Snapdragon 778G,61,46,16063
+Lava,Lava 91,4.9,5239,12,64,Snapdragon 870,92,51,3515
+Lava,Lava 26,1.3,5110,12,64,Snapdragon 778G,47,77,29905
+Apple,iPhone 21,2.0,5712,16,256,Dimensity 9200,153,109,79064
+Oppo,Reno31,2.7,4341,6,64,Snapdragon 695,56,20,1632
+Apple,iPhone 80,3.8,4880,6,256,Snapdragon 778G,89,33,8818
+Apple,iPhone 73,1.3,5719,12,256,A15 Bionic,139,106,71691
+Motorola,Moto 30,2.9,4087,12,128,Helio G88,84,62,16859
+OnePlus,OnePlus 58,0.8,5511,12,256,Dimensity 9000,54,62,135861
+Realme,Realme 56,4.0,5355,6,64,Snapdragon 778G,107,44,3961
+Motorola,Edge 26,0.1,4803,8,256,Snapdragon 888,188,80,78451
+Motorola,Moto 63,4.8,4122,8,64,Helio G88,40,53,3739
+Realme,Narzo 28,2.1,4026,8,256,Snapdragon 720G,52,54,22351
+OnePlus,OnePlus 68,1.4,5484,12,512,A15 Bionic,80,92,87593
+Motorola,Moto 27,4.7,5409,6,128,Helio G99,92,50,3649
+Apple,iPhone 42,3.9,5172,8,512,Snapdragon 888,199,75,33501
+Motorola,Edge 66,4.4,3786,4,128,Helio G85,28,15,1597
+Oppo,A25,4.0,4565,16,128,Snapdragon 888,141,52,20623
+Samsung,Galaxy F72,0.7,4558,12,256,Snapdragon 888,128,113,71922
+Micromax,Micromax 94,0.3,4812,4,128,Snapdragon 680,59,42,8134
+OnePlus,OnePlus 39,1.3,4295,8,64,Helio G96,35,74,25811
+Motorola,Moto 58,3.1,4137,4,128,Snapdragon 662,36,30,1589
+Vivo,Y37,0.8,3263,6,32,Snapdragon 662,15,13,15338
+Apple,iPhone 71,0.1,4889,16,256,Snapdragon 8 Gen 3,149,67,98971
+Apple,iPhone 66,0.3,5468,16,128,Snapdragon 8+ Gen 1,175,53,50572
+Lava,Lava 12,3.8,4731,8,64,Snapdragon 778G,84,54,9000
+Lava,Lava 83,3.9,5422,6,256,Snapdragon 750G,43,46,5579
+Oppo,Oppo 83,3.4,4049,6,256,Snapdragon 870,60,63,4543
+Vivo,Vivo 65,1.6,3793,8,32,Snapdragon 695,40,28,8035
+OnePlus,OnePlus 26,2.9,4427,8,512,Snapdragon 8 Gen 2,173,45,36746
+Apple,iPhone 51,1.1,5098,8,512,Dimensity 9000,120,79,104858
+Realme,Narzo 43,1.0,4838,6,64,Snapdragon 695,15,28,8721
+Lava,Lava 24,0.6,3793,3,128,Snapdragon 662,63,23,6351
+Vivo,Y47,2.3,4326,4,128,Snapdragon 695,64,26,3279
+Vivo,Y27,2.5,4474,8,128,Snapdragon 680,28,39,4940
+Motorola,Edge 86,4.3,4508,6,256,Snapdragon 870,45,33,6924
+Samsung,Galaxy S39,2.2,4492,4,32,Snapdragon 680,11,33,3763
+Apple,iPhone 84,0.1,5577,8,128,A15 Bionic,125,63,87748
+Vivo,V96,4.8,4062,8,64,Snapdragon 732G,33,40,1822
+Micromax,Micromax 35,0.1,4153,8,32,Snapdragon 695,54,19,6711
+OnePlus,OnePlus 56,4.2,4844,8,128,Snapdragon 8 Gen 2,195,50,24622
+Oppo,Reno62,1.0,3547,3,128,Helio G85,25,22,6083
+Samsung,Galaxy F72,4.8,5000,6,256,Snapdragon 778G,38,51,2905
+Motorola,Moto 48,3.3,3760,4,64,Helio G85,55,50,2456
+OnePlus,OnePlus 99,1.5,5667,16,256,A16 Bionic,186,97,66183
+Oppo,A46,3.2,3923,4,32,Snapdragon 680,29,42,5427
+Lava,Lava 74,0.7,4671,4,128,Helio G85,33,15,16283
+Lava,Lava 74,0.0,4913,4,128,Snapdragon 695,22,31,11180
+Apple,iPhone 67,3.3,4804,8,512,Snapdragon 8 Gen 2,137,97,42201
+Motorola,Moto 92,0.0,5625,16,128,Dimensity 9200,174,63,54787
+OnePlus,OnePlus 70,3.2,5948,8,128,Snapdragon 8 Gen 2,52,48,24737
+Xiaomi,Redmi 16,2.1,4732,16,256,A16 Bionic,50,83,51690
+Oppo,Reno62,3.2,5215,6,256,Helio G99,94,35,10466
+Oppo,A97,2.7,3200,8,128,Snapdragon 662,45,49,8360
+Motorola,Edge 5,4.8,4554,3,64,Snapdragon 695,24,44,1037
+Xiaomi,Poco 44,1.2,4961,6,128,Helio G88,71,68,31007
+OnePlus,OnePlus 76,4.3,5599,8,512,Snapdragon 8+ Gen 1,161,53,17545
+Micromax,Micromax 33,2.9,4429,8,32,Snapdragon 680,36,28,5866
+Micromax,Micromax 88,0.8,4714,3,32,Snapdragon 695,38,41,6089
+Realme,Realme 39,0.9,3696,8,32,Snapdragon 695,53,38,13104
+Realme,Realme 57,2.5,5431,8,64,Snapdragon 778G,99,77,13078
+Samsung,Galaxy F9,0.3,4538,16,256,Snapdragon 888,169,96,129360
+Realme,Realme 12,2.9,5361,6,128,Snapdragon 720G,101,56,13420
+Realme,Realme 72,0.2,3414,4,64,Snapdragon 662,16,35,2919
+Samsung,Galaxy M75,2.7,4621,8,256,Snapdragon 888,110,106,63526
+Motorola,Moto 13,0.9,5132,12,256,Snapdragon 750G,101,37,20268
+Realme,Realme 62,2.6,3148,4,32,Snapdragon 662,48,36,8228
+Oppo,A6,4.4,4808,6,64,Snapdragon 732G,79,58,4540
+Realme,Narzo 83,4.4,4301,4,32,Helio G85,46,43,1145
+OnePlus,OnePlus 9,2.8,5442,8,512,A16 Bionic,58,92,32438
+Apple,iPhone 40,4.3,4962,16,256,A14 Bionic,146,120,24383
+Micromax,Micromax 61,1.7,4416,8,64,Snapdragon 695,42,43,8516
+Oppo,A77,2.6,3641,6,32,Snapdragon 662,44,22,3728
+Apple,iPhone 36,1.3,4868,16,512,Dimensity 9200,96,62,120881
+Apple,iPhone 27,4.0,5191,16,128,Snapdragon 888,78,82,23956
+Apple,iPhone 48,1.2,4991,16,256,Dimensity 9000,193,103,91859
+Micromax,Micromax 49,4.1,4805,6,64,Helio G88,56,49,6137
+Lava,Lava 66,2.8,3407,6,32,Snapdragon 695,35,50,4335
+OnePlus,OnePlus 24,0.6,5556,8,128,A14 Bionic,65,80,52581
+Realme,Narzo 27,0.2,4352,3,32,Snapdragon 662,15,31,12575
+Vivo,V78,2.9,4546,12,128,Helio G99,62,42,6884
+Realme,Narzo 27,2.7,3035,4,32,Helio G85,44,49,2876
+Vivo,Vivo 31,2.3,3339,4,32,Snapdragon 680,25,16,1613
+OnePlus,OnePlus 58,1.1,4205,8,256,A16 Bionic,161,101,57165
+OnePlus,OnePlus 27,4.4,5006,12,512,A15 Bionic,135,86,6720
+OnePlus,OnePlus 48,0.7,4158,12,256,Helio G96,80,43,37918
+Apple,iPhone 32,3.6,5840,8,256,Snapdragon 888,168,48,36743
+Xiaomi,Mi 50,2.9,4736,8,64,Helio G88,94,60,16893
+Xiaomi,Redmi 30,1.3,4532,8,64,Snapdragon 732G,53,47,35543
+OnePlus,OnePlus 12,3.5,4325,8,512,Snapdragon 8 Gen 2,189,51,21629
+Oppo,A19,4.3,4570,6,64,Snapdragon 778G,84,52,2959
+Xiaomi,Poco 84,3.9,4360,8,256,Snapdragon 750G,92,60,8952
+Vivo,Vivo 9,3.9,3551,4,128,Snapdragon 662,15,39,2616
+Realme,Realme 32,3.9,3666,4,64,Snapdragon 695,40,11,2150
+Realme,Realme 17,1.2,5247,12,512,A15 Bionic,119,104,61121
+Xiaomi,Mi 82,3.0,3086,3,64,Helio G85,16,10,2704
+Motorola,Edge 71,2.7,3827,8,128,Helio G85,41,32,7289
+Lava,Lava 65,4.3,3258,3,32,Snapdragon 662,12,48,1223
+OnePlus,OnePlus 48,0.1,4997,8,128,Snapdragon 8+ Gen 1,103,100,151201
+Micromax,Micromax 84,4.0,3811,4,32,Helio G85,9,24,3194
+OnePlus,OnePlus 48,4.4,4948,8,256,Snapdragon 8 Gen 2,61,76,8193
+Samsung,Galaxy F84,4.4,4159,16,256,A15 Bionic,138,110,16328
+Motorola,Edge 25,1.6,5037,8,128,A14 Bionic,73,63,96095
+Samsung,Galaxy M4,2.2,4684,12,128,Snapdragon 720G,76,72,14164
+Lava,Lava 98,2.4,4563,3,128,Snapdragon 695,57,45,8018
+Realme,Narzo 43,3.3,3900,6,32,Helio G85,17,22,1296
+Vivo,Y2,4.8,4398,12,512,Snapdragon 8+ Gen 1,97,98,16411
+Micromax,Micromax 1,5.0,3334,3,64,Snapdragon 695,54,40,1269
+Realme,Narzo 15,0.4,3941,6,128,Helio G85,54,33,18455
+Oppo,Reno95,1.7,5361,8,256,Snapdragon 720G,51,75,28466
+Vivo,Vivo 56,2.4,4672,12,128,Snapdragon 870,95,79,16138
+Oppo,A14,4.1,4136,4,32,Snapdragon 680,64,25,1965
+Lava,Lava 96,2.0,4160,6,64,Helio G85,13,25,3654
+Xiaomi,Mi 56,2.0,3885,4,64,Snapdragon 662,38,11,4547
+Vivo,Y51,2.9,4830,8,64,Snapdragon 750G,68,48,12953
+Micromax,Micromax 11,0.5,3168,3,32,Snapdragon 695,42,37,11307
+Realme,Realme 61,0.9,3273,6,64,Snapdragon 695,51,32,11080
+Oppo,Oppo 75,0.4,4080,12,64,Helio G96,56,43,48210
+Motorola,Edge 79,4.2,4146,16,256,Dimensity 9200,83,53,17039
+Lava,Lava 89,1.4,4805,8,256,Helio G88,52,77,23140
+Lava,Lava 54,4.0,3481,6,128,Helio G85,28,23,1199
+Realme,Realme 76,4.4,4302,8,256,Snapdragon 8 Gen 2,80,64,19275
+Apple,iPhone 92,2.4,4839,8,512,Snapdragon 888,189,120,48168
+Samsung,Galaxy F25,1.7,4100,8,256,A15 Bionic,147,68,103831
+OnePlus,OnePlus 58,0.7,4669,12,256,Snapdragon 750G,86,75,22870
+Realme,Narzo 12,2.4,3685,4,32,Helio G85,64,18,3660
+Vivo,Y5,3.9,4293,6,128,Snapdragon 662,29,49,1740
+Motorola,Moto 28,0.7,4393,6,128,Snapdragon 680,33,43,11493
+Samsung,Galaxy M69,5.0,4934,6,128,Snapdragon 778G,74,34,2405
+OnePlus,OnePlus 41,4.2,4456,8,128,Snapdragon 870,70,74,7804
+Micromax,Micromax 1,2.7,3083,4,64,Helio G85,23,35,1192
+Xiaomi,Redmi 69,4.1,4119,8,32,Snapdragon 662,40,50,3022
+Samsung,Galaxy A69,3.3,4588,6,64,Helio G99,81,68,11094
+Vivo,Y11,1.6,4502,12,128,Dimensity 9200,73,61,93485
+Oppo,A21,4.5,3417,4,64,Snapdragon 695,14,28,1041
+Realme,Realme 31,0.3,4577,6,32,Snapdragon 695,15,38,8413
+Lava,Lava 62,3.3,3569,3,64,Snapdragon 680,58,15,2512
+Vivo,Y93,0.1,5270,6,64,Snapdragon 750G,52,42,27558
+Lava,Lava 4,1.7,4797,8,64,Snapdragon 750G,97,58,14189
+Motorola,Moto 96,1.1,4345,8,128,Snapdragon 662,57,39,8050
+Vivo,Vivo 58,0.9,4169,6,32,Snapdragon 662,50,33,11512
+Samsung,Galaxy F11,0.7,3196,3,128,Snapdragon 662,16,40,9378
+Samsung,Galaxy M32,1.6,4871,8,64,Snapdragon 750G,45,36,18505
+OnePlus,OnePlus 44,4.2,4152,12,128,Snapdragon 720G,41,64,4039
+Samsung,Galaxy M24,3.6,4780,4,128,Snapdragon 695,46,48,4252
+Xiaomi,Redmi 41,4.4,3374,4,128,Snapdragon 695,59,15,1064
+Lava,Lava 92,2.7,4182,6,128,Helio G85,50,29,2069
+Samsung,Galaxy F12,3.3,4551,16,128,Snapdragon 8 Gen 3,83,53,15962
+Motorola,Edge 52,2.7,4541,8,512,Dimensity 9000,191,76,22821
+Micromax,Micromax 81,4.1,3963,4,128,Snapdragon 680,53,18,1148
+Samsung,Galaxy M74,4.0,4384,8,256,Snapdragon 732G,62,36,6038
+OnePlus,OnePlus 45,0.7,5994,16,256,Snapdragon 888,196,81,80439
+Xiaomi,Redmi 83,3.0,3002,3,64,Snapdragon 662,45,22,5570
+Micromax,Micromax 86,1.2,4456,3,32,Snapdragon 695,23,12,11897
+Realme,Narzo 15,2.9,4334,4,128,Snapdragon 695,15,10,3671
+Motorola,Moto 48,1.6,4841,12,512,Snapdragon 888,180,80,83641
+Realme,Narzo 25,4.3,5356,6,128,Snapdragon 870,94,50,4127
+OnePlus,OnePlus 8,3.7,5073,12,128,Snapdragon 8+ Gen 1,153,59,18157
+Realme,Realme 61,3.9,5084,6,256,Snapdragon 732G,90,55,5152
+Oppo,A35,0.8,3451,8,32,Helio G85,9,25,11847
+Lava,Lava 15,1.3,3759,6,128,Snapdragon 662,14,27,13805
+Samsung,Galaxy S31,4.5,4516,8,512,A14 Bionic,190,118,22784
+Motorola,Moto 20,4.8,3670,8,128,Snapdragon 680,29,10,1082
+Oppo,A33,3.5,3556,4,128,Snapdragon 662,33,48,3051
+Motorola,Moto 42,0.2,3688,6,64,Snapdragon 662,56,25,11963
+OnePlus,OnePlus 89,0.4,5157,6,64,Helio G88,84,35,21291
+Xiaomi,Poco 57,3.6,4452,12,64,Snapdragon 870,59,56,4529
+Micromax,Micromax 83,2.9,3921,4,32,Snapdragon 695,29,25,4400
+Oppo,Reno96,3.1,4558,4,32,Snapdragon 680,38,27,4012
+Samsung,Galaxy F28,4.0,4817,6,32,Snapdragon 680,13,42,2583
+Oppo,Reno45,4.7,5542,12,512,Snapdragon 8 Gen 2,90,48,18712
+Micromax,Micromax 25,0.9,4321,6,256,Snapdragon 732G,37,79,20285
+Vivo,Y8,3.3,4462,12,64,Snapdragon 732G,36,40,11813
+Oppo,A20,3.4,4707,4,64,Snapdragon 662,32,10,1445
+Realme,Narzo 14,0.4,3322,4,32,Helio G85,17,36,4319
+Realme,Narzo 58,0.8,5217,12,256,Helio G96,104,46,27091
+Motorola,Edge 78,1.1,4041,6,128,Helio G88,69,57,37030
+Micromax,Micromax 7,1.1,4434,3,128,Snapdragon 680,38,35,13141
+Realme,Realme 17,1.2,3103,3,32,Snapdragon 662,42,45,3423
+Xiaomi,Redmi 71,0.7,4365,6,128,Snapdragon 732G,94,46,19246
+Xiaomi,Poco 57,0.4,5476,12,256,Helio G99,42,80,42103
+Oppo,A4,0.2,3023,3,128,Snapdragon 695,52,11,16134
+Realme,Realme 11,3.4,3984,3,64,Snapdragon 662,58,44,3407
+Micromax,Micromax 46,1.6,5376,6,256,Snapdragon 750G,69,51,15905
+Realme,Narzo 37,2.5,4864,3,32,Snapdragon 695,19,28,5084
+Motorola,Edge 60,0.1,5227,8,128,Dimensity 9000,114,76,99254
+Xiaomi,Poco 36,2.7,4829,8,256,Snapdragon 750G,47,48,13941
+Lava,Lava 48,3.3,3749,6,32,Snapdragon 695,58,46,2794
+Samsung,Galaxy S53,1.0,4840,12,256,Helio G99,103,62,33922
+Samsung,Galaxy A17,0.3,4548,6,64,Snapdragon 778G,82,49,46098
+Lava,Lava 81,3.7,4970,4,128,Snapdragon 680,38,41,4187
+OnePlus,OnePlus 68,3.2,4818,8,64,Snapdragon 750G,51,76,5707
+Micromax,Micromax 67,2.9,4371,6,64,Snapdragon 680,27,20,1409
+Realme,Narzo 28,0.5,4515,6,128,Helio G96,37,57,22159
+Apple,iPhone 24,2.0,4469,16,512,Snapdragon 8+ Gen 1,142,88,73602
+Samsung,Galaxy F49,1.5,4573,8,256,Snapdragon 870,105,66,25216
+Xiaomi,Poco 90,2.5,4365,8,128,Snapdragon 870,49,62,17574
+Apple,iPhone 38,1.2,5876,8,128,A14 Bionic,138,69,118443
+Apple,iPhone 51,3.6,5652,8,128,A15 Bionic,71,57,33643
+Xiaomi,Poco 26,1.2,4187,12,256,Snapdragon 750G,57,64,18583
+Apple,iPhone 53,4.3,5481,6,64,Helio G99,96,64,6807
+Xiaomi,Poco 53,3.9,5475,12,64,Snapdragon 870,33,44,5070
+Samsung,Galaxy M54,0.6,4261,12,256,Helio G96,33,48,36868
+Motorola,Edge 77,0.6,5484,8,64,Helio G99,59,58,23986
+Samsung,Galaxy S16,4.4,5309,16,256,Snapdragon 888,75,114,11765
+Lava,Lava 76,0.7,3834,4,32,Snapdragon 680,60,20,5420
+Motorola,Edge 54,0.4,4522,6,256,Helio G96,69,41,35856
+Samsung,Galaxy S44,1.2,4809,8,128,Snapdragon 778G,37,66,28568
+Realme,Realme 6,4.7,4113,12,64,Snapdragon 778G,78,57,3303
+Samsung,Galaxy F10,1.6,5526,8,128,Dimensity 9000,92,72,51409
+OnePlus,OnePlus 56,2.9,4994,16,256,Snapdragon 8+ Gen 1,156,116,56206
+Lava,Lava 96,4.8,3237,4,64,Helio G85,43,10,1627
+Apple,iPhone 86,4.6,5508,16,128,Snapdragon 888,152,50,9278
+Micromax,Micromax 14,3.3,3924,3,128,Snapdragon 662,60,13,3692
+Micromax,Micromax 37,2.9,4914,3,128,Snapdragon 680,36,26,4778
+Micromax,Micromax 99,3.1,4654,8,128,Helio G85,26,45,4284
+Lava,Lava 75,1.9,4949,4,32,Snapdragon 662,29,46,2557
+Lava,Lava 23,4.5,3221,4,32,Helio G85,26,19,2005
+Lava,Lava 53,3.1,3047,8,32,Helio G85,33,50,1774
+Samsung,Galaxy A96,1.1,5150,12,64,Helio G99,98,71,19972
+Micromax,Micromax 67,0.7,4837,3,64,Snapdragon 662,60,10,17555
+Xiaomi,Poco 73,3.1,3699,3,128,Snapdragon 662,59,19,3434
+Realme,Narzo 12,3.9,4783,12,128,Snapdragon 778G,76,59,8201
+Vivo,Y55,0.5,5701,16,128,Dimensity 9000,96,112,92969
+Xiaomi,Mi 35,2.0,4305,6,256,Snapdragon 870,71,65,15962
+Realme,Realme 1,0.0,4745,8,128,Snapdragon 695,33,34,4003
+OnePlus,OnePlus 11,3.3,5667,16,256,A16 Bionic,54,51,15922
+Micromax,Micromax 38,3.1,3149,6,32,Snapdragon 680,37,36,5565
+Lava,Lava 83,2.1,4294,6,256,Snapdragon 720G,79,47,20825
+Motorola,Edge 51,0.8,5462,8,64,Snapdragon 750G,83,59,34409
+Apple,iPhone 96,4.4,5484,16,256,Snapdragon 8 Gen 2,146,51,10311
+Oppo,Reno87,2.7,4137,8,128,Snapdragon 8 Gen 2,99,103,34622
+Apple,iPhone 26,1.7,5968,12,128,A15 Bionic,167,114,32609
+Realme,Realme 78,0.8,3777,3,32,Snapdragon 662,56,37,5584
+Motorola,Edge 49,0.6,4446,8,64,Snapdragon 720G,101,51,24611
+Realme,Narzo 7,0.7,3810,6,128,Snapdragon 662,10,16,8877
+Samsung,Galaxy A88,1.3,4208,12,256,A15 Bionic,184,58,53330
+Motorola,Moto 24,0.4,4707,4,128,Snapdragon 680,13,41,15963
+Vivo,Y22,2.9,4696,12,128,Helio G96,88,47,17769
+Vivo,V32,4.4,4736,4,128,Snapdragon 695,51,30,1322
+Micromax,Micromax 64,3.9,4205,8,64,Helio G85,51,17,2193
+OnePlus,OnePlus 31,4.5,5061,6,64,Snapdragon 750G,78,33,3226
+Realme,Narzo 42,3.4,4176,8,256,Helio G99,78,33,12543
+Motorola,Edge 52,2.8,4500,3,128,Snapdragon 680,49,21,1594
+OnePlus,OnePlus 72,3.0,5396,8,64,Snapdragon 720G,87,72,14105
+Samsung,Galaxy A5,4.3,4635,3,128,Helio G85,52,24,2356
+Micromax,Micromax 65,4.8,4327,4,64,Snapdragon 695,64,48,1053
+Oppo,Reno70,2.5,4073,12,256,Snapdragon 750G,88,38,12737
+Lava,Lava 62,1.0,4575,4,32,Helio G85,47,38,6648
+Micromax,Micromax 64,3.1,5008,8,256,Helio G96,51,72,12544
+Realme,Realme 41,2.6,3401,8,128,Snapdragon 695,10,44,3727
+Realme,Realme 48,0.3,3551,3,128,Helio G85,63,33,15187
+Micromax,Micromax 73,0.2,4378,3,32,Snapdragon 662,25,44,6280
+Oppo,Reno51,2.3,4807,6,64,Snapdragon 750G,77,72,13313
+Realme,Narzo 51,4.2,3455,4,128,Helio G85,44,16,1350
+Xiaomi,Redmi 24,2.7,4691,12,128,Snapdragon 750G,54,54,13909
+Realme,Realme 89,1.1,5084,12,256,Snapdragon 778G,79,39,20025
+OnePlus,OnePlus 83,2.4,4538,12,512,Dimensity 9000,131,47,69900
+Oppo,Oppo 1,1.0,4286,3,128,Snapdragon 695,40,46,3883
+Micromax,Micromax 26,2.6,4443,6,128,Snapdragon 695,23,27,6645
+Apple,iPhone 12,1.6,4929,8,256,Snapdragon 888,131,70,41744
+Apple,iPhone 54,2.4,5732,16,128,Dimensity 9000,108,99,49019
+Micromax,Micromax 90,4.3,4643,3,64,Snapdragon 662,57,15,1045
+OnePlus,OnePlus 90,3.0,4968,16,128,Dimensity 9200,81,106,15981
+Vivo,V72,4.3,3713,8,32,Helio G85,64,18,1275
+Apple,iPhone 97,2.2,4905,12,256,Dimensity 9000,90,62,60639
+Oppo,A94,2.9,4744,8,256,Snapdragon 750G,68,44,11967
+Micromax,Micromax 89,2.1,3680,3,32,Snapdragon 695,62,10,8737
+Oppo,Oppo 76,3.2,4475,6,64,Snapdragon 778G,48,74,14688
+Apple,iPhone 42,1.7,4069,16,128,Snapdragon 8+ Gen 1,156,116,104637
+Oppo,Reno68,3.1,4790,12,256,Snapdragon 732G,94,42,11587
+Motorola,Edge 83,2.1,4529,3,32,Snapdragon 680,31,42,9243
+Oppo,Oppo 68,1.1,4354,12,256,Snapdragon 732G,45,80,18302
+Realme,Realme 83,0.0,4624,12,64,Snapdragon 870,39,57,46048
+Lava,Lava 63,0.8,4469,8,64,Helio G85,9,44,5030
+Xiaomi,Mi 24,4.5,4983,8,128,Snapdragon 720G,65,80,3530
+OnePlus,OnePlus 42,0.7,4184,16,512,A14 Bionic,164,93,128303
+Xiaomi,Poco 24,3.6,4247,12,128,Snapdragon 732G,54,37,7460
+Vivo,V75,4.8,4959,3,64,Snapdragon 680,19,21,1036
+Realme,Narzo 42,3.3,4198,3,128,Snapdragon 680,27,25,3472
+Realme,Narzo 90,4.8,5182,12,64,Snapdragon 720G,72,68,2496
+Motorola,Edge 95,3.7,4009,4,32,Snapdragon 680,59,35,1924
+Micromax,Micromax 74,4.1,4587,8,128,Helio G85,53,17,1133
+Micromax,Micromax 74,0.9,3143,4,32,Helio G85,29,25,12608
+Motorola,Moto 63,3.5,4674,6,32,Snapdragon 680,45,45,4326
+Samsung,Galaxy S18,4.0,4813,12,256,Snapdragon 750G,38,68,3987
+Samsung,Galaxy F78,4.1,5404,12,512,A15 Bionic,176,109,23223
+Vivo,V91,4.4,4366,6,32,Helio G85,23,50,1763
+Samsung,Galaxy M39,1.2,4794,16,128,Snapdragon 8 Gen 2,194,118,72390
+Apple,iPhone 27,4.4,5168,8,128,Dimensity 9000,86,118,9486
+Xiaomi,Redmi 36,3.3,5047,6,64,Helio G96,57,33,11587
+Xiaomi,Poco 64,0.5,4235,6,128,Snapdragon 750G,38,73,18066
+Realme,Narzo 53,2.3,5352,6,64,Snapdragon 778G,46,71,19145
+OnePlus,OnePlus 24,0.2,5264,16,128,Dimensity 9000,162,62,156319
+Lava,Lava 26,4.6,4529,4,32,Helio G85,26,46,1037
+Vivo,V23,2.3,5362,8,256,Snapdragon 720G,45,42,20720
+Xiaomi,Poco 88,2.0,5074,6,128,Helio G99,33,69,24558
+Realme,Narzo 17,0.1,4685,4,128,Helio G85,62,33,9794
+Xiaomi,Poco 84,0.0,4906,4,128,Snapdragon 662,50,46,12543
+Micromax,Micromax 13,1.1,3929,3,32,Snapdragon 662,25,22,7938
+Lava,Lava 98,4.6,3434,3,64,Snapdragon 680,12,19,1034
+Samsung,Galaxy M79,0.8,4472,12,128,Snapdragon 870,67,36,19026
+Xiaomi,Poco 3,2.1,4266,6,128,Snapdragon 778G,99,74,25688
+Oppo,Oppo 88,3.2,3015,4,128,Snapdragon 680,53,28,1068
+Samsung,Galaxy F64,2.8,5310,8,128,Snapdragon 778G,86,52,14323
+Micromax,Micromax 48,1.4,4727,4,32,Snapdragon 695,24,40,11306
+Oppo,Oppo 15,0.2,4121,6,256,Snapdragon 870,47,35,24452
+OnePlus,OnePlus 58,2.0,5563,8,256,Snapdragon 8 Gen 3,89,99,68766
+Lava,Lava 58,0.5,5213,6,256,Snapdragon 870,45,54,37410
+Vivo,Y58,0.5,4110,8,256,Snapdragon 870,61,54,18920
+Oppo,Reno36,2.5,4408,8,64,Snapdragon 870,46,78,9494
+OnePlus,OnePlus 58,2.1,4879,16,256,Snapdragon 8 Gen 2,175,48,42949
+Apple,iPhone 78,2.0,5684,12,256,Snapdragon 8+ Gen 1,159,95,58033
+Micromax,Micromax 18,3.5,4972,6,64,Helio G96,39,50,7451
+Oppo,Reno76,0.1,3138,3,32,Helio G85,36,47,10257
+Oppo,Reno84,1.3,4483,16,512,Dimensity 9200,65,117,124928
+Apple,iPhone 41,3.9,4086,12,512,Dimensity 9200,176,49,34585
+Micromax,Micromax 78,2.6,4009,4,128,Helio G85,12,22,4806
+OnePlus,OnePlus 14,2.1,4782,8,128,Snapdragon 8 Gen 3,103,107,46790
+Micromax,Micromax 23,3.8,3894,4,32,Snapdragon 662,55,42,3035
+Xiaomi,Redmi 2,0.3,4684,6,32,Snapdragon 680,64,37,15246
+Motorola,Edge 70,4.2,4216,8,256,Snapdragon 8 Gen 3,62,65,21872
+Oppo,Reno11,1.2,5401,16,512,A14 Bionic,194,110,120513
+Micromax,Micromax 15,0.4,3910,3,128,Snapdragon 662,61,44,11960
+Lava,Lava 70,4.6,4532,8,256,Snapdragon 778G,49,43,4700
+Apple,iPhone 74,4.9,5991,16,256,Snapdragon 8+ Gen 1,160,46,10106
+Samsung,Galaxy S54,2.4,4969,16,128,Snapdragon 8 Gen 2,94,69,47172
+OnePlus,OnePlus 21,2.6,5023,16,512,A16 Bionic,117,66,64273
+Lava,Lava 75,4.7,5372,8,256,Helio G99,38,50,1727
+Xiaomi,Mi 75,2.1,4726,8,64,Snapdragon 732G,95,68,19586
+Oppo,Reno71,2.8,3682,8,64,Helio G85,14,39,4811
+Samsung,Galaxy F90,3.2,5248,8,128,Snapdragon 720G,101,48,14096
+OnePlus,OnePlus 66,1.6,4132,12,128,Snapdragon 8 Gen 2,87,116,61672
+Realme,Narzo 75,3.8,4690,8,64,Snapdragon 695,42,44,1115
+Micromax,Micromax 35,2.7,4090,4,128,Snapdragon 662,10,37,2217
+Realme,Narzo 78,2.9,3870,3,128,Snapdragon 662,61,14,1585
+Xiaomi,Poco 32,1.8,5228,12,64,Snapdragon 778G,58,78,18122
+Motorola,Moto 44,0.9,3509,3,64,Snapdragon 695,28,45,9432
+Samsung,Galaxy M36,3.8,4014,4,64,Helio G85,15,49,1041
+Samsung,Galaxy M36,0.1,5161,8,128,Helio G88,40,63,45448
+Xiaomi,Mi 90,1.3,4102,3,128,Helio G85,42,10,13157
+Lava,Lava 11,2.2,4847,12,64,Snapdragon 750G,60,53,21668
+OnePlus,OnePlus 79,3.3,5264,6,256,Helio G88,106,58,11519
+Lava,Lava 89,4.5,3184,6,64,Snapdragon 695,45,26,1061
+Micromax,Micromax 8,4.2,4599,8,64,Snapdragon 695,23,34,2741
+Xiaomi,Redmi 88,3.6,4465,12,256,Helio G96,103,58,5552
+OnePlus,OnePlus 13,2.6,4532,8,128,Helio G88,108,36,11751
+Samsung,Galaxy M18,1.5,5188,8,64,Helio G96,38,51,20764
+Oppo,Reno72,3.1,3883,8,64,Helio G85,11,30,5331
+Samsung,Galaxy M41,2.1,4745,8,128,Snapdragon 870,75,67,26243
+Oppo,Oppo 25,3.9,4649,3,64,Snapdragon 662,16,25,3208
+OnePlus,OnePlus 82,0.9,4857,8,256,Helio G96,69,36,17398
+Micromax,Micromax 7,0.0,4908,8,32,Snapdragon 680,62,21,4887
+Realme,Narzo 55,4.8,3979,8,64,Snapdragon 662,33,18,1552
+OnePlus,OnePlus 23,1.4,4204,8,256,A14 Bionic,176,77,91129
+Samsung,Galaxy S14,2.4,5057,12,256,Snapdragon 888,174,116,33929
+Realme,Narzo 57,4.7,4837,3,64,Helio G85,36,18,1721
+Realme,Narzo 10,0.7,3227,4,32,Snapdragon 680,21,43,6630
+Motorola,Edge 45,3.5,5494,8,256,Helio G99,38,62,10292
+Realme,Narzo 66,0.9,4261,6,256,Snapdragon 732G,103,77,36558
+Oppo,A7,0.2,4879,8,128,Helio G88,79,51,37502
+Realme,Realme 15,0.7,3396,4,128,Helio G85,36,28,14848
+Micromax,Micromax 58,2.2,4584,8,32,Snapdragon 680,23,28,7438
+Samsung,Galaxy F88,0.8,4149,12,256,Snapdragon 8 Gen 2,51,114,46493
+OnePlus,OnePlus 33,1.6,5301,6,64,Snapdragon 732G,81,71,27402
+Lava,Lava 35,3.1,3469,6,32,Snapdragon 695,64,29,1159
+Xiaomi,Poco 51,2.2,5034,8,256,Snapdragon 750G,40,60,14375
+Oppo,A34,1.3,3109,4,128,Snapdragon 695,64,33,11021
+Micromax,Micromax 2,3.2,4333,6,32,Snapdragon 680,49,48,1618
+Lava,Lava 69,3.7,4646,8,128,Snapdragon 680,41,42,4125
+Micromax,Micromax 62,2.9,4272,8,64,Snapdragon 750G,67,61,13940
+Vivo,Vivo 94,4.9,5106,16,256,Snapdragon 8+ Gen 1,112,67,7911
+Lava,Lava 21,2.6,3487,3,32,Snapdragon 695,15,45,4775
+Realme,Realme 23,2.6,4054,3,128,Snapdragon 680,44,45,2720
+Samsung,Galaxy S24,1.2,4004,6,64,Helio G96,98,57,24167
+Samsung,Galaxy F92,1.9,3022,3,64,Snapdragon 695,20,33,5333
+Vivo,Y41,3.2,4313,3,128,Helio G85,40,13,4730
+Lava,Lava 41,1.5,4774,6,128,Snapdragon 695,58,16,2424
+Samsung,Galaxy F24,0.0,4571,8,256,Snapdragon 778G,107,57,31847
+Samsung,Galaxy F55,1.3,4151,6,256,Snapdragon 778G,82,56,20601
+Vivo,Vivo 58,2.7,3205,8,128,Helio G85,60,47,2950
+Micromax,Micromax 56,2.1,4414,8,256,Helio G96,50,57,18172
+Micromax,Micromax 68,1.2,3887,3,64,Snapdragon 695,41,41,12178
+Apple,iPhone 24,1.8,5728,8,512,Snapdragon 888,164,93,28784
+Xiaomi,Poco 98,4.9,4930,12,256,Snapdragon 750G,105,68,3893
+Oppo,Reno1,3.8,4837,6,32,Snapdragon 662,12,39,1920
+Xiaomi,Redmi 38,3.5,5374,12,64,Snapdragon 750G,94,51,8031
+Xiaomi,Poco 71,0.7,4188,12,256,Helio G96,107,58,18457
+Realme,Narzo 43,2.6,4152,8,64,Helio G99,65,79,17393
+Realme,Narzo 88,1.5,4995,6,128,Snapdragon 870,87,65,15304
+Realme,Narzo 64,4.2,5454,12,64,Helio G96,38,37,5885
+Apple,iPhone 59,0.9,5694,8,256,Snapdragon 8+ Gen 1,168,67,109098
+Micromax,Micromax 1,0.3,3994,4,32,Helio G85,52,26,13853
+Realme,Realme 50,4.7,4110,6,32,Snapdragon 662,38,14,1053
+Samsung,Galaxy M1,3.1,5728,12,128,A16 Bionic,70,85,21936
+Samsung,Galaxy A57,0.3,5166,6,64,Snapdragon 778G,37,35,32342
+Micromax,Micromax 1,4.8,3525,3,128,Snapdragon 662,44,29,1263
+Vivo,Vivo 73,2.6,3846,4,64,Snapdragon 662,30,18,5394
+Motorola,Edge 94,0.4,4278,4,64,Snapdragon 695,20,29,14726
+Xiaomi,Redmi 6,0.8,5586,16,512,Snapdragon 8+ Gen 1,151,73,124969
+Oppo,Reno47,2.2,5073,6,128,Snapdragon 870,51,59,17687
+Oppo,A5,3.7,3917,4,128,Snapdragon 662,43,24,3661
+Lava,Lava 23,1.6,3466,8,128,Snapdragon 680,62,29,7008
+Apple,iPhone 57,4.6,5443,8,256,Dimensity 9000,140,102,14375
+Apple,iPhone 27,2.8,5493,6,256,Helio G99,36,67,9913
+Motorola,Edge 94,0.1,4228,3,32,Helio G85,14,15,4920
+OnePlus,OnePlus 19,1.6,4604,16,256,Snapdragon 8+ Gen 1,147,51,93342
+Samsung,Galaxy M30,1.6,4548,12,64,Snapdragon 778G,54,33,33440
+Realme,Narzo 73,1.8,4121,6,64,Snapdragon 778G,85,77,10552
+Apple,iPhone 45,4.8,5340,16,512,Dimensity 9000,198,78,10014
+Oppo,A13,3.8,5442,8,128,Dimensity 9000,166,115,10952
+Micromax,Micromax 30,3.3,4698,3,32,Snapdragon 680,8,35,2437
+Samsung,Galaxy S1,1.4,4258,8,128,Dimensity 9200,157,50,76750
+Lava,Lava 29,5.0,3689,4,128,Snapdragon 680,30,32,1435
+Micromax,Micromax 47,1.9,3068,3,64,Snapdragon 695,39,46,7699
+OnePlus,OnePlus 10,2.7,5468,12,256,Snapdragon 888,115,50,71520
+Lava,Lava 92,4.4,3446,4,128,Snapdragon 662,62,28,1152
+Samsung,Galaxy F59,1.9,5736,8,256,Snapdragon 8+ Gen 1,131,46,47032
+Samsung,Galaxy A49,1.6,4266,12,128,A14 Bionic,121,58,71790
+Micromax,Micromax 85,4.7,5438,6,64,Snapdragon 778G,60,52,2482
+Samsung,Galaxy F87,0.2,4500,6,256,Helio G96,101,68,48096
+Vivo,Vivo 12,1.9,4909,8,128,Dimensity 9000,49,81,88957
+Motorola,Edge 42,4.3,4381,6,64,Helio G96,107,80,5119
+OnePlus,OnePlus 54,3.4,5806,8,128,Dimensity 9000,84,103,26999
+Xiaomi,Redmi 4,3.5,4258,6,128,Helio G99,46,38,12158
+Vivo,V1,0.9,3883,4,32,Snapdragon 680,49,48,11659
+Lava,Lava 93,0.0,3749,3,64,Helio G85,14,17,10922
+Apple,iPhone 94,2.9,4640,16,512,Snapdragon 8 Gen 2,166,105,26605
+Lava,Lava 97,5.0,4695,6,128,Snapdragon 732G,100,77,2781
+OnePlus,OnePlus 66,4.5,4982,8,512,Snapdragon 8 Gen 3,118,87,11432
+Lava,Lava 21,0.0,4363,12,64,Snapdragon 732G,69,67,19618
+Realme,Realme 36,1.4,4570,12,64,Snapdragon 778G,48,80,30688
+Apple,iPhone 90,0.1,4259,16,512,Snapdragon 888,51,61,58942
+Oppo,Reno20,1.1,3268,4,128,Snapdragon 680,36,41,7605
+Xiaomi,Poco 25,0.2,4267,12,64,Snapdragon 870,85,54,46220
+OnePlus,OnePlus 45,3.6,5218,8,256,A16 Bionic,164,103,25670
+Xiaomi,Mi 17,3.8,5400,6,256,Helio G96,52,71,4101
+Xiaomi,Redmi 78,0.2,4325,12,256,Snapdragon 870,99,46,19987
+Lava,Lava 80,1.9,3332,4,128,Helio G85,13,22,2997
+Lava,Lava 72,4.4,4855,8,128,Helio G96,37,57,3426
+Xiaomi,Redmi 47,1.8,4620,12,128,Snapdragon 870,64,52,24477
+OnePlus,OnePlus 88,1.5,5577,8,512,Dimensity 9000,105,117,67736
+Micromax,Micromax 25,0.6,3345,8,32,Snapdragon 662,35,17,4548
+Oppo,A86,0.7,4703,12,256,Snapdragon 750G,73,50,33903
+Lava,Lava 69,3.7,4943,3,128,Snapdragon 680,47,36,1341
+Xiaomi,Poco 88,1.9,4451,6,256,Snapdragon 750G,75,48,29828
+Oppo,Oppo 47,3.3,3746,4,32,Snapdragon 695,23,26,1952
+Vivo,V47,4.2,5083,12,256,Dimensity 9200,55,92,22109
+Motorola,Edge 89,2.8,3550,8,64,Snapdragon 662,58,39,4086
+Apple,iPhone 31,2.2,5155,8,128,Helio G96,82,57,24161
+Xiaomi,Redmi 17,0.4,4702,8,128,Snapdragon 870,34,67,38667
+Micromax,Micromax 66,0.4,3699,4,64,Snapdragon 662,46,19,8129
+OnePlus,OnePlus 24,0.6,5889,8,128,Snapdragon 888,164,80,56331
+Micromax,Micromax 24,1.9,4911,6,32,Snapdragon 680,50,26,7953
+Realme,Realme 39,3.9,4814,6,32,Helio G85,53,13,2017
+Motorola,Moto 4,2.7,5405,12,64,Helio G99,95,66,20729
+Realme,Realme 48,3.6,3914,3,128,Snapdragon 680,25,30,1298
+Oppo,Oppo 56,4.4,4035,8,64,Snapdragon 695,25,41,1068
+Realme,Realme 89,2.6,4631,6,128,Helio G85,60,19,2955
+Realme,Narzo 88,1.6,3385,4,64,Snapdragon 695,8,17,5288
+Samsung,Galaxy M20,4.1,4909,3,32,Snapdragon 695,31,30,2165
+Realme,Realme 94,0.6,3633,4,64,Helio G85,37,22,4134
+Oppo,Reno89,4.0,4445,8,256,Snapdragon 870,43,64,3914
+Vivo,Y45,3.5,5061,8,64,Snapdragon 750G,35,71,9631
+Motorola,Edge 17,3.6,4979,6,128,Snapdragon 680,51,23,4244
+Realme,Narzo 30,3.5,3389,4,32,Helio G85,26,33,4630
+Vivo,Vivo 17,1.1,3874,3,128,Helio G85,30,12,7939
+Samsung,Galaxy F6,2.6,4796,12,128,Snapdragon 750G,47,65,21360
+Vivo,Vivo 2,2.5,4319,8,64,Snapdragon 732G,77,74,22771
+Lava,Lava 91,0.4,4759,8,128,Snapdragon 662,58,50,10198
+Oppo,A26,1.6,4543,6,32,Snapdragon 680,17,23,4160
+Realme,Realme 82,0.5,4244,6,64,Snapdragon 680,17,32,12083
+Realme,Narzo 52,0.3,4374,12,128,Snapdragon 870,59,56,41745
+Vivo,V93,2.4,4635,4,32,Snapdragon 695,62,17,5510
+Motorola,Moto 1,2.4,4645,6,256,Helio G99,71,40,17341
+Xiaomi,Redmi 23,2.0,4117,12,128,Helio G88,83,47,21855
+OnePlus,OnePlus 61,0.2,4652,12,512,Snapdragon 8 Gen 2,66,67,136125
+OnePlus,OnePlus 10,0.4,5378,8,128,Snapdragon 778G,86,50,16111
+OnePlus,OnePlus 76,1.6,5120,12,256,Snapdragon 8 Gen 3,95,52,82206
+Samsung,Galaxy F21,3.3,4145,16,512,Snapdragon 8 Gen 2,175,57,18793
+Xiaomi,Poco 32,3.8,3880,8,64,Helio G85,42,46,3036
+Micromax,Micromax 28,0.4,3873,8,64,Snapdragon 680,22,15,14847
+OnePlus,OnePlus 59,4.8,5424,16,512,A14 Bionic,184,105,14346
+Vivo,Vivo 81,3.4,4843,6,32,Helio G85,15,48,1207
+Vivo,V87,3.6,5184,16,256,Snapdragon 8+ Gen 1,94,74,13975
+Xiaomi,Redmi 4,3.9,4995,8,128,Helio G88,68,69,8150
+Oppo,Reno7,0.0,4861,12,128,Helio G96,82,52,28109
+Oppo,Reno58,4.6,4182,8,64,Snapdragon 870,81,55,3262
+Apple,iPhone 32,1.8,5431,8,256,A16 Bionic,98,49,89256
+Micromax,Micromax 60,2.2,3225,6,32,Snapdragon 662,44,34,3392
+Apple,iPhone 23,1.8,4225,8,512,Snapdragon 888,89,104,65348
+Vivo,Y79,1.4,4074,6,128,Helio G85,33,32,5837
+Vivo,Y97,1.3,4598,12,64,Snapdragon 778G,71,78,19954
+Oppo,A73,4.6,4206,4,128,Helio G85,23,26,1055
+Micromax,Micromax 34,0.1,4554,4,32,Snapdragon 662,22,13,12999
+Realme,Narzo 93,4.7,4178,6,32,Snapdragon 695,23,20,1049
+Micromax,Micromax 89,0.9,4762,8,32,Snapdragon 662,38,30,6589
+OnePlus,OnePlus 75,0.7,5592,8,128,Dimensity 9200,110,46,42069
+OnePlus,OnePlus 9,0.7,5251,6,256,Helio G99,38,34,17016
+Xiaomi,Redmi 43,4.3,4729,12,256,Helio G99,108,58,3548
+Motorola,Edge 11,4.6,4248,4,32,Snapdragon 662,24,33,1284
+Apple,iPhone 11,0.4,5913,16,512,Dimensity 9200,142,51,83267
+Vivo,Vivo 86,3.7,3068,4,32,Snapdragon 680,27,39,1699
+Vivo,Vivo 39,1.2,3923,8,128,Snapdragon 695,55,35,11900
+Apple,iPhone 73,4.3,4781,16,128,A15 Bionic,87,56,20017
+Oppo,A25,5.0,4618,8,256,A14 Bionic,62,64,6616
+Apple,iPhone 21,4.1,5248,8,128,Helio G88,82,54,4064
+Realme,Realme 67,5.0,5277,6,64,Helio G99,49,34,1614
+Xiaomi,Mi 30,0.1,4404,8,128,Snapdragon 778G,91,61,19185
+OnePlus,OnePlus 2,2.2,4874,6,128,Snapdragon 870,76,53,12138
+Apple,iPhone 23,4.6,5504,16,512,Snapdragon 888,114,107,8020
+Oppo,Oppo 6,0.6,3606,8,32,Snapdragon 695,59,47,14077
+Realme,Realme 38,0.3,3764,3,64,Snapdragon 662,60,36,17132
+Lava,Lava 61,3.2,4415,8,64,Snapdragon 695,60,26,3270
+Micromax,Micromax 34,0.3,3736,4,128,Helio G85,63,38,5776
+Apple,iPhone 24,0.8,5226,8,512,A14 Bionic,135,94,88181
+Oppo,Reno95,0.7,3506,8,32,Snapdragon 695,48,22,10093
+Xiaomi,Mi 7,0.6,4937,12,64,Helio G96,62,77,27420
+Micromax,Micromax 59,4.3,4992,8,256,Snapdragon 750G,36,73,3485
+Micromax,Micromax 89,1.8,4225,6,128,Snapdragon 695,64,17,6888
+Realme,Narzo 96,1.3,3451,8,32,Snapdragon 662,18,11,6471
+Xiaomi,Redmi 87,1.6,4533,12,256,Snapdragon 732G,80,45,35334
+Samsung,Galaxy A26,4.9,4602,8,128,Helio G88,34,52,2960
+Micromax,Micromax 35,2.3,4647,4,32,Helio G85,63,33,7014
+Apple,iPhone 25,3.9,4917,12,256,Snapdragon 888,94,95,19161
+Micromax,Micromax 30,1.3,3926,8,64,Snapdragon 662,28,20,4388
+Samsung,Galaxy F45,2.7,4290,12,64,Snapdragon 750G,35,74,11084
+Oppo,A99,2.1,4086,6,256,Helio G96,72,53,22919
+Vivo,V20,3.2,4352,12,256,Snapdragon 750G,69,75,12451
+OnePlus,OnePlus 80,2.6,5323,16,512,Snapdragon 888,134,57,36444
+Vivo,Vivo 6,1.4,4094,4,128,Snapdragon 695,62,20,2886
+Realme,Realme 10,1.9,4606,12,256,Snapdragon 750G,46,78,19778
+Lava,Lava 52,1.5,3017,3,128,Snapdragon 662,15,43,6056
+Samsung,Galaxy M97,0.7,5713,16,128,A14 Bionic,58,94,68223
+Motorola,Edge 32,4.2,5066,8,256,Snapdragon 720G,81,73,5438
+OnePlus,OnePlus 77,2.2,4264,6,128,Snapdragon 750G,55,40,20470
+OnePlus,OnePlus 10,1.0,4035,8,256,Snapdragon 750G,40,35,22284
+Lava,Lava 37,3.7,4920,3,32,Snapdragon 680,38,49,2574
+OnePlus,OnePlus 74,3.5,4197,16,128,A14 Bionic,179,70,15018
+Vivo,Y53,0.1,4409,4,128,Snapdragon 662,8,13,3468
+Realme,Realme 70,2.0,4787,3,32,Snapdragon 662,28,50,2336
+Oppo,Reno31,2.7,4003,8,256,Snapdragon 750G,52,59,19272
+Micromax,Micromax 8,2.3,4093,8,32,Helio G85,60,39,9005
+Vivo,V27,4.4,5027,12,128,Helio G88,58,46,5921
+Xiaomi,Poco 15,4.4,5110,8,64,Snapdragon 732G,82,62,2543
+Oppo,Oppo 1,4.9,3388,4,128,Snapdragon 680,40,20,1059
+Realme,Realme 45,4.5,4944,12,256,Helio G99,40,66,4408
+Samsung,Galaxy F64,1.9,5332,6,128,Snapdragon 870,79,70,13186
+Lava,Lava 32,3.9,4272,4,64,Snapdragon 695,46,38,2007
+Lava,Lava 76,2.1,4747,4,128,Helio G85,52,29,4689
+Samsung,Galaxy A90,2.0,3754,8,128,Snapdragon 662,32,20,8205
+Xiaomi,Redmi 27,1.5,5038,12,256,Snapdragon 732G,52,54,20062
+OnePlus,OnePlus 98,2.2,4610,8,512,A15 Bionic,53,101,41438
+Micromax,Micromax 9,3.8,4175,8,64,Helio G85,9,45,1064
+Motorola,Edge 88,3.1,5169,8,128,Snapdragon 732G,67,37,11949
+Lava,Lava 53,2.3,3591,8,128,Helio G85,48,31,3556
+Lava,Lava 49,1.5,4196,3,64,Snapdragon 680,26,30,2339
+Lava,Lava 42,4.8,3242,3,32,Snapdragon 695,33,18,1033
+Oppo,Oppo 3,4.2,4366,8,256,Snapdragon 778G,64,55,5785
+Samsung,Galaxy A86,4.0,4675,8,128,Helio G88,101,68,4186
+Xiaomi,Redmi 31,0.1,4915,8,64,Snapdragon 870,38,33,24106
+OnePlus,OnePlus 14,3.0,5221,8,256,Helio G99,58,34,17136
+Xiaomi,Poco 25,4.1,5108,12,128,Snapdragon 870,87,61,6128
+Motorola,Moto 84,0.6,3966,4,64,Snapdragon 695,64,12,3375
+Vivo,V16,0.2,4555,8,128,Snapdragon 870,64,41,35532
+Oppo,A72,4.5,3820,6,32,Snapdragon 680,27,12,1218
+Realme,Narzo 79,3.0,4978,6,128,Snapdragon 750G,86,44,7288
+Samsung,Galaxy A82,3.2,4603,12,128,A15 Bionic,114,108,29173
+Oppo,Reno42,1.9,4456,12,128,Snapdragon 732G,73,43,12172
+Apple,iPhone 18,1.4,5492,12,128,Snapdragon 8 Gen 3,74,66,92684
+Vivo,V24,4.7,4139,12,128,Helio G88,62,73,2169
+OnePlus,OnePlus 80,1.7,4657,12,256,Snapdragon 750G,73,68,17188
+Oppo,A18,3.6,4640,6,128,Helio G88,46,65,6519
+Xiaomi,Mi 44,4.6,5083,12,64,Snapdragon 778G,78,52,4111
+Motorola,Edge 30,3.8,5307,6,128,Snapdragon 720G,50,52,5904
+Motorola,Edge 90,4.0,5169,12,128,Snapdragon 888,114,82,21295
+Vivo,V4,1.1,4255,12,64,Snapdragon 778G,85,38,38873
+Vivo,V77,4.9,3874,3,128,Snapdragon 680,38,42,1118
+Lava,Lava 62,2.7,4402,6,128,Helio G99,103,60,9506
+Apple,iPhone 89,1.5,4669,16,128,A14 Bionic,131,73,73473
+Lava,Lava 46,2.1,3979,4,64,Snapdragon 695,25,34,6487
+Motorola,Moto 76,4.0,4205,3,64,Helio G85,22,23,2709
+Micromax,Micromax 81,4.0,3536,6,32,Snapdragon 695,47,47,2483
+Xiaomi,Poco 71,1.7,4466,16,128,Dimensity 9000,184,74,103250
+Xiaomi,Redmi 85,2.6,4588,6,256,Snapdragon 720G,69,57,11529
+Micromax,Micromax 57,0.9,4865,6,64,Snapdragon 662,29,50,13541
+Realme,Realme 76,0.3,3293,3,64,Snapdragon 695,55,47,11238
+Oppo,Oppo 82,3.0,4925,6,128,Snapdragon 720G,33,54,15373
+Oppo,Oppo 35,4.0,3422,8,64,Helio G85,56,20,2483
+Xiaomi,Poco 28,3.2,4429,16,512,Snapdragon 8 Gen 2,135,100,44031
+Micromax,Micromax 69,0.4,4935,6,128,Snapdragon 680,8,11,15905
+Motorola,Moto 48,1.6,5147,8,128,Helio G99,106,46,14919
+Apple,iPhone 97,3.6,5968,16,128,A16 Bionic,129,69,13911
+Xiaomi,Mi 75,0.4,4509,12,64,Snapdragon 750G,105,63,26680
+Apple,iPhone 93,2.1,5175,8,512,A14 Bionic,183,86,99811
+Lava,Lava 37,1.6,4800,4,64,Helio G85,21,39,3946
+Apple,iPhone 27,1.9,4823,6,128,Helio G99,42,46,23749
+Micromax,Micromax 27,1.8,4635,3,128,Snapdragon 662,8,50,5996
+OnePlus,OnePlus 58,3.3,4176,16,256,A15 Bionic,146,93,24201
+Apple,iPhone 13,1.9,4504,12,512,A14 Bionic,58,62,113151
+Motorola,Edge 4,4.3,5115,12,128,Helio G99,80,59,2655
+Oppo,Oppo 49,4.0,4525,6,256,Snapdragon 778G,84,37,3185
+Motorola,Edge 82,4.5,3685,6,64,Snapdragon 662,61,26,1065
+Samsung,Galaxy S18,2.5,4438,8,256,Snapdragon 888,84,107,48040
+Lava,Lava 82,1.3,3554,8,32,Snapdragon 662,41,47,5584
+Samsung,Galaxy S54,2.5,4532,12,256,Snapdragon 750G,32,69,10625
+Oppo,Reno59,3.8,4784,6,64,Snapdragon 662,15,25,3570
+Motorola,Edge 16,2.3,5819,8,128,Snapdragon 8 Gen 2,156,115,66807
+OnePlus,OnePlus 93,3.8,4071,6,128,Snapdragon 778G,58,70,6868
+Vivo,Y84,3.7,5048,6,256,Snapdragon 720G,61,46,7063
+Motorola,Edge 13,1.2,4017,16,128,A14 Bionic,76,89,60658
+OnePlus,OnePlus 70,0.6,4272,8,128,Snapdragon 778G,53,35,23275
+Realme,Realme 11,3.1,4483,6,64,Snapdragon 662,37,18,1152
+Xiaomi,Poco 89,2.5,5211,16,256,Snapdragon 8+ Gen 1,73,117,34461
+Vivo,V10,0.3,3988,6,32,Snapdragon 662,48,19,5411
+Motorola,Edge 20,3.7,4523,16,256,Dimensity 9000,100,68,14815
+Motorola,Moto 24,1.4,3542,4,32,Snapdragon 695,34,16,3122
+Oppo,A13,3.4,4440,6,128,Helio G96,33,42,9169
+Realme,Realme 5,0.2,4686,6,128,Snapdragon 778G,85,79,20791
+Vivo,V75,0.2,4694,8,128,Snapdragon 778G,72,34,18031
+Realme,Realme 4,4.0,4442,12,128,Snapdragon 870,43,45,8149
+Realme,Realme 27,2.7,4779,12,64,Snapdragon 778G,97,63,20350
+Motorola,Moto 4,4.0,4519,12,512,Snapdragon 8 Gen 2,119,97,33488
+Xiaomi,Poco 9,2.4,4012,8,128,Snapdragon 870,71,48,16186
+Realme,Narzo 38,4.3,4906,4,32,Helio G85,31,19,1039
+Apple,iPhone 97,0.4,5954,16,512,Dimensity 9200,52,119,89016
+Motorola,Edge 24,1.9,3046,4,128,Snapdragon 662,19,36,8114
+Vivo,Y53,0.4,3953,6,128,Snapdragon 680,43,11,13409
+Apple,iPhone 75,2.7,4229,12,128,Snapdragon 8 Gen 2,81,58,23537
+Lava,Lava 22,4.0,4106,8,128,Helio G85,26,48,2903
+Lava,Lava 17,1.1,3776,3,32,Snapdragon 662,40,43,5960
+Samsung,Galaxy A57,4.1,5141,6,256,Helio G88,46,69,2792
+Micromax,Micromax 39,0.2,3826,4,64,Snapdragon 680,46,50,5434
+Vivo,Y66,2.2,4919,6,256,Helio G96,52,40,12296
+OnePlus,OnePlus 22,0.3,4340,8,512,Dimensity 9000,173,63,50882
+Samsung,Galaxy A1,0.3,4037,12,256,Snapdragon 720G,80,48,46588
+OnePlus,OnePlus 79,0.0,5057,16,512,Dimensity 9200,193,56,64207
+Samsung,Galaxy S50,2.8,5518,16,128,A15 Bionic,108,62,52793
+Motorola,Edge 95,3.6,3091,8,32,Snapdragon 695,42,31,2199
+Lava,Lava 50,1.2,3103,3,128,Snapdragon 662,60,47,9388
+Vivo,Vivo 93,4.2,4912,6,64,Snapdragon 778G,98,38,4410
+Lava,Lava 43,2.5,4554,6,32,Snapdragon 662,9,22,6643
+Samsung,Galaxy A42,3.8,4568,12,256,A16 Bionic,55,102,20806
+Micromax,Micromax 75,4.5,3559,8,64,Snapdragon 695,36,19,1818
+Lava,Lava 18,3.5,5104,6,256,Snapdragon 732G,96,42,5380
+Micromax,Micromax 1,0.7,4824,8,32,Snapdragon 695,10,43,7865
+Apple,iPhone 30,3.9,4734,12,64,Snapdragon 732G,84,52,4028
+Motorola,Edge 12,0.8,4193,16,128,A14 Bionic,189,87,49452
+OnePlus,OnePlus 81,4.9,4708,12,64,Helio G96,68,75,3862
+Samsung,Galaxy A29,0.3,4873,12,128,A14 Bionic,61,55,57124
+Realme,Realme 12,3.6,4527,4,32,Helio G85,16,46,3326
+Xiaomi,Poco 34,4.7,5464,8,64,Helio G96,95,80,3280
+Vivo,V97,1.3,3781,3,64,Snapdragon 680,49,21,14760
+OnePlus,OnePlus 50,4.1,4051,6,256,Snapdragon 870,43,54,3948
+Vivo,Y63,4.2,3531,4,64,Helio G85,43,36,1048
+Lava,Lava 97,0.5,5391,6,128,Snapdragon 870,55,58,29178
+OnePlus,OnePlus 45,4.7,4819,6,64,Helio G88,67,37,4281
+OnePlus,OnePlus 66,4.3,4552,12,128,Snapdragon 778G,92,62,7043
+Micromax,Micromax 47,0.1,4845,6,256,Helio G88,70,65,40202
+Realme,Narzo 35,4.1,4629,6,128,Helio G96,85,80,7422
+Xiaomi,Redmi 82,2.2,4517,12,256,Snapdragon 720G,77,43,16242
+Realme,Narzo 85,3.5,5640,12,512,A15 Bionic,70,60,17426
+Lava,Lava 60,1.2,4755,8,32,Snapdragon 662,27,24,6733
+Lava,Lava 68,2.6,4201,8,128,Snapdragon 662,9,35,4779
+Samsung,Galaxy S13,5.0,4372,8,128,Dimensity 9200,142,84,5370
+Realme,Realme 16,3.5,4104,8,256,Snapdragon 732G,99,60,4182
+Xiaomi,Poco 65,1.9,3119,4,32,Helio G85,11,22,2859
+Micromax,Micromax 11,0.4,3565,3,32,Snapdragon 695,21,29,9674
+Motorola,Edge 98,3.3,3849,3,128,Helio G85,14,50,5106
+Realme,Narzo 88,3.6,4538,3,128,Snapdragon 662,40,26,1247
+Motorola,Edge 47,4.6,4287,3,32,Snapdragon 680,21,38,1030
+Realme,Realme 61,4.6,4143,8,128,Snapdragon 680,55,10,1351
+Micromax,Micromax 60,0.6,3850,3,64,Snapdragon 695,9,45,13990
+Motorola,Moto 17,4.5,4386,8,64,Snapdragon 695,38,41,2095
+Motorola,Moto 6,2.2,4858,12,64,Snapdragon 720G,32,44,23074
+Lava,Lava 60,4.3,4025,3,32,Snapdragon 662,18,26,1860
+Realme,Narzo 24,0.8,4248,8,256,Helio G96,36,57,32787
+Motorola,Edge 3,1.9,4906,12,256,Snapdragon 778G,77,37,18327
+Apple,iPhone 12,1.6,5506,8,256,Snapdragon 8 Gen 2,124,63,60762
+Samsung,Galaxy M6,4.9,5955,16,512,Snapdragon 888,114,65,8415
+Xiaomi,Mi 74,0.7,5109,8,256,Snapdragon 870,40,47,14623
+Xiaomi,Poco 10,4.1,3647,4,32,Snapdragon 695,17,16,1544
+Apple,iPhone 90,1.5,5460,8,128,A14 Bionic,132,74,56854
+Samsung,Galaxy S98,1.4,5021,12,256,A16 Bionic,87,107,92777
+Xiaomi,Mi 71,1.7,4227,6,256,Helio G88,41,61,30257
+Xiaomi,Poco 48,3.8,5019,12,64,Snapdragon 750G,75,56,5135
+Samsung,Galaxy F21,1.1,4785,6,64,Helio G99,69,51,25307
+OnePlus,OnePlus 19,0.2,4132,8,64,Snapdragon 870,35,62,23956
+Motorola,Edge 34,3.8,4984,16,512,Snapdragon 8 Gen 3,106,106,30889
+Motorola,Moto 68,0.1,4380,8,128,Helio G99,41,52,35107
+Realme,Realme 73,0.9,4531,8,256,Helio G88,99,58,17367
+Lava,Lava 58,2.1,3513,4,32,Snapdragon 680,36,34,7444
+Xiaomi,Poco 27,4.7,3426,8,64,Snapdragon 680,34,18,1071
+Lava,Lava 78,0.3,4834,3,64,Snapdragon 680,41,43,8781
+Apple,iPhone 34,0.0,5614,8,512,Snapdragon 888,182,63,123418
+Xiaomi,Redmi 77,4.3,3878,6,32,Snapdragon 662,28,22,2125
+Samsung,Galaxy F64,3.6,4705,8,64,Snapdragon 870,87,37,8582
+Lava,Lava 62,1.1,3824,4,64,Snapdragon 695,54,23,5135
+Realme,Realme 62,0.5,4559,3,64,Helio G85,61,33,12752
+Xiaomi,Mi 55,0.8,4596,6,32,Snapdragon 695,47,44,7722
+Lava,Lava 5,1.9,4925,3,64,Snapdragon 680,45,10,3701
+Realme,Realme 13,5.0,4823,6,32,Helio G85,51,35,1056
+Samsung,Galaxy S10,2.3,4039,6,64,Snapdragon 870,83,45,17193
+Samsung,Galaxy M75,1.0,3378,8,64,Helio G85,19,26,6588
+Xiaomi,Redmi 21,2.8,4602,8,64,Snapdragon 680,23,45,1367
+Samsung,Galaxy M34,0.3,4716,12,256,Snapdragon 732G,102,53,21174
+Vivo,V21,5.0,5010,6,256,Snapdragon 778G,43,43,4193
+Vivo,Vivo 39,4.9,5153,8,64,Helio G96,48,60,3577
+Apple,iPhone 22,2.8,4622,12,128,Dimensity 9000,198,107,30342
+Samsung,Galaxy F39,4.1,4857,12,128,Snapdragon 870,78,59,7511
+Lava,Lava 73,4.8,4351,12,64,Snapdragon 778G,53,44,4470
+Oppo,Oppo 80,0.2,3530,3,128,Snapdragon 680,22,21,17534
+Vivo,Vivo 1,4.8,4501,8,64,Helio G99,37,42,4536
+Apple,iPhone 15,3.1,5493,8,256,Snapdragon 8 Gen 3,120,87,50176
+OnePlus,OnePlus 89,3.9,5277,8,128,Snapdragon 888,97,65,16043
+Realme,Realme 1,4.1,3054,6,128,Snapdragon 680,55,44,2305
+Oppo,Oppo 21,4.4,3117,8,64,Snapdragon 662,56,48,1438
+Micromax,Micromax 8,0.6,3497,8,64,Helio G85,20,14,9942
+Apple,iPhone 2,1.9,5219,12,512,A15 Bionic,71,117,44755
+Xiaomi,Mi 51,2.2,5439,6,64,Helio G96,93,56,11412
+OnePlus,OnePlus 61,1.6,5367,12,256,Snapdragon 778G,83,49,22492
+Realme,Narzo 16,2.2,4569,4,32,Snapdragon 680,8,46,6855
+Lava,Lava 18,1.4,3391,4,128,Snapdragon 680,14,14,7127
+Apple,iPhone 35,1.0,5580,8,128,Snapdragon 888,196,58,72591
+Samsung,Galaxy F63,4.6,4944,12,64,Snapdragon 750G,65,62,4204
+Oppo,Oppo 12,2.5,3483,6,128,Snapdragon 695,59,30,7074
+Samsung,Galaxy F64,0.2,5009,16,256,Snapdragon 888,195,70,81921
+Micromax,Micromax 46,0.5,4787,3,32,Snapdragon 662,29,39,15165
+Oppo,Reno43,3.2,5608,12,512,A14 Bionic,182,112,22907
+Apple,iPhone 18,2.0,4352,8,512,A15 Bionic,178,79,56731
+Micromax,Micromax 40,4.6,4765,6,128,Helio G85,31,15,1729
+Realme,Narzo 2,3.8,5092,6,128,Snapdragon 720G,83,43,8950
+Lava,Lava 24,3.2,3185,4,32,Snapdragon 662,23,27,1392
+Realme,Realme 78,3.5,3855,8,32,Snapdragon 680,61,38,1071
+Samsung,Galaxy M7,4.8,4739,12,128,Dimensity 9200,95,53,10918
+Samsung,Galaxy S7,3.7,4172,12,64,Snapdragon 732G,63,56,9919
+Realme,Narzo 60,0.5,5212,6,128,Helio G96,32,77,17692
+Lava,Lava 85,0.2,4819,8,128,Helio G96,46,76,44324
+Samsung,Galaxy F17,2.0,4447,12,256,Helio G99,77,33,9602
+Realme,Narzo 12,2.2,4871,12,64,Snapdragon 732G,60,76,11501
+Vivo,Vivo 2,3.2,4623,6,64,Snapdragon 662,53,15,3018
+Vivo,Y45,1.4,4673,6,32,Snapdragon 680,55,22,7859
+OnePlus,OnePlus 54,4.5,5540,8,256,Dimensity 9200,101,77,15508
+Samsung,Galaxy F9,2.4,4696,6,256,Snapdragon 778G,102,61,8869
+Motorola,Moto 23,1.5,3374,3,32,Helio G85,26,45,4460
+Oppo,A22,1.1,4707,12,256,A16 Bionic,98,109,134288
+Motorola,Moto 22,1.8,4600,12,128,Snapdragon 750G,60,57,28561
+Micromax,Micromax 23,1.0,4888,12,256,Snapdragon 870,66,37,36529
+Samsung,Galaxy A65,4.4,5281,8,128,Helio G96,66,44,2748
+Vivo,V78,0.1,4066,12,64,Snapdragon 720G,93,67,19887
+Samsung,Galaxy F95,0.5,4454,12,512,Snapdragon 888,181,78,84242
+OnePlus,OnePlus 70,3.8,5334,8,128,Helio G88,64,59,9161
+OnePlus,OnePlus 71,4.6,4137,8,256,Helio G99,70,77,2305
+Micromax,Micromax 20,2.3,4893,4,128,Snapdragon 662,61,17,1640
+Motorola,Edge 3,1.5,3483,6,64,Snapdragon 662,56,37,2825
+Vivo,Y35,4.6,4212,4,32,Helio G85,9,35,1320
+Samsung,Galaxy F90,4.0,4246,12,64,Helio G96,55,80,4183
+Motorola,Edge 11,3.1,4579,8,128,Snapdragon 662,49,42,3395
+Apple,iPhone 50,2.4,4420,16,256,Snapdragon 8+ Gen 1,100,83,75721
+Micromax,Micromax 52,0.1,4728,6,128,Snapdragon 662,28,11,17880
+Realme,Narzo 8,1.3,4754,8,128,Helio G85,56,14,9792
+Motorola,Edge 27,0.9,4125,8,256,Snapdragon 8 Gen 3,89,118,117041
+Micromax,Micromax 87,5.0,4671,4,64,Helio G85,15,45,1041
+Vivo,Vivo 60,0.5,4510,3,128,Snapdragon 662,35,29,11738
+Micromax,Micromax 27,3.6,4211,4,32,Snapdragon 662,51,25,2153
+Micromax,Micromax 37,1.8,4158,8,64,Snapdragon 680,9,34,7614
+Apple,iPhone 25,0.0,4529,16,512,A14 Bionic,89,79,93002
+Oppo,Oppo 7,3.5,4603,3,64,Helio G85,54,44,1276
+Samsung,Galaxy F83,1.4,4454,16,128,Snapdragon 8 Gen 3,135,112,88708
+Oppo,Reno93,3.3,4845,3,64,Snapdragon 695,8,22,2847
+Samsung,Galaxy A53,3.2,3087,8,32,Snapdragon 695,21,11,3808
+Xiaomi,Redmi 20,2.6,5230,8,256,Snapdragon 720G,54,74,21511
+Lava,Lava 85,4.3,3937,4,128,Snapdragon 680,40,47,1370
+Motorola,Moto 10,2.1,3004,8,128,Helio G85,51,17,9307
+Realme,Narzo 51,0.7,4141,3,128,Snapdragon 695,16,11,6296
+Realme,Narzo 25,3.4,4807,6,64,Helio G85,25,23,2492
+Realme,Narzo 67,3.4,4792,8,32,Snapdragon 662,13,21,1059
+Realme,Narzo 28,2.0,4038,12,64,Helio G99,51,47,17356
+Realme,Narzo 73,2.3,4685,3,32,Helio G85,47,34,6392
+Oppo,A18,4.2,5412,8,64,Helio G96,77,55,3456
+Xiaomi,Redmi 48,3.9,4570,12,64,Snapdragon 720G,63,58,9562
+Lava,Lava 46,4.4,4167,8,64,Snapdragon 662,23,43,1409
+OnePlus,OnePlus 17,1.2,4078,12,256,Dimensity 9200,166,112,84738
+Realme,Narzo 73,4.1,5365,6,64,Helio G96,38,49,3512
+OnePlus,OnePlus 2,1.9,4815,8,256,Snapdragon 8+ Gen 1,193,119,58568
+Apple,iPhone 76,4.6,5235,16,512,A14 Bionic,111,72,11952
+OnePlus,OnePlus 91,2.5,5251,8,256,Snapdragon 8 Gen 2,159,46,38919
+Lava,Lava 78,4.1,4195,8,64,Snapdragon 778G,99,80,3649
+Realme,Realme 1,4.5,4593,8,64,Snapdragon 778G,91,58,2867
+Oppo,Reno30,4.3,4783,6,128,Snapdragon 662,44,14,1073
+Vivo,V64,1.6,5301,12,128,Helio G96,48,35,25825
+OnePlus,OnePlus 38,4.5,4674,16,512,Snapdragon 8+ Gen 1,86,52,14530
+Vivo,Y55,2.1,5930,8,512,A16 Bionic,114,116,70020
+Micromax,Micromax 84,4.9,3757,8,128,Helio G85,16,10,1079
+Vivo,Vivo 58,3.1,3837,3,128,Helio G85,35,46,2715
+Oppo,Oppo 40,1.2,4923,6,64,Snapdragon 680,24,17,11092
+Xiaomi,Redmi 85,3.1,4828,6,64,Helio G88,38,64,10045
+Realme,Narzo 8,1.1,4176,12,256,Helio G99,54,35,18523
+Micromax,Micromax 76,1.0,3991,4,32,Snapdragon 662,37,12,5334
+Oppo,A36,4.2,3586,3,64,Helio G85,39,37,1041
+Lava,Lava 29,1.6,3134,3,128,Snapdragon 662,61,40,6289
+Micromax,Micromax 81,0.2,5409,12,128,Snapdragon 732G,43,63,44496
+Realme,Narzo 11,1.3,3785,4,64,Snapdragon 695,10,48,12382
+Apple,iPhone 45,2.7,4161,16,512,A15 Bionic,72,86,69220
+Micromax,Micromax 32,3.0,3239,8,32,Helio G85,49,41,5394
+Oppo,Oppo 2,3.6,4653,12,128,Snapdragon 888,186,80,11863
+Lava,Lava 70,0.1,4428,12,128,Snapdragon 870,82,43,41757
+Apple,iPhone 88,4.7,5286,12,256,Snapdragon 870,34,75,3057
+Apple,iPhone 12,4.9,4782,12,512,Snapdragon 888,159,71,6970
+OnePlus,OnePlus 25,3.0,4959,12,256,Snapdragon 8 Gen 3,53,109,43140
+OnePlus,OnePlus 6,3.0,4084,16,512,Dimensity 9200,78,56,50261
+Xiaomi,Poco 19,4.1,4775,8,128,A14 Bionic,133,113,14002
+Samsung,Galaxy F31,0.9,4244,8,512,A15 Bionic,151,49,80770
+Realme,Narzo 29,3.0,4963,12,64,Helio G99,92,63,9483
+Oppo,Reno8,4.3,5390,12,64,Snapdragon 778G,57,38,4359
+Xiaomi,Poco 44,3.6,4180,6,64,Helio G85,64,41,4346
+Realme,Realme 32,1.6,4554,8,32,Snapdragon 680,31,24,2338
+Xiaomi,Redmi 3,0.6,3995,8,32,Helio G85,21,34,9718
+Samsung,Galaxy S51,2.0,4888,8,256,A14 Bionic,59,61,92557
+Xiaomi,Redmi 35,4.2,5277,12,256,Snapdragon 732G,47,33,7735
+Micromax,Micromax 8,4.0,3485,3,32,Snapdragon 662,31,18,1032
+Vivo,Y97,1.9,3957,6,32,Snapdragon 680,62,17,8584
+Samsung,Galaxy F6,0.7,5980,12,256,Dimensity 9000,174,82,123141
+Oppo,Reno18,0.2,3585,6,128,Snapdragon 695,26,31,6361
+Samsung,Galaxy S92,2.7,4797,8,256,Snapdragon 720G,76,66,10459
+Oppo,A52,0.8,3343,6,32,Helio G85,15,41,10598
+OnePlus,OnePlus 53,0.5,4860,8,256,A15 Bionic,186,99,41209
+Motorola,Moto 97,2.1,4887,8,32,Snapdragon 695,16,22,4868
+Apple,iPhone 26,3.4,4138,12,128,Snapdragon 8 Gen 2,71,99,30419
+Samsung,Galaxy F74,0.3,4264,8,256,Snapdragon 888,125,54,73426
+Oppo,A8,3.5,4541,12,256,Helio G99,78,46,5291
+Motorola,Edge 93,2.3,5172,12,64,Helio G96,99,73,18297
+Oppo,A75,1.1,3676,8,32,Snapdragon 662,43,25,5391
+Motorola,Edge 51,2.7,4014,8,256,Snapdragon 750G,91,36,19645
+Motorola,Moto 70,1.3,4752,3,128,Snapdragon 680,14,46,4142
+Apple,iPhone 28,0.9,5673,8,512,Snapdragon 8+ Gen 1,170,72,130445
+OnePlus,OnePlus 24,4.3,5887,8,256,A16 Bionic,109,65,24676
+Motorola,Moto 34,0.8,4969,6,256,Helio G99,52,47,36742
+Samsung,Galaxy A3,2.9,4514,16,128,Snapdragon 888,64,99,47941
+Realme,Narzo 18,1.1,3608,8,128,Snapdragon 680,12,48,11577
+Samsung,Galaxy F43,4.1,4172,8,128,Helio G96,75,41,7332
+Motorola,Moto 26,2.8,4452,6,64,Helio G96,32,78,18567
+Vivo,Vivo 24,3.9,4885,12,256,Helio G88,51,41,6919
+Vivo,Vivo 54,4.4,5036,12,64,Helio G88,82,58,3168
+Motorola,Edge 7,1.2,5633,8,256,A14 Bionic,128,66,110374
+Realme,Realme 94,4.1,4311,8,128,Helio G85,27,13,1081
+OnePlus,OnePlus 65,0.8,4928,12,128,A16 Bionic,143,117,40864
+Samsung,Galaxy A91,2.0,5041,12,128,Snapdragon 778G,83,49,17002
+Motorola,Edge 83,2.9,4213,12,64,Helio G88,107,77,16782
+Lava,Lava 33,3.0,4446,8,32,Snapdragon 662,45,49,6857
+Samsung,Galaxy A19,4.1,4893,8,64,Snapdragon 732G,48,41,7580
+Oppo,Oppo 17,0.5,4471,3,128,Snapdragon 662,63,16,8175
+Apple,iPhone 1,3.5,4373,16,256,Snapdragon 888,159,65,18556
+Lava,Lava 64,1.5,4693,4,64,Helio G85,33,39,9915
+Lava,Lava 17,1.0,4076,8,32,Snapdragon 662,29,44,13031
+Lava,Lava 94,1.0,5481,8,256,Helio G88,79,58,23529
+Micromax,Micromax 51,0.1,4391,6,128,Snapdragon 662,35,38,14051
+OnePlus,OnePlus 1,4.3,5757,12,128,Snapdragon 8 Gen 2,99,95,21424
+Lava,Lava 54,0.4,4820,6,64,Helio G99,44,59,27095
+Motorola,Edge 36,1.7,4362,8,64,Helio G85,28,32,11761
+Realme,Narzo 36,0.0,4107,8,256,Helio G96,89,54,38031
+Realme,Realme 46,0.4,4783,8,128,Snapdragon 750G,73,39,22129
+Oppo,Reno76,3.1,4606,6,64,Helio G96,57,45,12358
+OnePlus,OnePlus 41,4.1,5776,8,512,Snapdragon 888,64,102,8059
+Samsung,Galaxy M35,0.8,4434,12,256,Snapdragon 870,84,36,21380
+Apple,iPhone 4,4.9,5591,12,512,Snapdragon 8 Gen 3,65,72,7660
+OnePlus,OnePlus 77,2.4,5729,16,256,Snapdragon 8+ Gen 1,82,79,46239
+Xiaomi,Redmi 79,1.4,4026,8,128,Helio G99,37,62,17747
+OnePlus,OnePlus 39,4.9,4029,12,128,Snapdragon 732G,95,73,3369
+Samsung,Galaxy S18,3.3,4885,6,64,Snapdragon 870,64,50,6470
+Xiaomi,Poco 77,4.9,4286,8,256,Snapdragon 870,67,72,4118
+Oppo,Oppo 13,2.8,4901,12,128,Helio G96,92,51,13725
+Micromax,Micromax 85,1.5,4051,8,128,Snapdragon 680,25,43,10122
+Lava,Lava 78,1.6,4313,8,128,Helio G85,40,27,3151
+Vivo,Y4,3.7,4738,12,256,Snapdragon 720G,80,78,8451
+OnePlus,OnePlus 67,1.0,4908,6,256,Snapdragon 750G,32,57,26040
+Vivo,V88,0.4,3188,3,64,Snapdragon 662,42,42,5525
+OnePlus,OnePlus 73,1.6,5275,12,256,Snapdragon 732G,34,59,14022
+Realme,Narzo 16,2.3,5029,12,64,Helio G88,51,43,12898
+Micromax,Micromax 41,4.1,5463,12,256,Snapdragon 720G,89,36,7355
+Motorola,Edge 10,3.1,4911,8,128,Snapdragon 778G,72,53,8228
+Lava,Lava 58,3.7,3947,3,64,Helio G85,45,14,1879
+Lava,Lava 66,4.9,4560,8,32,Snapdragon 662,33,45,1064
+Motorola,Moto 20,4.8,5403,8,128,Helio G96,42,42,2394
+Realme,Realme 81,4.2,4180,12,256,Helio G96,44,42,6026
+Xiaomi,Mi 4,3.2,5000,6,128,Snapdragon 870,81,78,13789
+Samsung,Galaxy A29,2.4,4300,12,256,Snapdragon 732G,50,57,16685
+Lava,Lava 85,1.5,4847,8,32,Helio G85,23,30,2674
+Motorola,Edge 67,3.9,4461,6,128,Snapdragon 870,77,77,6450
+Motorola,Moto 99,0.9,5347,6,64,Snapdragon 870,73,54,24109
+Apple,iPhone 46,0.6,4191,16,256,Dimensity 9200,104,111,74859
+Oppo,Reno69,1.0,4156,8,64,Snapdragon 778G,71,63,14945
+Vivo,Y7,1.0,4097,8,32,Helio G85,28,50,13863
+Lava,Lava 75,3.2,4798,8,128,Snapdragon 680,36,44,1215
+Oppo,Reno35,1.8,4049,6,64,Snapdragon 662,34,40,7294
+Vivo,Y93,4.3,4953,6,32,Snapdragon 680,12,37,1046
+Motorola,Edge 65,3.3,4243,8,256,Snapdragon 750G,95,56,9758
+Realme,Realme 14,2.5,4969,4,128,Snapdragon 695,10,18,5453
+Apple,iPhone 83,0.8,4464,6,64,Helio G99,70,38,22404
+Apple,iPhone 69,1.2,4886,12,128,Dimensity 9200,167,71,71421
+Motorola,Edge 23,3.6,3707,6,128,Helio G85,26,15,3122
+Micromax,Micromax 57,0.0,3026,4,32,Snapdragon 695,12,42,14051
+Lava,Lava 13,1.1,4614,8,256,Snapdragon 870,93,57,34029
+Oppo,Oppo 89,2.4,3921,6,32,Snapdragon 680,55,18,6246
+Oppo,Oppo 26,3.9,3058,4,64,Snapdragon 695,62,50,1844
+Micromax,Micromax 15,2.8,3386,8,64,Helio G85,36,39,2274
+OnePlus,OnePlus 1,0.7,4641,16,256,Snapdragon 8 Gen 3,109,80,59407
+Realme,Realme 35,3.1,5114,6,64,Helio G96,58,79,10407
+OnePlus,OnePlus 13,2.4,4926,16,128,Dimensity 9200,131,64,64946
+OnePlus,OnePlus 4,3.1,4432,8,256,A16 Bionic,64,103,31495
+OnePlus,OnePlus 49,4.1,4225,12,128,Snapdragon 750G,63,64,7322
+Xiaomi,Redmi 95,4.5,4781,12,256,Snapdragon 750G,74,55,4740
+Motorola,Edge 34,4.1,3611,3,32,Snapdragon 695,21,45,1596
+Apple,iPhone 35,3.9,5895,16,256,Snapdragon 8+ Gen 1,188,96,22213
+Lava,Lava 39,2.3,3493,4,32,Helio G85,24,33,3936
+Xiaomi,Redmi 38,2.9,4405,6,128,Helio G88,43,40,9208
+Motorola,Edge 28,0.3,5409,6,128,Snapdragon 720G,33,70,24510
+Motorola,Edge 13,2.6,3106,6,128,Helio G85,11,13,2332
+Xiaomi,Poco 11,1.6,4132,8,64,Helio G96,87,63,21503
+Xiaomi,Mi 63,4.0,3158,8,32,Helio G85,10,49,2729
+Apple,iPhone 43,3.8,5718,8,256,A16 Bionic,188,45,14727
+Vivo,V10,1.9,4539,6,256,Snapdragon 870,57,33,16872
+Vivo,V56,4.4,6000,16,512,Dimensity 9000,133,47,23002
+Realme,Realme 13,1.4,4314,6,128,Snapdragon 778G,84,63,11749
+Oppo,Reno73,0.7,4195,8,128,Snapdragon 750G,63,46,37384
+Realme,Realme 41,1.2,5202,6,64,Helio G96,54,36,20480
+Samsung,Galaxy S10,0.6,4425,12,512,Snapdragon 8 Gen 2,126,71,70168
+Realme,Narzo 15,4.0,4324,6,256,Helio G96,108,49,5423
+Apple,iPhone 24,2.5,4611,12,512,Snapdragon 8 Gen 3,161,99,73065
+Micromax,Micromax 25,1.3,4526,3,128,Snapdragon 680,59,47,6662
+Motorola,Edge 81,4.5,4681,4,64,Snapdragon 662,50,46,1393
+Motorola,Edge 52,4.2,3188,6,128,Snapdragon 662,19,34,1707
+Micromax,Micromax 63,3.8,3798,4,64,Snapdragon 695,58,25,3786
+OnePlus,OnePlus 35,2.4,4756,8,128,Dimensity 9000,151,119,65178
+Motorola,Edge 98,2.0,4473,6,128,Helio G85,22,31,3610
+Micromax,Micromax 96,1.2,3593,4,128,Snapdragon 680,56,34,8401
+Apple,iPhone 83,2.3,5320,16,256,Dimensity 9000,98,115,38542
+Oppo,A65,3.7,4504,12,256,Snapdragon 778G,35,59,9675
+Lava,Lava 76,3.2,5261,12,256,Helio G99,41,59,6759
+Lava,Lava 66,3.3,5422,8,64,Helio G88,35,48,5206
+Motorola,Moto 61,3.5,5587,8,128,A16 Bionic,118,113,36761
+Lava,Lava 72,4.5,3791,6,128,Snapdragon 695,21,17,1067
+OnePlus,OnePlus 99,2.2,4376,8,256,Snapdragon 750G,67,42,22151
+Oppo,A27,4.6,4391,12,64,Snapdragon 720G,90,41,4441
+OnePlus,OnePlus 65,4.2,4163,12,64,Helio G96,55,74,4909
+Micromax,Micromax 58,4.9,3052,8,128,Snapdragon 680,64,45,1091
+Micromax,Micromax 50,0.5,3716,3,32,Snapdragon 662,33,25,11975
+Samsung,Galaxy S25,1.1,4557,8,64,Helio G88,92,75,24756
+Vivo,Y69,4.0,3576,3,128,Snapdragon 695,42,26,1054
+OnePlus,OnePlus 5,0.4,4514,16,128,Dimensity 9200,74,96,44875
+Micromax,Micromax 99,0.1,4737,6,128,Helio G85,18,12,6112
+Xiaomi,Poco 5,3.7,4148,12,256,Snapdragon 750G,37,48,5537
+Vivo,V43,1.5,4534,6,64,Snapdragon 778G,58,53,15296
+Motorola,Moto 63,4.2,5211,6,64,Snapdragon 778G,101,57,2720
+Motorola,Moto 64,0.6,5795,8,512,Dimensity 9200,73,119,146288
+Samsung,Galaxy M60,3.3,3008,4,128,Snapdragon 695,43,15,2115
+Lava,Lava 41,0.7,3992,3,128,Snapdragon 662,21,37,9842
+Oppo,Oppo 78,0.4,4134,3,32,Snapdragon 695,48,41,7952
+OnePlus,OnePlus 22,1.2,4310,8,256,Snapdragon 888,120,51,38425
+Apple,iPhone 53,3.0,4887,16,128,A14 Bionic,147,53,35657
+Apple,iPhone 23,3.8,5017,16,256,Dimensity 9000,67,45,13505
+Xiaomi,Redmi 75,2.7,4443,6,128,Helio G85,41,32,4383
+Lava,Lava 8,0.2,3217,6,64,Helio G85,36,32,13470
+Apple,iPhone 19,4.3,4377,12,512,A16 Bionic,70,103,10364
+Apple,iPhone 34,1.9,4016,12,128,Dimensity 9200,58,55,47060
+Vivo,Y66,3.2,5968,12,128,A14 Bionic,114,50,47543
+Xiaomi,Mi 82,4.9,3843,8,128,Snapdragon 662,46,13,1421
+Xiaomi,Poco 19,0.0,4834,6,64,Snapdragon 778G,96,79,19306
+Realme,Realme 71,0.7,4358,12,64,Snapdragon 720G,68,33,30676
+Realme,Narzo 78,3.0,3608,3,32,Snapdragon 662,25,15,1306
+Xiaomi,Mi 91,0.6,4504,8,256,Helio G99,35,53,23114
+Motorola,Moto 99,3.2,4212,4,32,Snapdragon 695,58,37,2512
+Apple,iPhone 77,3.8,5073,6,64,Snapdragon 778G,48,67,3091
+Oppo,A92,4.7,4496,8,64,Snapdragon 778G,74,41,4802
+Oppo,Reno53,4.0,4589,12,256,Snapdragon 750G,48,68,3014
+Lava,Lava 3,1.9,4548,6,64,Snapdragon 680,43,11,8569
+Micromax,Micromax 13,1.1,4353,8,64,Snapdragon 695,23,35,10183
+Apple,iPhone 64,3.9,5213,16,256,Dimensity 9200,53,114,28771
+Samsung,Galaxy F73,3.2,5412,8,128,Helio G96,51,66,10533
+Xiaomi,Redmi 43,2.1,3492,4,64,Helio G85,56,27,5546
+Xiaomi,Mi 57,2.1,4456,8,256,Snapdragon 870,103,37,14128
+Vivo,V36,1.0,4480,8,128,Helio G85,47,20,11334
+Oppo,A24,1.6,4018,12,128,Snapdragon 750G,55,48,31004
+Realme,Realme 99,0.2,4163,8,256,Helio G99,48,52,19512
+OnePlus,OnePlus 69,1.7,4939,12,512,A15 Bionic,55,94,48136
+OnePlus,OnePlus 22,1.8,4125,8,128,Dimensity 9000,104,63,82904
+Oppo,Oppo 11,1.6,5101,6,256,Snapdragon 720G,81,47,10839
+Realme,Narzo 24,4.5,4413,3,64,Snapdragon 662,18,16,1460
+Micromax,Micromax 4,1.5,3834,8,128,Snapdragon 695,57,21,12830
+Vivo,Y49,3.0,4972,6,128,Helio G99,60,41,16053
+Vivo,Vivo 76,0.8,4092,8,256,Snapdragon 750G,77,33,18174
+Xiaomi,Mi 14,2.9,5316,6,64,Helio G88,79,72,8961
+Xiaomi,Mi 8,3.2,4376,12,256,Helio G96,75,60,5809
+Apple,iPhone 90,2.5,5052,16,256,A15 Bionic,138,84,22131
+Micromax,Micromax 30,0.0,4625,6,128,Snapdragon 680,59,23,5169
+OnePlus,OnePlus 60,4.6,5094,8,256,A15 Bionic,132,93,10428
+Vivo,V16,3.1,4722,6,256,Helio G88,45,38,14604
+OnePlus,OnePlus 44,0.3,4362,12,128,Snapdragon 870,85,37,21467
+Realme,Narzo 62,2.7,3833,3,128,Snapdragon 680,47,13,2204
+Xiaomi,Poco 71,3.4,4904,6,128,Snapdragon 732G,93,73,8213
+Realme,Narzo 16,2.7,5199,6,64,Snapdragon 720G,49,57,18528
+Apple,iPhone 11,0.4,5732,8,512,Snapdragon 8 Gen 3,127,69,42408
+Vivo,Y99,4.5,5166,12,256,Snapdragon 778G,51,48,4745
+Oppo,Reno85,3.1,4778,8,256,Snapdragon 720G,58,41,10001
+Lava,Lava 53,1.7,3146,6,32,Snapdragon 695,41,18,2247
+Oppo,Oppo 50,4.0,3335,8,64,Helio G85,26,21,2030
+Vivo,Y9,4.0,3999,4,64,Snapdragon 680,28,32,1204
+Apple,iPhone 97,1.9,4961,12,256,Dimensity 9200,183,101,73859
+Realme,Narzo 91,1.8,4246,6,128,Helio G99,84,73,11458
+OnePlus,OnePlus 42,1.9,5902,12,128,Snapdragon 8+ Gen 1,84,51,65341
+OnePlus,OnePlus 77,4.7,4654,12,64,Snapdragon 732G,88,70,4261
+Oppo,Oppo 17,2.9,3616,8,128,Snapdragon 680,31,10,2542
+Oppo,A71,4.9,4412,3,64,Helio G85,30,41,1381
+Realme,Narzo 90,3.3,4939,6,64,Snapdragon 750G,61,74,9971
+Motorola,Moto 32,1.0,5321,12,64,Snapdragon 720G,39,69,32360
+OnePlus,OnePlus 2,2.0,4833,16,128,Snapdragon 888,83,111,56204
+Xiaomi,Mi 4,4.1,4722,3,128,Snapdragon 662,51,43,1251
+Oppo,Reno27,1.0,4541,4,64,Helio G85,62,38,10651
+Lava,Lava 64,3.6,5306,6,256,Helio G99,58,57,4043
+Oppo,A56,4.4,4227,4,32,Snapdragon 662,43,33,1381
+Samsung,Galaxy A19,1.3,4756,8,512,Snapdragon 8 Gen 3,103,92,36477
+Apple,iPhone 61,1.7,5842,16,512,Snapdragon 888,63,114,38632
+Lava,Lava 37,1.3,3139,3,64,Snapdragon 695,11,27,5134
+OnePlus,OnePlus 10,3.4,4676,6,256,Snapdragon 732G,45,50,9183
+Motorola,Moto 26,0.2,5309,6,64,Helio G96,83,66,25081
+Xiaomi,Redmi 71,1.3,4186,12,64,Snapdragon 778G,51,62,32101
+Micromax,Micromax 62,3.5,3892,3,32,Helio G85,31,43,2666
+Lava,Lava 11,2.8,3962,8,64,Snapdragon 680,30,47,6226
+Realme,Narzo 6,3.6,4057,8,256,Snapdragon 720G,58,56,5439
+Lava,Lava 55,1.6,5445,6,256,Snapdragon 732G,79,48,21274
+Micromax,Micromax 37,0.8,3819,4,32,Snapdragon 695,37,40,6823
+Apple,iPhone 55,2.1,4993,16,128,Snapdragon 8+ Gen 1,49,70,26032
+Apple,iPhone 23,2.4,4786,12,512,Dimensity 9000,191,73,38648
+Apple,iPhone 22,1.6,5791,16,256,Snapdragon 888,124,99,37792
+Lava,Lava 1,2.7,4155,8,32,Helio G85,64,10,6223
+Vivo,V22,4.8,4973,8,128,Snapdragon 720G,46,40,4300
+Realme,Narzo 84,2.5,3798,4,32,Snapdragon 695,57,48,1833
+Xiaomi,Mi 19,3.6,4570,6,64,Helio G88,69,76,5907
+Samsung,Galaxy F89,3.3,4961,8,512,A15 Bionic,157,60,40244
+Apple,iPhone 45,3.9,4824,12,256,A16 Bionic,123,50,27454
+Vivo,Y3,0.1,5461,8,64,Helio G96,52,51,21458
+Apple,iPhone 80,1.0,5422,8,128,Dimensity 9200,70,119,41403
+Micromax,Micromax 3,1.8,3582,8,128,Snapdragon 695,23,36,2426
+Micromax,Micromax 5,3.7,3196,3,32,Snapdragon 695,33,19,2004
+Samsung,Galaxy M72,2.9,4427,16,256,A15 Bionic,167,88,56160
+Vivo,Y65,2.5,4423,8,128,Snapdragon 778G,43,71,9809
+OnePlus,OnePlus 33,1.9,5987,16,512,Snapdragon 888,153,94,58991
+Samsung,Galaxy S64,3.5,5346,8,128,Snapdragon 750G,78,42,11038
+Lava,Lava 93,2.5,3263,6,32,Snapdragon 680,10,12,6078
+OnePlus,OnePlus 39,3.3,4772,8,256,A14 Bionic,70,120,14278
+Oppo,Oppo 64,4.4,4820,12,64,Snapdragon 732G,39,74,6024
+Apple,iPhone 49,3.0,5561,8,128,Snapdragon 8 Gen 3,70,52,18187
+Lava,Lava 9,2.8,4067,3,128,Snapdragon 695,8,29,6481
+Vivo,Y9,1.7,5229,6,256,Snapdragon 732G,38,72,25065
+Oppo,Reno57,2.1,3181,4,64,Snapdragon 695,33,20,6675
+Xiaomi,Mi 87,3.2,5064,6,128,Helio G88,105,52,14738
+Oppo,Oppo 45,4.6,3451,3,32,Snapdragon 680,10,32,1730
+Vivo,V56,2.5,4415,16,256,Snapdragon 8 Gen 2,176,82,31723
+Xiaomi,Mi 86,2.1,3476,8,64,Snapdragon 695,54,32,8257
+Xiaomi,Redmi 55,2.4,4201,12,128,Snapdragon 750G,93,58,23743
+Lava,Lava 53,4.6,3885,6,32,Snapdragon 680,13,35,1945
+OnePlus,OnePlus 24,2.1,4890,12,512,Snapdragon 888,179,46,73772
+OnePlus,OnePlus 42,0.8,5127,16,512,Dimensity 9200,185,45,106568
+Vivo,V69,0.5,3662,6,128,Snapdragon 680,38,40,10128
+Micromax,Micromax 38,0.1,4717,4,128,Snapdragon 662,31,44,3191
+Xiaomi,Redmi 16,3.9,3223,8,64,Snapdragon 680,38,45,2683
+Realme,Narzo 51,1.8,3190,8,32,Snapdragon 662,49,17,11196
+Samsung,Galaxy M6,0.0,5235,8,256,A15 Bionic,117,68,123614
+Motorola,Edge 7,3.1,5315,6,64,Snapdragon 778G,107,45,4905
+Realme,Realme 9,3.2,4801,12,64,Snapdragon 870,95,50,6766
+Micromax,Micromax 21,1.1,3387,8,128,Snapdragon 695,21,17,10859
+Samsung,Galaxy F82,1.0,5925,8,256,A16 Bionic,92,94,105144
+Micromax,Micromax 61,4.7,4504,6,32,Snapdragon 695,52,30,1238
+Oppo,Reno77,1.8,4835,12,128,Helio G96,64,36,26122
+Motorola,Edge 83,1.5,4924,6,32,Snapdragon 695,24,31,10112
+OnePlus,OnePlus 46,4.6,5052,6,256,Snapdragon 720G,66,65,2580
+Vivo,Y84,2.7,3878,4,64,Helio G85,61,41,2990
+Oppo,Oppo 20,0.1,5357,8,128,Snapdragon 870,78,66,35239
+Micromax,Micromax 99,4.4,3836,4,128,Snapdragon 680,61,26,1168
+OnePlus,OnePlus 69,0.2,4048,12,128,Snapdragon 870,72,36,29754
+Lava,Lava 22,3.7,3016,3,64,Snapdragon 680,20,27,1383
+Motorola,Edge 19,4.2,5208,8,128,Snapdragon 870,76,75,5568
+Samsung,Galaxy A43,2.8,4719,8,256,Snapdragon 8 Gen 3,57,61,53560
+Apple,iPhone 72,0.5,4429,12,128,Dimensity 9200,64,62,108437
+Vivo,Y80,4.3,4553,6,32,Snapdragon 680,13,16,1047
+Apple,iPhone 22,2.0,4378,12,256,A16 Bionic,86,115,67409
+Apple,iPhone 68,1.8,4457,16,128,Dimensity 9200,189,89,58950
+Xiaomi,Redmi 6,4.0,5281,6,256,Snapdragon 778G,61,53,3562
+Oppo,A41,3.8,4450,12,128,Helio G88,36,59,4228
+Xiaomi,Mi 32,2.2,4789,6,64,Helio G88,43,75,13474
+OnePlus,OnePlus 98,2.1,4207,6,128,Snapdragon 778G,35,65,13401
+Motorola,Moto 76,3.1,4121,8,256,Helio G96,61,38,11851
+Vivo,V44,4.7,3892,8,32,Snapdragon 662,27,31,1063
+Micromax,Micromax 87,3.5,3857,8,32,Snapdragon 680,51,16,1488
+Vivo,V72,2.7,3078,6,128,Snapdragon 662,30,15,6287
+Samsung,Galaxy A52,1.5,4094,16,128,Snapdragon 888,189,67,105752
+Oppo,A99,1.9,4775,8,64,Helio G99,40,40,23648
+Samsung,Galaxy M25,4.5,5067,12,64,Helio G99,70,48,3759
+Xiaomi,Poco 84,4.3,4360,8,64,Snapdragon 695,15,16,1245
+Micromax,Micromax 78,0.6,4849,6,32,Snapdragon 680,36,23,15834
+OnePlus,OnePlus 96,0.3,5031,12,128,A14 Bionic,87,65,53635
+Micromax,Micromax 57,1.1,3943,8,64,Snapdragon 680,15,11,7475
+Motorola,Edge 83,1.5,5218,12,256,Snapdragon 732G,42,56,30991
+Oppo,Oppo 23,0.0,5323,8,256,Helio G88,98,48,37747
+Samsung,Galaxy M82,1.7,4113,6,256,Helio G88,72,65,20484
+Samsung,Galaxy S35,0.0,5599,16,128,A15 Bionic,117,97,154066
+Oppo,Reno92,3.6,3491,8,128,Snapdragon 695,40,16,1085
+Lava,Lava 23,0.4,4784,6,32,Helio G85,23,25,6810
+Lava,Lava 1,0.5,4096,4,64,Snapdragon 695,58,25,5898
+Vivo,Vivo 97,3.4,4071,3,128,Snapdragon 680,57,50,2796
+Samsung,Galaxy S84,4.7,4980,8,512,A14 Bionic,145,46,12513
+Oppo,A62,0.9,3087,3,64,Snapdragon 695,16,15,6446
+Motorola,Edge 15,2.2,3550,6,32,Snapdragon 662,58,44,8523
+Vivo,V48,0.4,4225,12,64,Helio G99,65,74,24315
+Apple,iPhone 19,3.1,4704,12,256,A16 Bionic,77,68,37165
+Vivo,V88,4.1,5409,12,256,Snapdragon 750G,96,59,8334
+Vivo,Y14,0.7,4822,8,128,Helio G99,101,47,14776
+Vivo,Vivo 70,4.2,5074,8,256,Snapdragon 750G,68,35,3225
+Oppo,Oppo 39,1.5,3800,8,32,Snapdragon 680,39,37,4180
+Xiaomi,Redmi 54,3.9,5401,12,128,Dimensity 9200,74,92,13888
+Xiaomi,Poco 95,2.1,4851,8,128,Helio G99,35,49,15741
+Micromax,Micromax 3,1.1,4128,4,32,Snapdragon 680,9,27,9552
+Micromax,Micromax 52,3.6,4413,3,64,Snapdragon 680,44,21,3846
+Micromax,Micromax 62,4.7,3785,6,128,Snapdragon 695,22,27,1068
+Samsung,Galaxy A75,0.5,5112,12,128,Dimensity 9200,80,110,61754
+Lava,Lava 69,0.6,5426,12,128,Helio G88,38,63,25880
+Lava,Lava 37,2.9,3919,3,64,Helio G85,18,18,1640
+Oppo,A43,4.9,4728,12,256,Snapdragon 778G,44,68,3623
+Samsung,Galaxy F28,3.2,5402,12,128,Helio G96,84,48,5961
+Xiaomi,Redmi 47,4.2,4918,6,256,Snapdragon 720G,85,39,5131
+Vivo,V65,0.4,5175,6,256,Snapdragon 870,107,74,34755
+Realme,Realme 98,1.0,4686,3,64,Snapdragon 662,12,37,8513
+Realme,Realme 89,1.0,4246,6,64,Helio G99,92,72,35648
+Samsung,Galaxy S40,3.4,4115,6,128,Snapdragon 720G,52,71,7320
+Apple,iPhone 89,2.1,5981,8,512,Snapdragon 8 Gen 2,198,115,83672
+Oppo,Oppo 78,3.2,3297,6,64,Snapdragon 662,14,38,4886
+Micromax,Micromax 42,2.8,4798,3,128,Helio G85,55,26,7281
+Realme,Realme 91,5.0,4447,4,64,Helio G85,59,12,1052
+Micromax,Micromax 13,4.1,4481,6,64,Helio G85,22,16,1318
+Samsung,Galaxy S99,4.0,5224,8,256,Helio G96,75,72,3412
+Oppo,Reno69,2.3,5289,8,256,Snapdragon 750G,36,68,22227
+Motorola,Moto 43,3.3,4190,8,128,Snapdragon 732G,97,37,5255
+Micromax,Micromax 58,0.1,4418,4,32,Snapdragon 662,38,24,16206
+Realme,Realme 83,0.9,4553,6,256,Snapdragon 870,99,79,20496
+Vivo,Vivo 56,1.6,4029,6,256,Snapdragon 720G,44,74,28722
+Realme,Narzo 20,3.3,5368,6,64,Helio G99,67,48,11117
+Micromax,Micromax 45,3.5,4920,3,32,Snapdragon 695,50,42,2850
+OnePlus,OnePlus 79,4.0,4583,6,128,Snapdragon 778G,95,55,4414
+Motorola,Edge 82,0.7,5717,12,128,Snapdragon 8+ Gen 1,62,110,140868
+Xiaomi,Mi 4,3.2,4651,8,128,Snapdragon 750G,66,44,11835
+Realme,Narzo 92,1.9,5194,12,128,Snapdragon 750G,108,44,26981
+Vivo,Y12,2.8,4190,6,256,Snapdragon 870,101,45,15535
+Vivo,Y17,1.4,4292,4,64,Snapdragon 680,8,34,7321
+Vivo,Vivo 26,4.0,5381,12,256,Snapdragon 732G,61,48,4638
+Xiaomi,Poco 68,1.9,4848,6,128,Snapdragon 662,10,42,6695
+Realme,Realme 50,4.7,4273,12,128,Snapdragon 720G,75,34,3132
+Samsung,Galaxy M21,4.9,5145,12,256,Helio G88,79,71,2559
+Samsung,Galaxy F78,4.4,4864,12,256,Snapdragon 8 Gen 2,101,86,19601
+Motorola,Moto 34,2.3,5125,12,64,Helio G99,32,35,20690
+Lava,Lava 28,4.7,3583,8,128,Helio G85,32,43,1128
+Lava,Lava 59,0.1,4435,3,64,Helio G85,52,11,18107
+Xiaomi,Poco 57,4.5,3165,3,32,Helio G85,59,43,1039
+OnePlus,OnePlus 54,2.2,4667,8,512,A14 Bionic,134,54,67953
+Samsung,Galaxy F63,3.3,4534,12,256,Snapdragon 732G,55,46,8628
+Apple,iPhone 74,2.6,4038,12,256,A16 Bionic,52,87,68229
+Micromax,Micromax 63,1.7,3093,4,128,Snapdragon 680,55,26,12616
+OnePlus,OnePlus 43,4.0,4254,12,128,Snapdragon 888,81,87,9477
+Motorola,Moto 97,1.9,4616,12,64,Snapdragon 720G,84,48,21220
+OnePlus,OnePlus 86,1.9,4661,12,128,Snapdragon 778G,60,34,22566
+Xiaomi,Mi 57,2.7,3772,6,32,Snapdragon 680,59,49,5121
+Oppo,Reno48,0.7,4778,8,64,Helio G85,30,43,7655
+Vivo,Y19,0.3,4397,12,128,Snapdragon 720G,59,49,25042
+Micromax,Micromax 96,3.7,3500,4,32,Snapdragon 680,42,14,3050
+Apple,iPhone 12,2.4,5724,16,128,Snapdragon 8 Gen 2,162,73,89086
+Oppo,A60,2.3,4876,6,256,Snapdragon 732G,84,41,16414
+Motorola,Moto 66,3.1,5135,12,128,Helio G88,95,49,16448
+Apple,iPhone 84,1.2,4584,16,512,Dimensity 9000,133,62,116416
+Motorola,Edge 4,4.8,4605,4,64,Helio G85,32,39,1045
+Oppo,Oppo 62,2.1,3726,3,64,Snapdragon 680,46,38,4702
+Xiaomi,Redmi 99,1.0,4425,6,256,Snapdragon 870,107,36,37039
+Samsung,Galaxy M95,0.2,4837,8,128,Snapdragon 750G,77,79,31848
+Oppo,A32,2.6,4963,6,128,Snapdragon 680,50,37,3926
+Realme,Realme 53,2.1,3065,3,32,Snapdragon 695,24,39,1724
+Vivo,V97,3.3,4688,8,32,Helio G85,13,48,4552
+Xiaomi,Mi 88,4.4,5028,8,512,A16 Bionic,162,80,12863
+Oppo,A12,2.6,5326,8,256,Snapdragon 720G,94,75,7666
+Micromax,Micromax 71,4.4,4450,3,128,Helio G85,31,18,1178
+Micromax,Micromax 68,3.2,3138,6,128,Snapdragon 680,18,24,4176
+Realme,Realme 64,2.1,3585,3,64,Snapdragon 680,25,40,8054
+OnePlus,OnePlus 9,1.3,4726,8,128,A16 Bionic,70,113,66438
+Motorola,Moto 28,2.8,4184,8,128,Snapdragon 720G,96,54,8745
+Oppo,Oppo 25,1.6,3537,6,32,Snapdragon 680,9,20,10643
+Motorola,Edge 11,2.7,4531,8,64,Snapdragon 662,27,41,4339
+Xiaomi,Redmi 10,2.5,3384,3,32,Snapdragon 680,30,42,3964
+OnePlus,OnePlus 45,1.1,5273,12,256,Snapdragon 778G,78,73,18456
+Micromax,Micromax 74,2.6,4445,3,32,Snapdragon 662,43,34,3909
+Xiaomi,Redmi 98,3.1,4440,12,64,Snapdragon 720G,44,70,7932
+Micromax,Micromax 94,0.3,4401,12,64,Snapdragon 720G,65,57,20600
+Micromax,Micromax 40,4.6,3210,6,128,Snapdragon 695,37,25,2011
+Xiaomi,Poco 41,0.8,4395,8,64,Helio G96,43,51,32432
+Vivo,V46,1.8,5738,8,128,Snapdragon 888,130,73,27660
+Oppo,A57,2.7,5375,12,64,Helio G96,38,72,19366
+Lava,Lava 41,2.3,4518,8,32,Snapdragon 662,55,29,4088
+Lava,Lava 77,3.0,3289,8,128,Snapdragon 662,62,48,2630
+OnePlus,OnePlus 80,4.6,5645,8,128,A16 Bionic,155,58,17950
+OnePlus,OnePlus 3,0.3,5543,16,512,Dimensity 9200,182,61,66752
+Xiaomi,Mi 54,4.1,4257,6,256,Helio G88,42,73,7223
+OnePlus,OnePlus 80,2.8,4781,8,128,Dimensity 9200,183,69,51498
+Xiaomi,Mi 45,2.8,3284,6,64,Helio G85,16,18,4317
+Vivo,Vivo 6,4.8,5353,8,128,Helio G88,103,54,3776
+Oppo,Reno60,4.7,3296,6,32,Snapdragon 695,26,31,1050
+Lava,Lava 91,4.6,4870,8,32,Snapdragon 662,59,34,1071
+Realme,Realme 34,0.1,4603,6,64,Helio G85,64,40,8418
+OnePlus,OnePlus 6,3.6,4047,12,128,Dimensity 9000,176,119,28553
+Oppo,Oppo 50,1.6,4725,8,64,Helio G88,60,65,23369
+Lava,Lava 45,2.1,4866,4,32,Snapdragon 695,21,34,7485
+Realme,Realme 76,0.1,3180,3,128,Helio G85,63,22,11346
+Oppo,Reno36,3.3,4915,6,256,Snapdragon 870,33,46,9218
+Xiaomi,Poco 33,4.3,4067,6,128,Snapdragon 662,23,45,1068
+Micromax,Micromax 34,2.3,4153,3,64,Snapdragon 680,22,29,5285
+Micromax,Micromax 95,2.0,3440,3,128,Helio G85,29,24,2934
+Lava,Lava 81,2.6,4577,8,64,Snapdragon 680,32,19,5514
+Lava,Lava 68,4.5,4468,3,32,Snapdragon 680,41,23,1035
+Samsung,Galaxy M55,2.7,4610,12,128,Helio G88,94,59,16537
+Micromax,Micromax 42,4.0,3448,8,64,Snapdragon 662,54,27,2524
+Motorola,Moto 30,1.8,4410,6,128,Helio G99,73,55,25284
+Realme,Narzo 36,2.7,3936,6,32,Snapdragon 662,51,14,6849
+OnePlus,OnePlus 55,2.2,5557,8,512,Dimensity 9200,78,108,55283
+Oppo,A41,0.4,3733,8,64,Helio G85,64,17,12981
+Micromax,Micromax 7,2.8,3423,6,128,Snapdragon 695,40,21,1584
+Vivo,Vivo 98,3.7,4178,8,128,Snapdragon 662,48,19,1315
+Lava,Lava 40,3.9,4229,4,64,Snapdragon 695,32,36,2522
+Lava,Lava 84,3.5,4955,3,128,Snapdragon 662,63,42,1059
+Vivo,Y71,0.0,4683,6,128,Helio G96,62,56,43174
+Motorola,Edge 42,1.3,4853,8,256,A16 Bionic,110,119,44921
+OnePlus,OnePlus 96,4.1,4825,16,512,Snapdragon 8 Gen 3,83,108,11783
+Vivo,V39,3.1,4128,6,256,Helio G99,51,78,11189
+Realme,Narzo 95,0.2,3175,6,64,Snapdragon 680,54,23,13321
+Motorola,Edge 71,0.7,4325,8,64,Helio G99,85,49,20386
+Lava,Lava 1,2.2,4248,3,64,Snapdragon 695,61,31,2362
+Xiaomi,Redmi 48,0.3,5172,12,256,Snapdragon 720G,67,52,19861
+Realme,Realme 55,4.6,5269,12,64,Snapdragon 732G,98,76,4987
+Apple,iPhone 35,2.2,4889,12,256,A15 Bionic,129,119,24164
+Apple,iPhone 84,4.0,4430,16,256,A15 Bionic,104,100,24453
+Xiaomi,Redmi 73,0.9,4288,12,64,Snapdragon 870,106,50,36964
+Vivo,Vivo 45,1.1,5215,8,128,Snapdragon 870,47,36,29017
+Apple,iPhone 59,4.3,5569,12,512,Snapdragon 8 Gen 2,115,75,23167
+Oppo,A18,0.9,4930,6,64,Snapdragon 662,40,31,7760
+Apple,iPhone 40,0.5,5093,12,512,Dimensity 9000,143,104,69987
+Realme,Narzo 45,2.8,4708,6,64,Helio G85,55,48,3208
+Lava,Lava 52,0.2,5087,8,256,Snapdragon 750G,47,45,28831
+Oppo,A3,2.3,4515,8,256,Snapdragon 778G,88,73,19981
+Motorola,Edge 93,4.0,4680,4,64,Snapdragon 662,15,45,1586
+Samsung,Galaxy A64,4.7,4763,12,128,Snapdragon 870,36,40,3205
+OnePlus,OnePlus 59,1.7,5388,8,512,Snapdragon 8 Gen 3,58,58,77127
+Motorola,Edge 74,0.2,5112,8,256,Helio G99,108,44,34086
+Xiaomi,Poco 20,0.5,4747,12,64,Helio G88,102,70,28324
+Vivo,Vivo 55,2.4,4491,8,256,Helio G96,77,78,15177
+Samsung,Galaxy A69,2.7,4553,6,64,Snapdragon 778G,61,55,19028
+Micromax,Micromax 25,0.2,4958,8,64,Snapdragon 732G,95,73,25849
+Vivo,V99,3.6,4847,8,64,Snapdragon 732G,66,66,4077
+Samsung,Galaxy F87,3.6,4745,12,128,Snapdragon 750G,78,68,10755
+Samsung,Galaxy M24,4.7,5370,8,64,Snapdragon 778G,92,70,2337
+Lava,Lava 55,4.7,3212,3,32,Snapdragon 680,51,18,1037
+Realme,Realme 49,0.4,4221,12,128,Snapdragon 750G,101,69,46089
+Micromax,Micromax 98,3.8,3924,6,128,Snapdragon 662,48,27,2124
+Realme,Narzo 36,1.4,4156,6,256,Helio G99,44,77,22829
+OnePlus,OnePlus 66,4.8,5407,8,64,Snapdragon 778G,39,46,3338
+Vivo,V55,2.6,4204,12,128,Helio G96,95,38,11844
+Realme,Realme 34,3.3,4499,8,128,Snapdragon 8 Gen 2,130,79,13932
+Motorola,Moto 50,0.1,4003,16,256,A15 Bionic,149,82,108464
+Micromax,Micromax 85,3.3,4891,6,256,Snapdragon 750G,62,62,8934
+Apple,iPhone 84,2.4,5716,8,512,A15 Bionic,154,68,26962
+Oppo,Reno51,2.8,5345,8,64,Snapdragon 732G,96,57,15733
+Realme,Narzo 84,1.6,4820,8,256,Snapdragon 778G,86,62,18328
