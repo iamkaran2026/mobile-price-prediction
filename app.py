@@ -1,155 +1,159 @@
 from flask import Flask, render_template, request, jsonify
 import joblib
-import numpy as np
 import pandas as pd
+from pathlib import Path
+
+from model.feature_utils import extract_camera_mp, map_processor_score
 
 app = Flask(__name__)
 
-# Load the trained model and preprocessing objects
-model = joblib.load('model/mobile_price_model.pkl')
-scaler = joblib.load('model/scaler.pkl')
-le_company = joblib.load('model/label_encoder_company.pkl')
+PIPELINE_PATH = Path("model") / "price_pipeline.pkl"
+DATA_PATH = Path("dataset") / "mobile_price_india_realistic.csv"
 
-# Load feature list
-with open('model/features.txt', 'r') as f:
-    features = [line.strip() for line in f.readlines()]
 
-# Company options for dropdown
-companies = ['Samsung', 'Xiaomi', 'Realme', 'Vivo', 'Oppo', 'Apple', 'OnePlus', 'Motorola', 'Lava', 'Micromax']
+def load_pipeline():
+    if not PIPELINE_PATH.exists():
+        raise FileNotFoundError(
+            "Model pipeline not found. Run: python model/train_model.py"
+        )
+    return joblib.load(PIPELINE_PATH)
 
-# Processor options
-processors = [
-    'Snapdragon 8 Gen 3', 'Snapdragon 8 Gen 2', 'Snapdragon 8+ Gen 1', 'Snapdragon 888',
-    'Snapdragon 870', 'Snapdragon 778G', 'Snapdragon 750G', 'Snapdragon 732G',
-    'Snapdragon 720G', 'Snapdragon 695', 'Snapdragon 680', 'Snapdragon 662',
-    'Helio G99', 'Helio G96', 'Helio G88', 'Helio G85',
-    'Dimensity 9200', 'Dimensity 9000', 'A16 Bionic', 'A15 Bionic', 'A14 Bionic'
-]
+price_pipeline = load_pipeline()
+
+def load_catalog():
+    if not DATA_PATH.exists():
+        return [], [], {}
+    df = pd.read_csv(DATA_PATH)
+    companies = sorted(df["company"].dropna().unique().tolist())
+    processors = sorted(df["processor"].dropna().unique().tolist())
+    models_by_company = (
+        df[["company", "model"]]
+        .dropna()
+        .groupby("company")["model"]
+        .apply(lambda s: sorted(s.unique().tolist()))
+        .to_dict()
+    )
+    return companies, processors, models_by_company
+
+companies, processors, models_by_company = load_catalog()
+
+def to_int(val, default=0):
+    try:
+        return int(float(val))
+    except Exception:
+        return default
+
+def to_float(val, default=0.0):
+    try:
+        return float(val)
+    except Exception:
+        return default
 
 @app.route('/')
 def home():
     return render_template('index.html', companies=companies, processors=processors)
 
+@app.route('/api/models')
+def api_models():
+    company = request.args.get("company", "")
+    models = models_by_company.get(company, [])
+    return jsonify({"company": company, "models": models})
+
 @app.route('/predict', methods=['POST'])
 def predict():
     try:
-        # Get form data
-        company = request.form['company']
-        model_name = request.form['model']
-        old = float(request.form['old'])
-        battery = int(request.form['battery'])
-        ram = int(request.form['ram'])
-        storage = int(request.form['storage'])
-        processor = request.form['processor']
-        camera = int(request.form['camera'])
-        charging_watt = int(request.form['charging_watt'])
-        launch_price_inr = float(request.form['launch_price'])
+        # 1) Collect form inputs
+        company = request.form.get('company', '')
+        model_name = request.form.get('model', '').strip() or "Unknown"
+        old = to_float(request.form.get('old'))
+        battery = to_int(request.form.get('battery'))
+        ram = to_int(request.form.get('ram'))
+        storage = to_int(request.form.get('storage'))
+        processor = request.form.get('processor', '')
+        camera_mp = extract_camera_mp(request.form.get('camera'))
+        charging_watt = to_int(request.form.get('charging_watt'))
+        launch_price_inr = to_float(request.form.get('launch_price'))
 
-        print(f"Received data: {company}, {model_name}, {old}, {battery}, {ram}, {storage}, {processor}, {camera}, {charging_watt}, {launch_price_inr}")
+        # 2) Derived features
+        processor_score = map_processor_score(processor)
 
-        # Create processor score mapping
-        processor_scores = {
-            'Snapdragon 8 Gen 3': 100, 'A16 Bionic': 100, 'Dimensity 9200': 98,
-            'Snapdragon 8 Gen 2': 95, 'A15 Bionic': 95, 'Dimensity 9000': 95,
-            'Snapdragon 8+ Gen 1': 90, 'A14 Bionic': 90,
-            'Snapdragon 888': 85, 'Snapdragon 870': 80,
-            'Helio G99': 75, 'Snapdragon 778G': 75,
-            'Helio G96': 70, 'Snapdragon 750G': 70,
-            'Snapdragon 732G': 65, 'Helio G88': 65,
-            'Snapdragon 720G': 60, 'Helio G85': 60,
-            'Snapdragon 695': 55, 'Snapdragon 680': 50,
-            'Snapdragon 662': 45
-        }
+        # 3) Build a single-row DataFrame in the exact schema expected by the pipeline
+        #    numeric: old,battery,ram,storage,charging_watt,launch_price_inr,processor_score,camera_mp
+        #    categorical: company,model,processor
+        row = pd.DataFrame([{
+            "old": old,
+            "battery": battery,
+            "ram": ram,
+            "storage": storage,
+            "charging_watt": charging_watt,
+            "launch_price_inr": launch_price_inr,
+            "processor_score": processor_score,
+            "camera_mp": camera_mp,
+            "company": company,
+            "model": model_name,
+            "processor": processor
+        }])
 
-        processor_score = processor_scores.get(processor, 50)
-        camera_score = camera  # Using main camera MP as score
-
-        # Encode company
-        company_encoded = le_company.transform([company])[0]
-
-        print(f"Processor score: {processor_score}, Company encoded: {company_encoded}")
-
-        # Prepare features
-        input_features = np.array([[
-            old, battery, ram, storage, processor_score, camera_score,
-            charging_watt, company_encoded, launch_price_inr
-        ]])
-
-        # Scale features
-        input_scaled = scaler.transform(input_features)
-
-        # Make prediction
-        prediction = model.predict(input_scaled)[0]
-
-        print(f"Prediction: {prediction}")
-
-        # Format prediction
-        predicted_price = int(prediction)
+        # 4) Predict
+        pred = price_pipeline.predict(row)[0]
+        predicted_price = int(round(pred))
         formatted_price = f"₹{predicted_price:,}"
 
-        return render_template('result.html',
-                             company=company,
-                             model=model_name,
-                             predicted_price=formatted_price,
-                             raw_price=predicted_price)
+        return render_template(
+            'result.html',
+            company=company,
+            model=model_name,
+            predicted_price=formatted_price,
+            raw_price=predicted_price
+        )
 
     except Exception as e:
-        print(f"Error: {str(e)}")
+        print(f"Error: {e}")
         return render_template('error.html', error=str(e))
 
 @app.route('/api/predict', methods=['POST'])
 def api_predict():
     try:
-        data = request.get_json()
+        data = request.get_json(force=True)
 
-        # Extract features
-        company = data['company']
-        old = float(data['old'])
-        battery = int(data['battery'])
-        ram = int(data['ram'])
-        storage = int(data['storage'])
-        processor = data['processor']
-        camera = int(data['camera'])
-        charging_watt = int(data['charging_watt'])
-        launch_price_inr = float(data['launch_price'])
+        company = data.get('company', '')
+        model_name = str(data.get('model', '')).strip() or "Unknown"
+        old = to_float(data.get('old'))
+        battery = to_int(data.get('battery'))
+        ram = to_int(data.get('ram'))
+        storage = to_int(data.get('storage'))
+        processor = data.get('processor', '')
+        camera_mp = extract_camera_mp(data.get('camera'))
+        charging_watt = to_int(data.get('charging_watt'))
+        launch_price_inr = to_float(data.get('launch_price'))
 
-        # Process features (same as above)
-        processor_scores = {
-            'Snapdragon 8 Gen 3': 100, 'A16 Bionic': 100, 'Dimensity 9200': 98,
-            'Snapdragon 8 Gen 2': 95, 'A15 Bionic': 95, 'Dimensity 9000': 95,
-            'Snapdragon 8+ Gen 1': 90, 'A14 Bionic': 90,
-            'Snapdragon 888': 85, 'Snapdragon 870': 80,
-            'Helio G99': 75, 'Snapdragon 778G': 75,
-            'Helio G96': 70, 'Snapdragon 750G': 70,
-            'Snapdragon 732G': 65, 'Helio G88': 65,
-            'Snapdragon 720G': 60, 'Helio G85': 60,
-            'Snapdragon 695': 55, 'Snapdragon 680': 50,
-            'Snapdragon 662': 45
-        }
+        processor_score = map_processor_score(processor)
 
-        processor_score = processor_scores.get(processor, 50)
-        camera_score = camera
-        company_encoded = le_company.transform([company])[0]
+        row = pd.DataFrame([{
+            "old": old,
+            "battery": battery,
+            "ram": ram,
+            "storage": storage,
+            "charging_watt": charging_watt,
+            "launch_price_inr": launch_price_inr,
+            "processor_score": processor_score,
+            "camera_mp": camera_mp,
+            "company": company,
+            "model": model_name,
+            "processor": processor
+        }])
 
-        input_features = np.array([[
-            old, battery, ram, storage, processor_score, camera_score,
-            charging_watt, company_encoded, launch_price_inr
-        ]])
-
-        input_scaled = scaler.transform(input_features)
-        prediction = model.predict(input_scaled)[0]
+        pred = price_pipeline.predict(row)[0]
 
         return jsonify({
-            'predicted_price': int(prediction),
-            'formatted_price': f"₹{int(prediction):,}",
-            'success': True
+            "predicted_price": int(round(pred)),
+            "formatted_price": f"₹{int(round(pred)):,}",
+            "success": True
         })
 
     except Exception as e:
-        return jsonify({
-            'error': str(e),
-            'success': False
-        }), 400
+        return jsonify({"error": str(e), "success": False}), 400
 
 if __name__ == '__main__':
+    # Set host/port as before
     app.run(debug=True, host='0.0.0.0', port=5000)

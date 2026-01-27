@@ -240,9 +240,8 @@
                                 <i class="fas fa-mobile text-primary me-1"></i>
                                 Model Name
                             </label>
-                            <select class="form-select" id="model" name="model" required>
-                                <option value="">Select Company first, then choose model</option>
-                            </select>
+                            <input class="form-control" id="model" name="model" list="modelList" placeholder="Type or pick a model" required>
+                            <datalist id="modelList"></datalist>
                         </div>
                     </div>
                 </div>
@@ -451,66 +450,30 @@
             }
         });
 
-        // Auto-fill common models based on company
+        // Auto-fill models based on company (from dataset)
         document.getElementById('company').addEventListener('change', function() {
             const company = this.value;
-            const modelSelect = document.getElementById('model');
+            const modelInput = document.getElementById('model');
+            const modelList = document.getElementById('modelList');
+            modelInput.value = '';
+            modelList.innerHTML = '';
 
-            // Clear existing options
-            modelSelect.innerHTML = '<option value="">Select Model</option>';
-
-            const modelsByCompany = {
-                'Samsung': [
-                    'Galaxy S24 Ultra', 'Galaxy S24+', 'Galaxy S24', 'Galaxy A54', 'Galaxy A34',
-                    'Galaxy M34', 'Galaxy F54', 'Galaxy A14', 'Galaxy M14', 'Galaxy F14'
-                ],
-                'Xiaomi': [
-                    '14 Ultra', '14 Pro', '14', 'Redmi Note 13 Pro+', 'Redmi Note 13 Pro',
-                    'Redmi Note 13', 'Poco X6 Pro', 'Poco X6', 'Redmi 13C', 'Redmi A3'
-                ],
-                'Realme': [
-                    '12 Pro+ 5G', '12 Pro 5G', '12+ 5G', '12 5G', 'C67 5G', 'C65',
-                    'Narzo N63', 'Narzo 70 Pro', 'Narzo 70', '11 Pro+ 5G'
-                ],
-                'Vivo': [
-                    'X100 Pro', 'X100', 'X90 Pro+', 'X90 Pro', 'X90', 'V29 Pro', 'V29',
-                    'Y27s', 'Y17s', 'T2x'
-                ],
-                'Oppo': [
-                    'Find X7 Ultra', 'Find X7', 'Find N3', 'Reno 11 Pro', 'Reno 11',
-                    'A79 5G', 'A59', 'A18', 'A78 4G', 'A17k'
-                ],
-                'Apple': [
-                    'iPhone 15 Pro Max', 'iPhone 15 Pro', 'iPhone 15 Plus', 'iPhone 15',
-                    'iPhone 14 Pro Max', 'iPhone 14 Pro', 'iPhone 14 Plus', 'iPhone 14',
-                    'iPhone 13 Pro Max', 'iPhone 13 Pro'
-                ],
-                'OnePlus': [
-                    '12R', '12', '11R', 'Nord CE 3 Lite', 'Nord CE 3', 'Nord N30',
-                    'Nord 3', 'Ace 2V', 'Ace 2', '11'
-                ],
-                'Motorola': [
-                    'Edge 40 Pro', 'Edge 40 Neo', 'Edge 40', 'Moto G84', 'Moto G54',
-                    'Moto G34', 'Moto E32s', 'Moto E22s', 'Razr 40 Ultra', 'Razr 40'
-                ],
-                'Lava': [
-                    'Agni 2 5G', 'Blaze 2 Pro', 'Blaze 2', 'Blaze Pro', 'Yuva 3 Pro',
-                    'Yuva 3', 'Gem', 'Z92', 'Z71', 'Z61 Pro'
-                ],
-                'Micromax': [
-                    'IN Note 3', 'IN 3a', 'IN 3b', 'IN 2b', 'IN 2a', 'X512', 'X381',
-                    'S113', 'S111', 'J1'
-                ]
-            };
-
-            if (modelsByCompany[company]) {
-                modelsByCompany[company].forEach(model => {
-                    const option = document.createElement('option');
-                    option.value = model;
-                    option.textContent = model;
-                    modelSelect.appendChild(option);
-                });
+            if (!company) {
+                return;
             }
+
+            fetch(`/api/models?company=${encodeURIComponent(company)}`)
+                .then(resp => resp.json())
+                .then(data => {
+                    (data.models || []).forEach(model => {
+                        const option = document.createElement('option');
+                        option.value = model;
+                        modelList.appendChild(option);
+                    });
+                })
+                .catch(() => {
+                    modelList.innerHTML = '';
+                });
         });
     </script>
 </body>

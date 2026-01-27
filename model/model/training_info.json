@@ -1,0 +1,51 @@
+{
+  "data_path": "C:\\Users\\karan\\Desktop\\karan\\project\\mobile-price\\dataset\\mobile_price_india_realistic.csv",
+  "rows": 20000,
+  "numeric_features": [
+    "old",
+    "battery",
+    "ram",
+    "storage",
+    "charging_watt",
+    "launch_price_inr",
+    "processor_score",
+    "camera_mp"
+  ],
+  "categorical_features": [
+    "company",
+    "model",
+    "processor"
+  ],
+  "model": "HistGradientBoosting",
+  "cv": {
+    "LinearRegression": {
+      "r2_mean": 0.9740052713530064,
+      "r2_std": 0.00045690709689982204
+    },
+    "Ridge(alpha=10)": {
+      "r2_mean": 0.9740042088134271,
+      "r2_std": 0.0004237986709871408
+    },
+    "RandomForest": {
+      "r2_mean": 0.9965827401362389,
+      "r2_std": 0.0001264749949249052
+    },
+    "HistGradientBoosting": {
+      "r2_mean": 0.9966939440016622,
+      "r2_std": 0.00014540707616181528
+    }
+  },
+  "train": {
+    "r2": 0.9975283443286133,
+    "mae": 629.2361395812953,
+    "rmse": 989.8166375206926
+  },
+  "test": {
+    "r2": 0.9967183506780021,
+    "mae": 693.7688417126787,
+    "rmse": 1116.2239975652974
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "folds": 5
+}

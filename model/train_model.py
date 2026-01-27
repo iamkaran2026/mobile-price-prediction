@@ -1,120 +1,184 @@
-import pandas as pd
+import warnings
+warnings.filterwarnings("ignore")
+
+import os
+import sys
+import json
 import numpy as np
-from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
-from sklearn.preprocessing import LabelEncoder, StandardScaler
+import pandas as pd
+from pathlib import Path
+
+from sklearn.model_selection import train_test_split, KFold, cross_val_score
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.impute import SimpleImputer
+from sklearn.pipeline import Pipeline
+from sklearn.linear_model import LinearRegression, Ridge
+from sklearn.ensemble import RandomForestRegressor, HistGradientBoostingRegressor
 from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
 import joblib
-import warnings
-warnings.filterwarnings('ignore')
 
-# Load dataset
-df = pd.read_csv('../dataset/mobile_price_india_realistic.csv')
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
+from model.feature_utils import extract_camera_mp, map_processor_score
+
+# -----------------------------
+# Config
+# -----------------------------
+RANDOM_STATE = 42
+TEST_SIZE = 0.2
+N_FOLDS = 5
+
+BASE_DIR = PROJECT_ROOT
+DEFAULT_DATA_PATH = BASE_DIR / "dataset" / "mobile_price_india_realistic.csv"
+DATA_PATH = Path(os.getenv("MOBILE_PRICE_DATA", DEFAULT_DATA_PATH))
+
+MODEL_DIR = Path("model")
+MODEL_DIR.mkdir(parents=True, exist_ok=True)
+PIPE_PATH = MODEL_DIR / "price_pipeline.pkl"
+INFO_PATH = MODEL_DIR / "training_info.json"
+
+# -----------------------------
+# Load data
+# -----------------------------
+if not DATA_PATH.exists():
+    raise FileNotFoundError(
+        f"Dataset not found at: {DATA_PATH}. Set MOBILE_PRICE_DATA to the CSV path."
+    )
+
+df = pd.read_csv(DATA_PATH)
 print("Dataset shape:", df.shape)
-print("\nData types:")
-print(df.dtypes)
-print("\nMissing values:")
-print(df.isnull().sum())
+print("\nDtypes:\n", df.dtypes)
+print("\nMissing values:\n", df.isnull().sum())
 
-# Data Cleaning
 # Remove duplicates
+before = df.shape[0]
 df = df.drop_duplicates()
-print(f"\nAfter removing duplicates: {df.shape}")
+print(f"\nRemoved duplicates: {before - df.shape[0]} (new shape: {df.shape})")
 
-# Handle outliers using IQR method for price
-Q1 = df['price'].quantile(0.25)
-Q3 = df['price'].quantile(0.75)
-IQR = Q3 - Q1
-lower_bound = Q1 - 1.5 * IQR
-upper_bound = Q3 + 1.5 * IQR
-df = df[(df['price'] >= lower_bound) & (df['price'] <= upper_bound)]
-print(f"After removing price outliers: {df.shape}")
+# Ensure required columns exist
+required_cols = [
+    "company","model","launch_price_inr","old","battery","ram","storage",
+    "processor","camera","charging_watt","price"
+]
+missing_cols = set(required_cols) - set(df.columns)
+if missing_cols:
+    raise ValueError(f"Missing required columns in dataset: {missing_cols}")
 
+# -----------------------------
 # Feature Engineering
-# Create processor score mapping
-processor_scores = {
-    'Snapdragon 8 Gen 3': 100, 'A16 Bionic': 100, 'Dimensity 9200': 98,
-    'Snapdragon 8 Gen 2': 95, 'A15 Bionic': 95, 'Dimensity 9000': 95,
-    'Snapdragon 8+ Gen 1': 90, 'A14 Bionic': 90,
-    'Snapdragon 888': 85, 'Snapdragon 870': 80,
-    'Helio G99': 75, 'Snapdragon 778G': 75,
-    'Helio G96': 70, 'Snapdragon 750G': 70,
-    'Snapdragon 732G': 65, 'Helio G88': 65,
-    'Snapdragon 720G': 60, 'Helio G85': 60,
-    'Snapdragon 695': 55, 'Snapdragon 680': 50,
-    'Snapdragon 662': 45
+# -----------------------------
+df["camera_mp"] = df["camera"].apply(extract_camera_mp)
+df["processor_score"] = df["processor"].apply(map_processor_score)
+
+# Keep only rows with available target
+df = df.dropna(subset=["price"]).copy()
+y = df["price"].astype(float)
+
+# We’ll use only features available (or easily derived) at inference time
+numeric_features = [
+    "old","battery","ram","storage",
+    "charging_watt","launch_price_inr",
+    "processor_score","camera_mp"
+]
+categorical_features = ["company","model","processor"]
+
+X = df[numeric_features + categorical_features].copy()
+
+# -----------------------------
+# Preprocess / Pipelines
+# -----------------------------
+num_pipe = Pipeline(steps=[
+    ("impute", SimpleImputer(strategy="median")),
+    ("scale", StandardScaler())
+])
+
+cat_pipe = Pipeline(steps=[
+    ("impute", SimpleImputer(strategy="most_frequent")),
+    ("onehot", OneHotEncoder(handle_unknown="ignore", sparse_output=False))
+])
+
+preprocess = ColumnTransformer(
+    transformers=[
+        ("num", num_pipe, numeric_features),
+        ("cat", cat_pipe, categorical_features),
+    ],
+    remainder="drop"
+)
+
+candidates = {
+    "LinearRegression": LinearRegression(),
+    "Ridge(alpha=10)": Ridge(alpha=10, random_state=RANDOM_STATE),
+    "RandomForest": RandomForestRegressor(
+        n_estimators=350, min_samples_split=4, min_samples_leaf=2,
+        n_jobs=-1, random_state=RANDOM_STATE
+    ),
+    "HistGradientBoosting": HistGradientBoostingRegressor(
+        learning_rate=0.08, max_iter=600, random_state=RANDOM_STATE
+    )
 }
 
-df['processor_score'] = df['processor'].map(processor_scores).fillna(50)
+pipelines = {
+    name: Pipeline(steps=[("prep", preprocess), ("model", mdl)])
+    for name, mdl in candidates.items()
+}
 
-# Create camera score (considering multiple cameras)
-df['camera_score'] = df['camera']  # For simplicity, using main camera MP
+# -----------------------------
+# Train / Select best by CV
+# -----------------------------
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=TEST_SIZE, random_state=RANDOM_STATE
+)
 
-# Create battery efficiency score
-df['battery_efficiency'] = df['battery'] / 1000  # Normalize to 0-6 range
+print(f"\nTrain shape: {X_train.shape}, Test shape: {X_test.shape}")
 
-# Encode categorical variables
-le_company = LabelEncoder()
-df['company_encoded'] = le_company.fit_transform(df['company'])
+cv = KFold(n_splits=N_FOLDS, shuffle=True, random_state=RANDOM_STATE)
+cv_results = {}
 
-# Feature selection - include launch price for better prediction
-features = ['old', 'battery', 'ram', 'storage', 'processor_score', 'camera_score',
-           'charging_watt', 'company_encoded', 'launch_price_inr']
-target = 'price'
+for name, pipe in pipelines.items():
+    scores = cross_val_score(pipe, X_train, y_train, cv=cv, scoring="r2", n_jobs=-1)
+    cv_results[name] = {"r2_mean": float(np.mean(scores)), "r2_std": float(np.std(scores))}
+    print(f"[CV] {name}: R²={cv_results[name]['r2_mean']:.4f} ± {cv_results[name]['r2_std']:.4f}")
 
-X = df[features]
-y = df[target]
+best_name = max(cv_results, key=lambda k: cv_results[k]["r2_mean"])
+best_pipe = pipelines[best_name]
+print(f"\nSelected best model: {best_name}")
 
-# Check for multicollinearity
-correlation_matrix = X.corr()
-print("\nCorrelation matrix:")
-print(correlation_matrix)
+best_pipe.fit(X_train, y_train)
 
-# Feature scaling
-scaler = StandardScaler()
-X_scaled = scaler.fit_transform(X)
+# Evaluate
+def eval_split(y_true, y_pred, name):
+    r2 = r2_score(y_true, y_pred)
+    mae = mean_absolute_error(y_true, y_pred)
+    rmse = float(np.sqrt(mean_squared_error(y_true, y_pred)))
+    print(f"\n{name} metrics -> R²: {r2:.4f} | MAE: {mae:,.0f} | RMSE: {rmse:,.0f}")
+    return {"r2": float(r2), "mae": float(mae), "rmse": float(rmse)}
 
-# Train-test split
-X_train, X_test, y_train, y_test = train_test_split(X_scaled, y, test_size=0.2, random_state=42)
+train_metrics = eval_split(y_train, best_pipe.predict(X_train), "Train")
+test_metrics  = eval_split(y_test,  best_pipe.predict(X_test),  "Test")
 
-print(f"\nTraining set: {X_train.shape}")
-print(f"Testing set: {X_test.shape}")
+# -----------------------------
+# Save pipeline + training info
+# -----------------------------
+joblib.dump(best_pipe, PIPE_PATH)
 
-# Train Linear Regression model
-model = LinearRegression()
-model.fit(X_train, y_train)
+info = {
+    "data_path": str(Path(DATA_PATH).resolve()),
+    "rows": int(df.shape[0]),
+    "numeric_features": numeric_features,
+    "categorical_features": categorical_features,
+    "model": best_name,
+    "cv": cv_results,
+    "train": train_metrics,
+    "test": test_metrics,
+    "random_state": RANDOM_STATE,
+    "test_size": TEST_SIZE,
+    "folds": N_FOLDS
+}
+with open(INFO_PATH, "w", encoding="utf-8") as f:
+    json.dump(info, f, indent=2)
 
-# Predictions
-y_pred_train = model.predict(X_train)
-y_pred_test = model.predict(X_test)
-
-# Evaluation
-print("\nModel Evaluation:")
-print("Training R² Score:", r2_score(y_train, y_pred_train))
-print("Testing R² Score:", r2_score(y_test, y_pred_test))
-print("Training MAE:", mean_absolute_error(y_train, y_pred_train))
-print("Testing MAE:", mean_absolute_error(y_test, y_pred_test))
-print("Training RMSE:", np.sqrt(mean_squared_error(y_train, y_pred_train)))
-print("Testing RMSE:", np.sqrt(mean_squared_error(y_test, y_pred_test)))
-
-# Feature importance
-feature_importance = pd.DataFrame({
-    'feature': features,
-    'importance': abs(model.coef_)
-})
-feature_importance = feature_importance.sort_values('importance', ascending=False)
-print("\nFeature Importance:")
-print(feature_importance)
-
-# Save model and preprocessing objects
-joblib.dump(model, 'mobile_price_model.pkl')
-joblib.dump(scaler, 'scaler.pkl')
-joblib.dump(le_company, 'label_encoder_company.pkl')
-
-# Save feature list
-with open('features.txt', 'w') as f:
-    for feature in features:
-        f.write(feature + '\n')
-
-print("\nModel and preprocessing objects saved successfully!")
+print(f"\nSaved pipeline to: {PIPE_PATH}")
+print(f"Saved training info to: {INFO_PATH}")
